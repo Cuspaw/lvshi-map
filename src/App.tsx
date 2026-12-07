@@ -648,6 +648,8 @@ export function App() {
     <div className="fixed inset-0 h-full w-full overflow-hidden bg-[#141518]">
       <MapCanvas
         places={filteredPlaces}
+        bloggers={dataset.bloggers}
+        selectedBloggerIds={filters.selectedBloggerIds}
         allPlacesCount={dataset.places.length}
         avoidCount={avoidCount}
         selectedPlaceId={selectedPlaceId}
@@ -867,31 +869,29 @@ export function App() {
         onClose={() => setIsRoutePlannerOpen(false)}
       />
 
-      {selectedPlace && (
-        <PlaceDetailDrawer
-          place={selectedPlace}
-          bloggers={dataset.bloggers}
-          nickname={nickname}
-          onChangeNickname={setNickname}
-          onClose={() => setSelectedPlaceId(null)}
-          onUpdateStatus={handleUpdateStatus}
-          onToggleVote={handleToggleVote}
-          onUpdateVideoRatings={handleUpdateVideoRatings}
-          onAddNote={handleAddNote}
-          onDeleteNote={handleDeleteNote}
-          onEditPlace={(place) => {
-            setAddModalMode({ kind: 'edit_place', place });
-            setIsAddModalOpen(true);
-          }}
-          onAddVideoToPlace={(placeId) => {
-            setAddModalMode({ kind: 'add_video', placeId });
-            setIsAddModalOpen(true);
-          }}
-          onDeletePlace={handleDeletePlace}
-          onCopyAddress={handleCopyAddress}
-          topOffset={topBarHeight + 24}
-        />
-      )}
+      <PlaceDetailDrawer
+        place={selectedPlace}
+        bloggers={dataset.bloggers}
+        nickname={nickname}
+        onChangeNickname={setNickname}
+        onClose={() => setSelectedPlaceId(null)}
+        onUpdateStatus={handleUpdateStatus}
+        onToggleVote={handleToggleVote}
+        onUpdateVideoRatings={handleUpdateVideoRatings}
+        onAddNote={handleAddNote}
+        onDeleteNote={handleDeleteNote}
+        onEditPlace={(place) => {
+          setAddModalMode({ kind: 'edit_place', place });
+          setIsAddModalOpen(true);
+        }}
+        onAddVideoToPlace={(placeId) => {
+          setAddModalMode({ kind: 'add_video', placeId });
+          setIsAddModalOpen(true);
+        }}
+        onDeletePlace={handleDeletePlace}
+        onCopyAddress={handleCopyAddress}
+        topOffset={topBarHeight + 24}
+      />
 
       <AddPlaceModal
         isOpen={isAddModalOpen && !isPickingLocation}

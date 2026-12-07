@@ -1,8 +1,9 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import L from '../utils/leafletSetup';
 import 'leaflet.markercluster';
 import {
   CATEGORY_META,
+  type Blogger,
   type MapTileProvider,
   type Place,
 } from '../types';
@@ -19,6 +20,8 @@ export interface ActiveRouteStopPin {
 
 interface MapCanvasProps {
   places: Place[];
+  bloggers?: Blogger[];
+  selectedBloggerIds?: string[];
   allPlacesCount: number;
   avoidCount: number;
   selectedPlaceId: string | null;
@@ -93,10 +96,21 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;');
 }
 
+function buildConicGradient(colors: string[]): string {
+  const palette = colors.slice(0, 3);
+  if (palette.length <= 1) return palette[0] ?? '#FF9F0A';
+  if (palette.length === 2) {
+    return `conic-gradient(${palette[0]} 0deg 180deg, ${palette[1]} 180deg 360deg)`;
+  }
+  return `conic-gradient(${palette[0]} 0deg 120deg, ${palette[1]} 120deg 240deg, ${palette[2]} 240deg 360deg)`;
+}
+
 function createPlaceIcon(
   place: Place,
   isSelected: boolean,
-  isHovered: boolean
+  isHovered: boolean,
+  bloggers: Blogger[] = [],
+  selectedBloggerIds: string[] = []
 ): L.DivIcon {
   const cat = CATEGORY_META[place.category];
   const summary = computePlaceSummary(place);
@@ -104,31 +118,60 @@ function createPlaceIcon(
   const shortName =
     place.name.length > 11 ? `${place.name.slice(0, 10)}…` : place.name;
 
-  const pinBg = summary.isAvoid
-    ? '#2C1417'
-    : summary.isControversial
-      ? '#4338CA'
-      : cat.color;
+  const isMultiBloggerMode = selectedBloggerIds.length >= 2;
+  const matchingBloggers = isMultiBloggerMode
+    ? bloggers.filter(
+        (b) =>
+          selectedBloggerIds.includes(b.id) &&
+          place.videos.some((v) => v.bloggerId === b.id)
+      )
+    : [];
+  const hasBloggerMatch = matchingBloggers.length > 0;
+  const isMultiBloggerConsensus = matchingBloggers.length >= 2;
+
+  const pinBg = hasBloggerMatch
+    ? isMultiBloggerConsensus
+      ? buildConicGradient(matchingBloggers.map((b) => b.avatarColor))
+      : matchingBloggers[0].avatarColor
+    : summary.isAvoid
+      ? '#2C1417'
+      : summary.isControversial
+        ? '#4338CA'
+        : cat.color;
 
   const ringColor = isSelected
     ? '#FFFFFF'
     : summary.isAvoid
       ? '#FF453A'
-      : 'rgba(255,255,255,0.88)';
+      : isMultiBloggerConsensus
+        ? '#FF9F0A'
+        : 'rgba(255,255,255,0.88)';
 
   const pinSize = active ? 38 : 32;
   const glyphSize = active ? 21 : 17;
-  const glyph = summary.isAvoid
-    ? renderAppleEmojiHtml('💣', active ? 19 : 16)
-    : renderAppleEmojiHtml(cat.emoji, glyphSize);
+  const glyph = hasBloggerMatch
+    ? renderAppleEmojiHtml(
+        matchingBloggers[0].avatarEmoji,
+        glyphSize,
+        'filter:drop-shadow(0 1px 2px rgba(0,0,0,0.55));'
+      )
+    : summary.isAvoid
+      ? renderAppleEmojiHtml('💣', active ? 19 : 16)
+      : renderAppleEmojiHtml(cat.emoji, glyphSize);
+
+  const consensusBadgeCount = isMultiBloggerConsensus
+    ? matchingBloggers.length
+    : summary.uniqueBloggerCount;
 
   const topRightBadge = summary.isAvoid
     ? `<span style="position:absolute;top:-5px;right:-8px;padding:0 4px;height:15px;border-radius:9999px;background:#FF453A;color:#fff;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">避雷</span>`
-    : summary.isControversial
-      ? `<span style="position:absolute;top:-6px;right:-7px;width:16px;height:16px;border-radius:9999px;background:#F59E0B;display:flex;align-items:center;justify-content:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('⚡', 10)}</span>`
-      : summary.isConsensus
-        ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${summary.uniqueBloggerCount}</span></span>`
-        : '';
+    : isMultiBloggerConsensus
+      ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${consensusBadgeCount}</span></span>`
+      : summary.isControversial
+        ? `<span style="position:absolute;top:-6px;right:-7px;width:16px;height:16px;border-radius:9999px;background:#F59E0B;display:flex;align-items:center;justify-content:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('⚡', 10)}</span>`
+        : summary.isConsensus
+          ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${summary.uniqueBloggerCount}</span></span>`
+          : '';
 
   const statusDot =
     place.visitStatus === 'wishlist'
@@ -184,6 +227,8 @@ function createPlaceIcon(
 
 export function MapCanvas({
   places,
+  bloggers = [],
+  selectedBloggerIds = [],
   allPlacesCount,
   avoidCount,
   selectedPlaceId,
@@ -356,7 +401,15 @@ export function MapCanvas({
     }
   }, [isPickingLocation]);
 
-  // Rebuild markers when places or tileProvider change
+  const selectedLegendBloggers = useMemo(
+    () =>
+      selectedBloggerIds.length >= 2
+        ? bloggers.filter((b) => selectedBloggerIds.includes(b.id))
+        : [],
+    [bloggers, selectedBloggerIds]
+  );
+
+  // Rebuild markers when places, tileProvider, or blogger selection change
   useEffect(() => {
     const group = clusterGroupRef.current;
     if (!group) return;
@@ -371,7 +424,9 @@ export function MapCanvas({
         icon: createPlaceIcon(
           place,
           place.id === selectedPlaceId,
-          place.id === hoveredPlaceId
+          place.id === hoveredPlaceId,
+          bloggers,
+          selectedBloggerIds
         ),
         zIndexOffset:
           place.id === selectedPlaceId
@@ -393,9 +448,9 @@ export function MapCanvas({
 
     markersMapRef.current = nextMap;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [places, tileProvider]);
+  }, [places, tileProvider, bloggers, selectedBloggerIds]);
 
-  // Fast icon refresh when selection/hover changes
+  // Fast icon refresh when selection/hover/bloggers change
   useEffect(() => {
     for (const place of places) {
       const marker = markersMapRef.current.get(place.id);
@@ -403,12 +458,20 @@ export function MapCanvas({
       const isSelected = place.id === selectedPlaceId;
       const isHovered = place.id === hoveredPlaceId;
       const summary = computePlaceSummary(place);
-      marker.setIcon(createPlaceIcon(place, isSelected, isHovered));
+      marker.setIcon(
+        createPlaceIcon(
+          place,
+          isSelected,
+          isHovered,
+          bloggers,
+          selectedBloggerIds
+        )
+      );
       marker.setZIndexOffset(
         isSelected ? 1000 : isHovered ? 800 : summary.hasMustGo ? 300 : 0
       );
     }
-  }, [places, selectedPlaceId, hoveredPlaceId]);
+  }, [places, selectedPlaceId, hoveredPlaceId, bloggers, selectedBloggerIds]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -599,6 +662,32 @@ export function MapCanvas({
           >
             取消
           </button>
+        </div>
+      )}
+
+      {/* Multi-blogger color legend when 2+ bloggers selected */}
+      {selectedLegendBloggers.length >= 2 && (
+        <div
+          data-testid="multi-blogger-legend"
+          className={`pointer-events-auto apple-glass absolute bottom-[calc(var(--sab)+68px)] left-[calc(var(--sal)+12px)] max-w-[calc(100%-var(--sal)-var(--sar)-24px)] md:bottom-[calc(var(--sab)+16px)] md:max-w-[calc(100%-460px)] z-[900] flex-wrap items-center gap-x-2.5 gap-y-1 rounded-2xl md:rounded-full px-3 py-1.5 text-[11px] text-zinc-200 shadow-xl transition-[left] duration-200 ${
+            isSidebarOpen || Boolean(selectedPlaceId) || isRoutePlannerOpen
+              ? 'hidden md:flex'
+              : 'flex'
+          } ${isSidebarOpen ? 'md:left-[374px]' : 'md:left-4'}`}
+        >
+          {selectedLegendBloggers.map((b) => (
+            <span
+              key={b.id}
+              className="inline-flex items-center gap-1.5 whitespace-nowrap"
+            >
+              <span
+                className="h-2.5 w-2.5 shrink-0 rounded-full ring-1 ring-white/40"
+                style={{ backgroundColor: b.avatarColor }}
+              />
+              <AppleEmoji emoji={b.avatarEmoji} size={13} />
+              <span className="font-medium text-zinc-100">{b.name}</span>
+            </span>
+          ))}
         </div>
       )}
 

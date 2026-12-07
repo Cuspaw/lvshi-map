@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronDown, Search, X } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import type { Blogger, FilterState, Place } from '../types';
 import { computePlaceSummary } from '../utils/ratings';
 import { AppleEmoji } from './AppleEmoji';
+import { APPLE_SPRING } from './MotionSheet';
 
 interface TopBloggerBarProps {
   bloggers: Blogger[];
@@ -299,11 +301,17 @@ export function TopBloggerBar({
       </div>
 
       {/* Expandable Responsive Grid Panel (2-col mobile / 3-col desktop) */}
-      {dropdownOpen && (
-        <div
-          data-testid="blogger-dropdown-panel"
-          className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-[min(calc(100vw-24px),480px)] rounded-2xl p-3 shadow-2xl space-y-2.5"
-        >
+      <AnimatePresence>
+        {dropdownOpen && (
+          <motion.div
+            data-testid="blogger-dropdown-panel"
+            initial={{ opacity: 0, scale: 0.94, y: -8 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.94, y: -8 }}
+            transition={APPLE_SPRING}
+            style={{ transformOrigin: 'top left' }}
+            className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-[min(calc(100vw-24px),480px)] rounded-2xl p-3 shadow-2xl space-y-2.5"
+          >
           <div className="flex items-center gap-2">
             <div className="relative flex-1">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-zinc-500" />
@@ -414,8 +422,9 @@ export function TopBloggerBar({
               })
             )}
           </div>
-        </div>
-      )}
+        </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

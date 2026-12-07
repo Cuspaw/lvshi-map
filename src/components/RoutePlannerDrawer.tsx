@@ -1,4 +1,4 @@
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useMemo, useRef, useState, type CSSProperties } from 'react';
 import {
   ArrowDown,
   ArrowUp,
@@ -13,6 +13,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   CATEGORY_META,
   TIME_SLOT_LABELS,
@@ -28,6 +29,7 @@ import {
   type RouteSourceMode,
 } from '../utils/routePlanner';
 import { AppleEmoji } from './AppleEmoji';
+import { APPLE_SPRING, useIsMobile, useSwipeToDismiss } from './MotionSheet';
 
 interface RoutePlannerDrawerProps {
   isOpen: boolean;
@@ -76,7 +78,15 @@ const SOURCE_OPTIONS: { value: RouteSourceMode; label: string }[] = [
   { value: 'filtered_only', label: '当前筛选' },
 ];
 
-export function RoutePlannerDrawer({
+export function RoutePlannerDrawer(props: RoutePlannerDrawerProps) {
+  return (
+    <AnimatePresence>
+      {props.isOpen && <RoutePlannerDrawerContent key="route-planner" {...props} />}
+    </AnimatePresence>
+  );
+}
+
+function RoutePlannerDrawerContent({
   isOpen,
   city,
   availableCities,
@@ -105,6 +115,15 @@ export function RoutePlannerDrawer({
   const [addPickerOpen, setAddPickerOpen] = useState(false);
   const [addQuery, setAddQuery] = useState('');
   const [copiedItinerary, setCopiedItinerary] = useState(false);
+
+  const isMobile = useIsMobile(768);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const { y: dragY, handleHeaderPointerDown } = useSwipeToDismiss({
+    enabled: isMobile,
+    isOpen,
+    onDismiss: onClose,
+    scrollRef,
+  });
 
   const activeDay =
     dayPlans.find((d) => d.dayIndex === activeDayIndex) ?? dayPlans[0];
@@ -137,8 +156,6 @@ export function RoutePlannerDrawer({
       );
   }, [allPlaces, city, scheduledIds, addQuery]);
 
-  if (!isOpen) return null;
-
   const handleCopy = () => {
     const text = formatRouteShareText(city, days, party, dayPlans);
     onCopyShareText(text);
@@ -147,15 +164,31 @@ export function RoutePlannerDrawer({
   };
 
   return (
-    <aside
-      data-testid="route-planner-drawer"
+    <motion.div
+      initial={
+        isMobile ? { y: '100%', opacity: 0.92 } : { x: 40, opacity: 0 }
+      }
+      animate={{ x: 0, y: 0, opacity: 1 }}
+      exit={
+        isMobile ? { y: '100%', opacity: 0.92 } : { x: 40, opacity: 0 }
+      }
+      transition={APPLE_SPRING}
       style={{ '--drawer-top': `${topOffset}px` } as CSSProperties}
-      className="pointer-events-auto apple-glass absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto max-h-[calc(100%-var(--sat)-var(--sab)-68px)] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1025] flex md:w-[430px] lg:w-[450px] flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
+      className="pointer-events-none absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto max-h-[calc(100%-var(--sat)-var(--sab)-68px)] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1025] flex md:w-[430px] lg:w-[450px]"
     >
-      <div className="md:hidden mx-auto mt-2 mb-0.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />
+      <motion.aside
+        data-testid="route-planner-drawer"
+        style={isMobile ? { y: dragY } : undefined}
+        className="pointer-events-auto apple-glass flex w-full max-h-full flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
+      >
+        <div
+          onPointerDown={handleHeaderPointerDown}
+          className="shrink-0 select-none touch-none md:touch-auto cursor-grab md:cursor-auto active:cursor-grabbing md:active:cursor-auto"
+        >
+          <div className="md:hidden mx-auto mt-2 mb-0.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />
 
-      {/* Header */}
-      <div className="border-b border-white/8 px-4 sm:px-5 pt-3 pb-3 space-y-2.5 bg-gradient-to-b from-amber-500/[0.06] to-transparent">
+          {/* Header */}
+          <div className="border-b border-white/8 px-4 sm:px-5 pt-3 pb-3 space-y-2.5 bg-gradient-to-b from-amber-500/[0.06] to-transparent">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
             <AppleEmoji emoji="🗺️" size={18} />
@@ -301,10 +334,14 @@ export function RoutePlannerDrawer({
             })}
           </div>
         )}
-      </div>
+          </div>
+        </div>
 
-      {/* Scrollable Route Body */}
-      <div className="thin-scroll flex-1 overflow-y-auto px-4 sm:px-5 py-3.5 space-y-3">
+        {/* Scrollable Route Body */}
+        <div
+          ref={scrollRef}
+          className="thin-scroll flex-1 overflow-y-auto overflow-x-hidden px-4 sm:px-5 py-3.5 space-y-3"
+        >
         {!activeDay || activeDay.stops.length === 0 ? (
           <div className="rounded-2xl border border-white/8 bg-white/4 p-6 text-center space-y-2">
             <div className="text-xs text-zinc-300 font-medium">
@@ -624,6 +661,7 @@ export function RoutePlannerDrawer({
           </button>
         </div>
       )}
-    </aside>
+      </motion.aside>
+    </motion.div>
   );
 }

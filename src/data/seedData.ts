@@ -91,7 +91,7 @@ export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
       ? { ...feed, blogger: { ...feed.blogger, contributor } }
       : feed;
   }),
-  'multi-8bloggers-20261207-strict'
+  'multi-8bloggers-20261207-v2'
 );
 
 export const SEED_BLOGGERS: Blogger[] = SEED_DATASET.bloggers;

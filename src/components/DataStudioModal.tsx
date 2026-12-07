@@ -18,6 +18,7 @@ import {
   type ImportSummary,
 } from '../services/storage';
 import type { AppDataset } from '../types';
+import { MotionSheet } from './MotionSheet';
 
 interface DataStudioModalProps {
   isOpen: boolean;
@@ -45,8 +46,6 @@ export function DataStudioModal({
 
   const jsonFileRef = useRef<HTMLInputElement | null>(null);
   const csvFileRef = useRef<HTMLInputElement | null>(null);
-
-  if (!isOpen) return null;
 
   const formatSummary = (s: ImportSummary, mode: 'merge' | 'replace') =>
     mode === 'replace'
@@ -141,9 +140,15 @@ export function DataStudioModal({
   };
 
   return (
-    <div className="fixed inset-0 z-[1200] flex items-center justify-center bg-black/65 p-3 sm:p-5 backdrop-blur-sm">
-      <div className="apple-glass flex max-h-[90vh] w-full max-w-2xl flex-col rounded-[28px] overflow-hidden">
-        <div className="flex items-center justify-between border-b border-white/8 px-5 py-4">
+    <MotionSheet
+      isOpen={isOpen}
+      onClose={onClose}
+      maxWidthClassName="max-w-2xl"
+      bodyClassName="p-5 space-y-4"
+      testId="data-studio-modal"
+      ariaLabel="数据导入导出"
+      header={
+        <div className="flex items-center justify-between border-b border-white/8 px-5 py-3">
           <div>
             <h2 className="text-sm font-semibold text-white">
               数据导入导出 · 与朋友共享旅食地图
@@ -156,14 +161,15 @@ export function DataStudioModal({
           <button
             type="button"
             onClick={onClose}
+            aria-label="关闭数据导入导出"
             className="rounded-full p-1.5 text-zinc-400 hover:bg-white/10 hover:text-white cursor-pointer"
           >
             <X className="h-5 w-5" />
           </button>
         </div>
-
-        <div className="thin-scroll flex-1 overflow-y-auto p-5 space-y-4">
-          {feedback && (
+      }
+    >
+      {feedback && (
             <div
               className={`rounded-2xl px-4 py-3 text-xs font-medium border ${
                 feedback.type === 'ok'
@@ -367,8 +373,6 @@ export function DataStudioModal({
               </button>
             )}
           </section>
-        </div>
-      </div>
-    </div>
+    </MotionSheet>
   );
 }

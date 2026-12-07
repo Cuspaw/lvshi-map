@@ -10,6 +10,8 @@ import {
   Smartphone,
   X,
 } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
+import { APPLE_SPRING, MotionSheet } from './MotionSheet';
 
 type InstallEnvironment =
   | 'inapp'
@@ -178,42 +180,50 @@ export function AddToHomeScreenBanner({
   onAction,
   onDismiss,
 }: AddToHomeScreenBannerProps) {
-  if (!visible) return null;
-
   return (
-    <div
-      data-testid="a2hs-banner"
-      className="pointer-events-auto apple-glass fixed bottom-[calc(var(--sab)+72px)] left-3 right-14 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 sm:w-full max-w-[368px] z-[995] flex items-center gap-2 rounded-2xl border border-amber-400/25 px-2.5 py-2 shadow-2xl"
-    >
-      <img
-        src="./apple-touch-icon.png"
-        alt="Travel Food"
-        className="h-8 w-8 shrink-0 rounded-[9px] shadow-md ring-1 ring-white/15"
-      />
-      <div className="min-w-0 flex-1">
-        <div className="truncate text-xs font-semibold text-white">
-          存到手机桌面 · Travel Food
+    <AnimatePresence>
+      {visible && (
+        <div className="pointer-events-none fixed bottom-[calc(var(--sab)+72px)] left-3 right-14 sm:left-0 sm:right-0 sm:mx-auto sm:w-full max-w-[368px] z-[995]">
+          <motion.div
+            data-testid="a2hs-banner"
+            initial={{ opacity: 0, y: 24, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 20, scale: 0.96 }}
+            transition={APPLE_SPRING}
+            className="pointer-events-auto apple-glass flex items-center gap-2 rounded-2xl border border-amber-400/25 px-2.5 py-2 shadow-2xl"
+          >
+            <img
+              src="./apple-touch-icon.png"
+              alt="Travel Food"
+              className="h-8 w-8 shrink-0 rounded-[9px] shadow-md ring-1 ring-white/15"
+            />
+            <div className="min-w-0 flex-1">
+              <div className="truncate text-xs font-semibold text-white">
+                存到手机桌面 · Travel Food
+              </div>
+              <div className="truncate text-[10px] text-zinc-400">
+                隐藏地址栏，像 App 一样全屏查店
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={onAction}
+              className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-[11px] font-semibold text-zinc-950 hover:bg-amber-400 active:scale-[0.98] transition cursor-pointer"
+            >
+              {canNativeInstall ? '一键安装' : '看教程'}
+            </button>
+            <button
+              type="button"
+              onClick={onDismiss}
+              aria-label="暂不添加到主屏幕"
+              className="shrink-0 rounded-full p-1 text-zinc-400 hover:bg-white/10 hover:text-white transition cursor-pointer"
+            >
+              <X className="h-3.5 w-3.5" />
+            </button>
+          </motion.div>
         </div>
-        <div className="truncate text-[10px] text-zinc-400">
-          隐藏地址栏，像 App 一样全屏查店
-        </div>
-      </div>
-      <button
-        type="button"
-        onClick={onAction}
-        className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-[11px] font-semibold text-zinc-950 hover:bg-amber-400 active:scale-[0.98] transition cursor-pointer"
-      >
-        {canNativeInstall ? '一键安装' : '看教程'}
-      </button>
-      <button
-        type="button"
-        onClick={onDismiss}
-        aria-label="暂不添加到主屏幕"
-        className="shrink-0 rounded-full p-1 text-zinc-400 hover:bg-white/10 hover:text-white transition cursor-pointer"
-      >
-        <X className="h-3.5 w-3.5" />
-      </button>
-    </div>
+      )}
+    </AnimatePresence>
   );
 }
 
@@ -250,16 +260,19 @@ export function AddToHomeScreenModal({
     }
   }, [isOpen, env]);
 
-  if (!isOpen) return null;
-
   return (
-    <div className="fixed inset-0 z-[1350] flex items-center justify-center bg-black/70 p-4 pt-[calc(var(--sat)+16px)] pb-[calc(var(--sab)+16px)] backdrop-blur-sm">
-      <div
-        data-testid="a2hs-modal"
-        className="apple-glass flex max-h-[86vh] w-full max-w-md flex-col rounded-[28px] overflow-hidden shadow-2xl"
-      >
-        {/* Header */}
-        <div className="flex items-center justify-between border-b border-white/8 px-5 py-3.5">
+    <MotionSheet
+      isOpen={isOpen}
+      onClose={onClose}
+      zIndexClassName="z-[1350]"
+      maxWidthClassName="max-w-md"
+      maxHeightClassName="max-h-[86vh]"
+      overlayClassName="pt-[calc(var(--sat)+16px)] pb-[calc(var(--sab)+16px)]"
+      bodyClassName="px-5 py-4 space-y-4"
+      testId="a2hs-modal"
+      ariaLabel="添加到手机主屏幕"
+      header={
+        <div className="flex items-center justify-between border-b border-white/8 px-5 py-3">
           <div className="flex items-center gap-2">
             <Smartphone className="h-4 w-4 text-amber-400" />
             <h2 className="text-sm font-semibold text-white">
@@ -275,10 +288,30 @@ export function AddToHomeScreenModal({
             <X className="h-4 w-4" />
           </button>
         </div>
-
-        {/* Body */}
-        <div className="thin-scroll flex-1 overflow-y-auto px-5 py-4 space-y-4">
-          {/* App Preview Tile */}
+      }
+      footer={
+        <div className="flex items-center justify-between gap-2 border-t border-white/8 px-5 py-3">
+          <button
+            type="button"
+            onClick={() => {
+              onDismissForever();
+              onClose();
+            }}
+            className="text-[11px] text-zinc-400 hover:text-zinc-200 transition cursor-pointer"
+          >
+            不再自动提醒
+          </button>
+          <button
+            type="button"
+            onClick={onClose}
+            className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-zinc-200 transition cursor-pointer"
+          >
+            我知道了
+          </button>
+        </div>
+      }
+    >
+      {/* App Preview Tile */}
           <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5">
             <div className="flex flex-col items-center gap-1 shrink-0">
               <img
@@ -463,29 +496,6 @@ export function AddToHomeScreenModal({
               </div>
             </div>
           )}
-        </div>
-
-        {/* Footer */}
-        <div className="flex items-center justify-between gap-2 border-t border-white/8 px-5 py-3">
-          <button
-            type="button"
-            onClick={() => {
-              onDismissForever();
-              onClose();
-            }}
-            className="text-[11px] text-zinc-400 hover:text-zinc-200 transition cursor-pointer"
-          >
-            不再自动提醒
-          </button>
-          <button
-            type="button"
-            onClick={onClose}
-            className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-zinc-200 transition cursor-pointer"
-          >
-            我知道了
-          </button>
-        </div>
-      </div>
-    </div>
+    </MotionSheet>
   );
 }

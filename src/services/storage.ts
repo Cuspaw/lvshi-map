@@ -14,10 +14,10 @@ import {
 } from '../types';
 import { createEmptyRatings } from '../utils/ratings';
 
-export const CURRENT_SEED_REVISION = 'multi-8bloggers-20261207-strict';
+export const CURRENT_SEED_REVISION = 'multi-8bloggers-20261207-v2';
 
 export const STORAGE_KEYS = {
-  dataset: 'lvshi_map_multi_v9',
+  dataset: 'lvshi_map_multi_v10',
   nickname: 'lvshi_map_nickname_v2',
   tileProvider: 'lvshi_map_tile_v2',
 } as const;
@@ -91,10 +91,16 @@ export function loadDataset(): AppDataset {
     ) {
       return cloneSeed();
     }
+    const seedBloggerMap = new Map(SEED_DATASET.bloggers.map((b) => [b.id, b]));
     return {
       version: parsed.version ?? 2,
       seedRevision: CURRENT_SEED_REVISION,
-      bloggers: parsed.bloggers,
+      bloggers: parsed.bloggers.map((b) => {
+        const seedContributor = seedBloggerMap.get(b.id)?.contributor;
+        return seedContributor
+          ? { ...b, contributor: seedContributor }
+          : b;
+      }),
       places: parsed.places.map(normalizePlace),
     };
   } catch {

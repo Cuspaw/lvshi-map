@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from 'react';
+import { useRef, useState, type CSSProperties } from 'react';
 import {
   Clock,
   Copy,
@@ -15,6 +15,7 @@ import {
   Users,
   X,
 } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   BUSINESS_STATUS_META,
   CATEGORY_META,
@@ -35,10 +36,11 @@ import { getAmapNavUrl, getGoogleMapsNavUrl } from '../utils/coordTransform';
 import { isCloudSyncEnabled } from '../services/cloudSync';
 import { computePlaceSummary } from '../utils/ratings';
 import { AppleEmoji } from './AppleEmoji';
+import { APPLE_SPRING, useIsMobile, useSwipeToDismiss } from './MotionSheet';
 import { StarRatingRow } from './StarRatingRow';
 
 interface PlaceDetailDrawerProps {
-  place: Place;
+  place: Place | null;
   bloggers: Blogger[];
   nickname: string;
   onChangeNickname: (name: string) => void;
@@ -69,7 +71,16 @@ const DIM_ORDER: RatingDimensionKey[] = [
   'experience',
 ];
 
-export function PlaceDetailDrawer({
+export function PlaceDetailDrawer(props: PlaceDetailDrawerProps) {
+  const { place } = props;
+  return (
+    <AnimatePresence>
+      {place && <PlaceDetailDrawerContent key={place.id} {...props} place={place} />}
+    </AnimatePresence>
+  );
+}
+
+function PlaceDetailDrawerContent({
   place,
   bloggers,
   nickname,
@@ -85,11 +96,20 @@ export function PlaceDetailDrawer({
   onDeletePlace,
   onCopyAddress,
   topOffset = 60,
-}: PlaceDetailDrawerProps) {
+}: Omit<PlaceDetailDrawerProps, 'place'> & { place: Place }) {
   const [noteContent, setNoteContent] = useState('');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [editingRatings, setEditingRatings] = useState(false);
+
+  const isMobile = useIsMobile(768);
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const { y: dragY, handleHeaderPointerDown } = useSwipeToDismiss({
+    enabled: isMobile,
+    isOpen: true,
+    onDismiss: onClose,
+    scrollRef,
+  });
 
   const bloggerMap = new Map(bloggers.map((b) => [b.id, b]));
   const cat = CATEGORY_META[place.category];
@@ -121,14 +141,30 @@ export function PlaceDetailDrawer({
   };
 
   return (
-    <aside
-      data-testid="place-detail-drawer"
+    <motion.div
+      initial={
+        isMobile ? { y: '100%', opacity: 0.92 } : { x: 40, opacity: 0 }
+      }
+      animate={{ x: 0, y: 0, opacity: 1 }}
+      exit={
+        isMobile ? { y: '100%', opacity: 0.92 } : { x: 40, opacity: 0 }
+      }
+      transition={APPLE_SPRING}
       style={{ '--drawer-top': `${topOffset}px` } as CSSProperties}
-      className="pointer-events-auto apple-glass absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto max-h-[calc(100%-var(--sat)-var(--sab)-76px)] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1020] flex md:w-[410px] lg:w-[436px] flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
+      className="pointer-events-none absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto max-h-[calc(100%-var(--sat)-var(--sab)-76px)] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1020] flex md:w-[410px] lg:w-[436px]"
     >
-      <div className="md:hidden mx-auto mt-2 mb-0.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />
-      {/* Header */}
-      <div className="border-b border-white/8 px-5 pt-4 pb-4 bg-gradient-to-b from-white/[0.04] to-transparent">
+      <motion.aside
+        data-testid="place-detail-drawer"
+        style={isMobile ? { y: dragY } : undefined}
+        className="pointer-events-auto apple-glass flex w-full max-h-full flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
+      >
+        <div
+          onPointerDown={handleHeaderPointerDown}
+          className="shrink-0 select-none touch-none md:touch-auto cursor-grab md:cursor-auto active:cursor-grabbing md:active:cursor-auto"
+        >
+          <div className="md:hidden mx-auto mt-2 mb-0.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />
+          {/* Header */}
+          <div className="border-b border-white/8 px-5 pt-4 pb-4 bg-gradient-to-b from-white/[0.04] to-transparent">
         <div className="flex items-start justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
             <span
@@ -222,10 +258,14 @@ export function PlaceDetailDrawer({
             </div>
           </div>
         )}
-      </div>
+          </div>
+        </div>
 
-      {/* Scrollable Body */}
-      <div className="thin-scroll flex-1 overflow-y-auto px-5 py-4 space-y-5">
+        {/* Scrollable Body */}
+        <div
+          ref={scrollRef}
+          className="thin-scroll flex-1 overflow-y-auto overflow-x-hidden px-5 py-4 space-y-5"
+        >
         {/* Avoid or Controversy Alert */}
         {summary.isAvoid && (
           <div className="rounded-2xl border border-red-500/40 bg-red-500/15 p-3.5 space-y-1">
@@ -760,6 +800,7 @@ export function PlaceDetailDrawer({
           )}
         </section>
       </div>
-    </aside>
+      </motion.aside>
+    </motion.div>
   );
 }

@@ -9,6 +9,7 @@ import {
   Smartphone,
   X,
 } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   BUSINESS_STATUS_META,
   CATEGORY_META,
@@ -23,6 +24,7 @@ import {
 } from '../types';
 import { computePlaceSummary } from '../utils/ratings';
 import { AppleEmoji } from './AppleEmoji';
+import { APPLE_SPRING, useIsMobile, useSwipeToDismiss } from './MotionSheet';
 
 interface SidebarPanelProps {
   places: Place[];
@@ -89,6 +91,15 @@ export function SidebarPanel({
   const [cityQuery, setCityQuery] = useState('');
   const cityPickerRef = useRef<HTMLDivElement>(null);
   const citySearchInputRef = useRef<HTMLInputElement>(null);
+  const listScrollRef = useRef<HTMLDivElement>(null);
+  const isMobile = useIsMobile(768);
+
+  const { y: dragY, handleHeaderPointerDown } = useSwipeToDismiss({
+    enabled: isMobile,
+    isOpen,
+    onDismiss: onToggleOpen,
+    scrollRef: listScrollRef,
+  });
 
   useEffect(() => {
     if (!cityPickerOpen) return;
@@ -163,31 +174,69 @@ export function SidebarPanel({
     });
   };
 
-  // Collapsed Apple pill (bottom-center on mobile, top-left on desktop)
-  if (!isOpen) {
-    return (
-      <button
-        type="button"
-        data-testid="sidebar-reopen-btn"
-        onClick={onToggleOpen}
-        className="pointer-events-auto apple-glass absolute bottom-[calc(var(--sab)+20px)] left-1/2 -translate-x-1/2 md:bottom-auto md:top-3.5 md:left-3.5 md:translate-x-0 z-[1000] flex items-center gap-2 rounded-full px-4 py-2.5 md:px-3.5 md:py-2 text-xs font-semibold text-zinc-100 hover:bg-white/10 transition cursor-pointer shadow-2xl whitespace-nowrap"
-      >
-        <AppleEmoji emoji="🧭" size={16} />
-        <span className="md:hidden">搜店 · 列表</span>
-        <span className="hidden md:inline">旅食地图</span>
-        <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] tabular-nums text-zinc-300">
-          {places.length}
-        </span>
-        <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
-      </button>
-    );
-  }
-
   return (
-    <aside className="pointer-events-auto apple-glass absolute inset-x-3 top-[calc(var(--sat)+10px)] bottom-[calc(var(--sab)+10px)] md:inset-x-auto md:top-3.5 md:bottom-3.5 md:left-3.5 z-[1010] md:z-[1000] flex md:w-[348px] flex-col rounded-[24px] md:rounded-[26px] overflow-visible">
-      {/* Header: Brand + Search + City + Status */}
-      <div className="px-4 pt-3.5 pb-3 space-y-2.5 border-b border-white/8">
-        <div className="flex items-center justify-between">
+    <AnimatePresence mode="wait">
+      {!isOpen ? (
+        <motion.div
+          key="sidebar-collapsed"
+          initial={
+            isMobile
+              ? { opacity: 0, y: 20, scale: 0.94 }
+              : { opacity: 0, x: -24, scale: 0.95 }
+          }
+          animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+          exit={
+            isMobile
+              ? { opacity: 0, y: 16, scale: 0.94 }
+              : { opacity: 0, x: -24, scale: 0.95 }
+          }
+          transition={APPLE_SPRING}
+          className="pointer-events-none absolute bottom-[calc(var(--sab)+20px)] inset-x-0 md:inset-x-auto md:bottom-auto md:top-3.5 md:left-3.5 z-[1000] flex justify-center md:block"
+        >
+          <button
+            type="button"
+            data-testid="sidebar-reopen-btn"
+            onClick={onToggleOpen}
+            className="pointer-events-auto apple-glass flex items-center gap-2 rounded-full px-4 py-2.5 md:px-3.5 md:py-2 text-xs font-semibold text-zinc-100 hover:bg-white/10 transition cursor-pointer shadow-2xl whitespace-nowrap"
+          >
+            <AppleEmoji emoji="🧭" size={16} />
+            <span className="md:hidden">搜店 · 列表</span>
+            <span className="hidden md:inline">旅食地图</span>
+            <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] tabular-nums text-zinc-300">
+              {places.length}
+            </span>
+            <ChevronRight className="h-3.5 w-3.5 text-zinc-400" />
+          </button>
+        </motion.div>
+      ) : (
+        <motion.div
+          key="sidebar-expanded"
+          initial={
+            isMobile
+              ? { y: '100%', opacity: 0.92 }
+              : { x: -372, opacity: 0 }
+          }
+          animate={{ x: 0, y: 0, opacity: 1 }}
+          exit={
+            isMobile
+              ? { y: '100%', opacity: 0.92 }
+              : { x: -372, opacity: 0 }
+          }
+          transition={APPLE_SPRING}
+          className="pointer-events-none absolute inset-x-3 top-[calc(var(--sat)+10px)] bottom-[calc(var(--sab)+10px)] md:inset-x-auto md:top-3.5 md:bottom-3.5 md:left-3.5 z-[1010] md:z-[1000] flex md:w-[348px]"
+        >
+          <motion.aside
+            style={isMobile ? { y: dragY } : undefined}
+            className="pointer-events-auto apple-glass flex w-full h-full flex-col rounded-[24px] md:rounded-[26px] overflow-visible"
+          >
+            {/* Header: Grabber + Brand + Search + City + Status */}
+            <div className="px-4 pt-2 md:pt-3.5 pb-3 space-y-2.5 border-b border-white/8">
+              <div
+                onPointerDown={handleHeaderPointerDown}
+                className="select-none touch-none md:touch-auto cursor-grab md:cursor-auto active:cursor-grabbing md:active:cursor-auto"
+              >
+                <div className="md:hidden mx-auto mb-2 h-1 w-10 rounded-full bg-white/25" />
+                <div className="flex items-center justify-between">
           <div className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400/25 to-orange-500/25 border border-amber-400/30 shadow-md shadow-amber-500/15">
               <AppleEmoji emoji="🧭" size={20} />
@@ -224,6 +273,7 @@ export function SidebarPanel({
               <span className="md:hidden text-[11px] font-medium">看地图</span>
             </button>
           </div>
+        </div>
         </div>
 
         {/* Selected Blogger Contributor Attribution Banner (Scheme B) */}
@@ -371,8 +421,16 @@ export function SidebarPanel({
               </button>
             )}
 
-            {cityPickerOpen && (
-              <div className="apple-glass absolute top-full left-0 right-0 mt-2 z-[1250] rounded-2xl border border-white/12 p-2.5 shadow-2xl">
+            <AnimatePresence>
+              {cityPickerOpen && (
+                <motion.div
+                  initial={{ opacity: 0, scale: 0.95, y: -6 }}
+                  animate={{ opacity: 1, scale: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95, y: -6 }}
+                  transition={APPLE_SPRING}
+                  style={{ transformOrigin: 'top center' }}
+                  className="apple-glass absolute top-full left-0 right-0 mt-2 z-[1250] rounded-2xl border border-white/12 p-2.5 shadow-2xl"
+                >
                 <div className="relative mb-2">
                   <Search className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-zinc-500" />
                   <input
@@ -442,8 +500,9 @@ export function SidebarPanel({
                     })
                   )}
                 </div>
-              </div>
-            )}
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
         )}
 
@@ -534,8 +593,16 @@ export function SidebarPanel({
           </div>
         </div>
 
-        {showAdvanced && (
-          <div className="space-y-2 rounded-2xl bg-white/5 p-2.5 border border-white/8">
+        <AnimatePresence initial={false}>
+          {showAdvanced && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+              className="overflow-hidden"
+            >
+              <div className="space-y-2 rounded-2xl bg-white/5 p-2.5 border border-white/8">
             <div className="flex flex-wrap gap-1">
               {(Object.keys(CATEGORY_META) as PlaceCategory[]).map((cat) => {
                 const meta = CATEGORY_META[cat];
@@ -594,13 +661,18 @@ export function SidebarPanel({
                   </button>
                 );
               })}
+              </div>
             </div>
-          </div>
-        )}
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
 
       {/* Scrollable Place List */}
-      <div className="thin-scroll flex-1 overflow-y-auto p-3 space-y-2.5">
+      <div
+        ref={listScrollRef}
+        className="thin-scroll flex-1 overflow-y-auto overflow-x-hidden p-3 space-y-2.5"
+      >
         {places.length === 0 ? (
           <div className="flex flex-col items-center justify-center py-14 px-4 text-center">
             <AppleEmoji emoji="🔎" size={28} className="mb-2 opacity-75" />
@@ -775,6 +847,9 @@ export function SidebarPanel({
           })
         )}
       </div>
-    </aside>
+          </motion.aside>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }
