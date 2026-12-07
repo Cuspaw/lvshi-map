@@ -14,10 +14,10 @@ import {
 } from '../types';
 import { createEmptyRatings } from '../utils/ratings';
 
-export const CURRENT_SEED_REVISION = 'multi-4bloggers-20261207';
+export const CURRENT_SEED_REVISION = 'multi-5bloggers-20261207b';
 
 export const STORAGE_KEYS = {
-  dataset: 'lvshi_map_multi_v6',
+  dataset: 'lvshi_map_multi_v7',
   nickname: 'lvshi_map_nickname_v2',
   tileProvider: 'lvshi_map_tile_v2',
 } as const;

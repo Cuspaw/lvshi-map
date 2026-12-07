@@ -1,0 +1,3663 @@
+{
+  "blogger": {
+    "id": "blogger-caomeixiong",
+    "name": "杨草莓熊",
+    "handle": "@Xuehongbei",
+    "avatarEmoji": "🍓",
+    "avatarColor": "#FF375F",
+    "specialty": "蓝带高级甜品师 · 全国宝藏烘焙与甜品深度探店",
+    "bio": "268.5万粉丝，4106.8万获赞，蓝带(Le Cordon Bleu)毕业高级甜品师，抖音号Xuehongbei；已严格筛选并收录近一年（2025-12-07 至 2026-12-07）全部实体探店视频，自动剔除甜品节预告、黑巧/生鲜电商开箱及科普访谈等非探店内容。",
+    "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAALaXyhCPB8R2KFQQSw2QJYr5DJgiBsckcaPKTmAQvFL6fGEdqukshuBtJAjEBVmUV"
+  },
+  "places": [
+    {
+      "id": "cmx-jn-yuanmaitian",
+      "name": "源麦甜·品质千层(济南天桥明湖西路店)",
+      "city": "济南",
+      "district": "天桥区",
+      "subArea": "明湖西路/小纬北路",
+      "address": "济南市天桥区明湖西路与小纬北路交叉口东120米(源自烟台品牌分店，视频购自济南门店)",
+      "lat": 36.6785,
+      "lng": 116.9954,
+      "category": "cafe",
+      "avgPrice": 55,
+      "mustOrder": [
+        "芒果榴莲血糯米蛋糕",
+        "当季全草莓千层"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7714914922878927473",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "大XXXX！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7714914922878927473",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "实惠大份芒果榴莲血糯米蛋糕55元/份、1259克"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "芒果和榴莲品质不错，血糯米与安佳动物奶油新鲜、甜度适中"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "110元购两份性价比极高；评论指水果非当季时品控会波动"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "55元芒果榴莲血糯米蛋糕足足1259克，安佳奶油配新鲜水果，选对当季款就很开心。",
+          "warningNote": "评论反馈该品牌品控受水果季节影响（如芒果酸度会波动），优先买当季草莓/芒果款。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 136000,
+          "publishedAt": "2026-12-03"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-03",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-fengren",
+      "name": "丰稔日式面包(青岛市南闽江路店)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "闽江路/奥帆中心",
+      "address": "青岛市市南区闽江路90号甲",
+      "lat": 36.0686,
+      "lng": 120.3754,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "日式红豆饼",
+        "棉花吐司"
+      ],
+      "avoidDishes": [
+        "生巧大碗(偏甜)",
+        "激冻金卡巴塔(偏咸腻)",
+        "全麦海盐卷"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7708299994147188962",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "社区小店的特色没凸显出来… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7708299994147188962",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3,
+              "reason": "社区小店特色不突出，仅十元内平价款值得买，且前台服务遭差评"
+            },
+            "dishes": {
+              "score": 3,
+              "reason": "日式红豆饼和棉花吐司湿润柔软，多款高价夹馅包过甜或偏咸"
+            },
+            "value": {
+              "score": 3,
+              "reason": "平价小面包10元内划算，高价单品性价比偏低"
+            },
+            "experience": {
+              "score": 2,
+              "reason": "评论高赞集体吐槽前台长辈店员态度差、坏事且老板不服气"
+            }
+          },
+          "highlightQuote": "十元以下日式红豆饼与棉花吐司性价比不错，但高价单品欠佳且评论吐槽服务体验。",
+          "warningNote": "高赞评论指「三令五申不要让家长辈干前台」导致口碑受损；点单避开过甜高价款。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 52000,
+          "publishedAt": "2026-11-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-15",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-pierepublic",
+      "name": "PieRepublic 派共和甜品(青岛点位)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "青岛市区(具体门牌待核实)",
+      "address": "山东省青岛市(店主评论真诚回应并调整配方，具体街区出行前核实高德)",
+      "lat": 36.0712,
+      "lng": 120.3834,
+      "category": "cafe",
+      "avgPrice": 38,
+      "mustOrder": [
+        "红柑橘卡仕达派",
+        "芝麻柿子奶麻薯",
+        "嘉利宝黑巧巴斯克"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7707367929504314545",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "以后吃不到了可怎么办？ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7707367929504314545",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "用料极狠甚至被调侃“开店没算成本”，性价比高且店主诚恳听劝"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "嘉利宝黑巧巴斯克浓郁、柑橘派轻盈清香，当日芒果略酸与麻薯偏粉后店主已致谢改方"
+            },
+            "value": {
+              "score": 5,
+              "reason": "定价实惠、餐具与进口原料成本高"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "店主互动极其真诚，获评论区一致好感"
+            }
+          },
+          "highlightQuote": "被网友调侃「老板开店不算成本」的诚意甜品小店，当期生果小瑕疵也被店主迅速改方。",
+          "warningNote": "偶遇部分水果批次偏酸，店主已在评论区公开说明修改麻薯配比并加强来货品控。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 140000,
+          "publishedAt": "2026-11-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-13",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-yt-dawei",
+      "name": "大魏面包店(烟台手作平价私房)",
+      "city": "烟台",
+      "district": "芝罘区",
+      "subArea": "烟台市区快团团/私房片区",
+      "address": "山东省烟台市(快团团及本地私房宝藏店，具体门店待核实)",
+      "lat": 37.5355,
+      "lng": 121.3862,
+      "category": "cafe",
+      "avgPrice": 12,
+      "mustOrder": [
+        "菌菇潮汕肉饼恰巴塔",
+        "咸蛋黄奶酥碱水球",
+        "生吐司",
+        "原味盐卷"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7705507166689583011",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "价格便宜，不代表品质差！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7705507166689583011",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "价格便宜不代表品质差，高频日常碳水宝藏店"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "菌菇潮汕肉饼恰巴塔(14元)糯弹咸香，碱水球(9元)馅足、盐卷(8元)壳脆"
+            },
+            "value": {
+              "score": 5,
+              "reason": "单价8-14元极其亲民，评论区老客狂求快团团码"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“价格便宜不代表品质差！” 14元潮汕肉饼恰巴塔、8元生吐司与盐卷堪称平价标杆。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 67000,
+          "publishedAt": "2026-11-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-08",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-xiaogong",
+      "name": "小宫面包研究所(青岛漳州二路总店·避雷)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "漳州二路/麦凯乐商圈",
+      "address": "青岛市市南区漳州二路66号甲",
+      "lat": 36.0662,
+      "lng": 120.3958,
+      "category": "cafe",
+      "avgPrice": 35,
+      "mustOrder": [],
+      "avoidDishes": [
+        "多款同质化统一面团面包",
+        "咖啡包(被评干瘪扁塌)"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 0,
+      "avoidReason": "价格偏贵但多款面包被指同一面团敷衍成型、口感差，博主与评论区高赞一致避雷。",
+      "videos": [
+        {
+          "id": "vid-7705150922402281401",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "这钱花的…比丢了还难受！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7705150922402281401",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 1.5,
+              "reason": "博主直呼「这钱花的比丢了还难受」，本地高赞同鸣踩雷"
+            },
+            "dishes": {
+              "score": 1.5,
+              "reason": "多款面包疑用同一块面团批量制作，口感回弹干瘪、味同嚼蜡"
+            },
+            "value": {
+              "score": 1.5,
+              "reason": "价格不便宜但品质远不匹配，网友庆幸“终于有人说真话”"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“这钱花的…比丢了还难受！” 博主实名避雷，评论区本地食客纷纷附议名过其实。",
+          "warningNote": "高踩雷预警，斜对面即是同视频曾好评的 Rise 面包，建议绕行避坑。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 156000,
+          "publishedAt": "2026-11-07"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-lebanna",
+      "name": "青岛某网红师承争议面包店(乐邦娜/日系传承)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "青岛市区(待核实精准门店)",
+      "address": "山东省青岛市市区(视频吐槽号称青岛最好面包店、评论指日本师傅走后水准下降)",
+      "lat": 36.0692,
+      "lng": 120.3911,
+      "category": "cafe",
+      "avgPrice": 38,
+      "mustOrder": [],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7701785475460117861",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "青岛最好的面包店？这老板真敢说啊… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7701785475460117861",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 2.5,
+              "reason": "质疑号称“青岛最好面包店”噱头，整体仅属普通水平"
+            },
+            "dishes": {
+              "score": 2.5,
+              "reason": "不如早年日本师傅亲自制作时期，现出品较普通不惊艳"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "定价偏网红价位，性价比一般"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“青岛最好的面包店？这老板真敢说啊…” 本地网友直言日本师傅离开后远不如从前。",
+          "warningNote": "博主质疑店方过度宣传；本地食客评论称味道普通、远逊师傅时期。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 102000,
+          "publishedAt": "2026-10-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-29",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sh-sabi805",
+      "name": "Sabi.805(上海长宁利西路店)",
+      "city": "上海",
+      "district": "长宁区",
+      "subArea": "中山公园/愚园路利西路",
+      "address": "上海市长宁区利西路152号5幢2楼2C室",
+      "lat": 31.2181,
+      "lng": 121.4256,
+      "category": "cafe",
+      "avgPrice": 55,
+      "mustOrder": [
+        "香草籽泡芙(48元)",
+        "獭祭白蛋糕(58元)"
+      ],
+      "avoidDishes": [
+        "威士忌布朗尼(酒味呛苦)"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7695218347118772913",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "48/个泡芙，把顾客吃成了员工… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7695218347118772913",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "泡芙与獭祭白甜品水准出众但单价高、店面狭小"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "香草籽泡芙酥脆轻盈、獭祭白米香椰香清爽；布朗尼威士忌过呛"
+            },
+            "value": {
+              "score": 3,
+              "reason": "泡芙48元/个、蛋糕58元/块，属上海高价梯队"
+            },
+            "experience": {
+              "score": 2.5,
+              "reason": "评论吐槽门店位置隐蔽且又破又挤，带长辈去体验不佳"
+            }
+          },
+          "highlightQuote": "48元一个香草籽泡芙把顾客吃成“员工”，用料足味道独特但门面偏挤、沪上高消费。",
+          "warningNote": "老居民楼/园区二楼空间又破又挤且人均高，专程打卡需降低环境期待。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 54000,
+          "publishedAt": "2026-10-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-11",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sh-7riverlight",
+      "name": "7riverlight(上海静安陕西北路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "陕西北路/江宁路",
+      "address": "上海市静安区陕西北路819号",
+      "lat": 31.2387,
+      "lng": 121.4442,
+      "category": "cafe",
+      "avgPrice": 65,
+      "mustOrder": [
+        "健力士苏打面包",
+        "斯康配德文奶油",
+        "黑啤蛋糕",
+        "烟熏海盐安曼",
+        "蜂蜜可颂"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7692847262640561649",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "一个面包133！沪币…还是遥遥领先 #美食 #甜品 #甜品小学生 #看看青春的模样 #dou爱申活",
+          "douyinUrl": "https://www.douyin.com/video/7692847262640561649",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "虽现“一个面包138沪币”高价，但品质顶级且“不烧心”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "全线5款无一拉胯：斯康配德文奶油蓬松、黑啤蛋糕绵密无油腻、海盐安曼喷香"
+            },
+            "value": {
+              "score": 3,
+              "reason": "价格非常高昂(司康56/苏打面包138)，仅适合对用料极为挑剔的受众"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“一个面包138！沪币还是遥遥领先”，但用料顶级且吃完「不烧心」，品质对得起定价。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 96000,
+          "publishedAt": "2026-10-05"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-05",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-bj-uncovered-avoid",
+      "name": "北京某知名开放式陈列面包店(待核名·避雷)",
+      "city": "北京",
+      "district": "朝阳区",
+      "subArea": "北京热门商圈(待核实具体店名)",
+      "address": "北京市(视频购7个面包共115元，含青苹果莳萝、芋泥大鼓等品)",
+      "lat": 39.9205,
+      "lng": 116.4373,
+      "category": "cafe",
+      "avgPrice": 20,
+      "mustOrder": [],
+      "avoidDishes": [
+        "青苹果莳萝(口感韧淡)",
+        "芋泥大鼓(发酸黏腻)"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 0,
+      "avoidReason": "无遮盖陈列不卫生、产品风干且多款发酸黏腻，博主罕见全片皱眉差评避雷。",
+      "videos": [
+        {
+          "id": "vid-7691164737523152241",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "这就是北京面包的天花板了吗！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7691164737523152241",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 1.5,
+              "reason": "博主全程皱眉吐槽，质问“这就是北京面包的天花板了吗”"
+            },
+            "dishes": {
+              "score": 1.5,
+              "reason": "青苹果莳萝口感偏韧乏味，芋泥大鼓外干里湿且发酸黏腻，面团状态不佳"
+            },
+            "value": {
+              "score": 2,
+              "reason": "花115元买7个但整体品质退步严重"
+            },
+            "experience": {
+              "score": 1.5,
+              "reason": "明确点名批评面包无遮盖裸露陈列不卫生且风干变差"
+            }
+          },
+          "highlightQuote": "“这就是北京面包的天花板了吗！” 全程皱眉，无遮盖陈列卫生堪忧、面团发酸黏腻。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 45000,
+          "publishedAt": "2026-09-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-30",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-jn-xiaoquexing",
+      "name": "小确幸蛋糕(济南历下县西巷店)",
+      "city": "济南",
+      "district": "历下区",
+      "subArea": "大明湖/县西巷",
+      "address": "济南市历下区县西巷(近大明湖商圈)",
+      "lat": 36.6705,
+      "lng": 117.0167,
+      "category": "cafe",
+      "avgPrice": 55,
+      "mustOrder": [
+        "全线切片小蛋糕"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7689159354864456697",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "你家什么甜品卖的好？店员：全部！ #美食 #甜品 #甜品小学生 #我的长长长假 #我的假期生活图鉴 #长长长假美食判官",
+          "douyinUrl": "https://www.douyin.com/video/7689159354864456697",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "当之无愧的好吃宝藏甜品，店员霸气放话“每款都卖得好”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "原材料极顶且极其依赖人工做工，吃着完全“不烧心”"
+            },
+            "value": {
+              "score": 3,
+              "reason": "单价较高，但高赞老客公认一分钱一分货"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“你家什么甜品卖得好？店员：全部！” 原材料极顶且吃着不烧心。",
+          "warningNote": "评论中有早期老客提及曾疑似换过老板，但目前口碑依然极稳、用料讲究。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 141000,
+          "publishedAt": "2026-09-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-25",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-rise",
+      "name": "Rise 面包店(青岛漳州二路片区)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "漳州二路",
+      "address": "青岛市市南区漳州二路(麦凯乐周边/小宫面包斜对面)",
+      "lat": 36.0704,
+      "lng": 120.3985,
+      "category": "cafe",
+      "avgPrice": 22,
+      "mustOrder": [
+        "话梅碱水结(12元)",
+        "牛板筋恰巴塔",
+        "晾辣椒牛肉条(22元)",
+        "黑芝麻五重米"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7687456289987621041",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "今天我是被拉去大采购的… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7687456289987621041",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "粉丝“大采购式”安利给博主的宝藏烘焙，整体调味在线"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "话梅碱水(12元)越嚼越香最受好评，牛板筋恰巴塔与黑芝麻五重米获本地人狂赞"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "单品12-22元定价合理"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“今天我是被拉去大采购的…” 12元话梅碱水与牛板筋恰巴塔大获本地高赞认同。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 37000,
+          "publishedAt": "2026-09-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-20",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-bj-haveabread",
+      "name": "来个面包 haveabread 酵醒(北京社区私房)",
+      "city": "北京",
+      "district": "朝阳区",
+      "subArea": "北京社区店(具体门牌待核实)",
+      "address": "北京市(分线下10元左右平价社区款与线上高阶隐藏款，门店致谢互动)",
+      "lat": 39.9348,
+      "lng": 116.4163,
+      "category": "cafe",
+      "avgPrice": 12,
+      "mustOrder": [
+        "10元级线下平价社区面包",
+        "线上高阶用料隐藏款"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7684865296742627963",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "社区小面包、还有“两幅面孔”？！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7684865296742627963",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“一店两面孔”商业模式极其聪明：线下10元守社区、线上做高阶精品"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "真材实料且店主虚心承认当天部分面包略发大并立刻反思改进"
+            },
+            "value": {
+              "score": 5,
+              "reason": "线下日常包约10元左右，性价比在北京极高"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "前厅服务热情、店主感恩真诚，社区氛围极好"
+            }
+          },
+          "highlightQuote": "北京良心社区店：线下10元左右守住高性价比，线上靠高阶隐藏款展现匠心。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 44000,
+          "publishedAt": "2026-09-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-13",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-amore",
+      "name": "Amore Cafe & Bakery(青岛海信广场周边)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "澳门路海信广场",
+      "address": "青岛市市南区澳门路117号海信广场商圈附近",
+      "lat": 36.0582,
+      "lng": 120.3837,
+      "category": "cafe",
+      "avgPrice": 48,
+      "mustOrder": [
+        "东京香蕉蛋糕(25元)",
+        "柠檬小柚子拿破仑千层酥(48元)",
+        "黑松露火腿巴斯克",
+        "红茶巧克力喷砂蛋糕(58元)"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7683975621316656497",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "一间开给“家人们”的甜品店！ #美食 #甜品#甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7683975621316656497",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "开在高端商场却极度真诚，甚至被北京食客羡慕“如果在三里屯周周去”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "拿破仑果茸量大酥皮丰富、东京香蕉蓬松、巧克力丹纳浓郁"
+            },
+            "value": {
+              "score": 4,
+              "reason": "单价25-58元在海信广场商圈下用料扎实物有所值"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "十年踏实老店，主理人与店员真诚回应"
+            }
+          },
+          "highlightQuote": "“一间开给‘家人们’的甜品店！” 海信广场十年实力派，用料足到让北京网友眼馋。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 79000,
+          "publishedAt": "2026-09-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-11",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qd-chulu",
+      "name": "初炉面包(青岛城阳外围·传统欧包)",
+      "city": "青岛",
+      "district": "城阳区",
+      "subArea": "距市中心30多公里/城阳一带",
+      "address": "青岛市城阳区华东路71号金茂览秀城附近一带(大众点评近年显示有闭店记录，去前务必核实)",
+      "lat": 36.2652,
+      "lng": 120.2765,
+      "category": "cafe",
+      "avgPrice": 18,
+      "mustOrder": [
+        "1300g传统酸面包",
+        "黑巧奶酪欧包(18元)",
+        "恰巴塔(18元)",
+        "肉桂苹果乡村(22元)"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7676545019520738289",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "爱吃欧包的，100%会复购！ #美食 #甜品 #甜品小学生 #让平凡小店闪光",
+          "douyinUrl": "https://www.douyin.com/video/7676545019520738289",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“爱吃欧包的100%会复购”，距市区30公里却值得专程跑一趟"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "15岁入行老师傅做传统大欧包，高含水量湿润糯弹、肉桂苹果乡村气孔标准"
+            },
+            "value": {
+              "score": 5,
+              "reason": "单价18-22元且支持盲盒优惠，超高性价比"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“爱吃欧包的，100%会复购！” 15岁入行老板坚守传统高水合欧包，18元买到手软。",
+          "warningNote": "门店位置很偏(距市中心30+公里)且爆火后常早早售罄，另有平台显示城阳门店可能歇业/搬迁，务必核实后前往。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 127000,
+          "publishedAt": "2026-08-22"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-22",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-jn-juzhi",
+      "name": "橘制面包社(济南铁面小生·奥体/高新片区)",
+      "city": "济南",
+      "district": "历下区",
+      "subArea": "奥体中路/高新周边",
+      "address": "济南市历下区奥体中路一带",
+      "lat": 36.6661,
+      "lng": 117.1164,
+      "category": "cafe",
+      "avgPrice": 16,
+      "mustOrder": [
+        "帕斯雀牛肉鸡枞菌碱水(14元)",
+        "抹茶树莓米汉堡",
+        "柠檬凤梨米布丁米面包",
+        "杨梅抹茶司康"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7674397662716236409",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "这家店门口应该写个“拆… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7674397662716236409",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "门面简陋到调侃该写“拆”，但用料极猛、全线诚意爆棚"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "帕斯雀牛肉碱水薄皮大馅、抹茶树莓米汉堡抹茶用量惊人、米布丁大受欢迎"
+            },
+            "value": {
+              "score": 5,
+              "reason": "14元一大个碱水堪称价格屠夫，本地人哭诉买不到了"
+            },
+            "experience": {
+              "score": 3,
+              "reason": "门面简陋、产量有限很快售罄"
+            }
+          },
+          "highlightQuote": "门口简陋得像要拆迁，但14元鸡枞菌牛肉碱水、抹茶树莓米汉堡把济南吃货直接征服。",
+          "warningNote": "每日产量有限，曝光后极难抢购（本地老客哀嚎和 Vinci 一样都买不上了）。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 79000,
+          "publishedAt": "2026-08-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-16",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-jn-vinci",
+      "name": "VINCI 面包甜品咖啡(济南历下工业南路店)",
+      "city": "济南",
+      "district": "历下区",
+      "subArea": "工业南路",
+      "address": "济南市历下区工业南路",
+      "lat": 36.6793,
+      "lng": 117.0754,
+      "category": "cafe",
+      "avgPrice": 45,
+      "mustOrder": [
+        "香草榛子帕林内挞(45元)",
+        "可颂",
+        "海盐卷",
+        "原味超棉卷"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7673172924731579057",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "听网上说、这是家黑店？ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7673172924731579057",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "原本带着“网上说这是黑店”去打假，切开满屏香草籽直接现场真香"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "进口原料与法式工艺极为精湛，挞类、可颂与海盐卷水准齐飞"
+            },
+            "value": {
+              "score": 4,
+              "reason": "香草榛子挞虽45元但真材实料，“香草籽多到突然不觉得贵”"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“听网上说是黑店？” 切开满屏真香草籽瞬间反转，工艺精湛、除部分挞价高外完全值回票价。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 240000,
+          "publishedAt": "2026-08-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-12",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sh-mingtaizi6",
+      "name": "上海明太子面包6店横评(贝纳派子 / Onform / 热档烘焙)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "静安/黄浦市区烘焙巡礼",
+      "address": "上海市中心多区巡礼(含贝纳派子、Onform、热档烘焙等6家烘焙店，评论另推都恩客)",
+      "lat": 31.2267,
+      "lng": 121.4499,
+      "category": "cafe",
+      "avgPrice": 22,
+      "mustOrder": [
+        "明太子法棍",
+        "各店招牌明太子咸包"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7671366937955816113",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "一条视频，找出上海最好吃的明太子面包！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7671366937955816113",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "横向盲测沪上6家明太子面包（贝纳派子/Onform/热档烘焙等），鼓励风味创新"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "涵盖法棍派系、软欧派系与创意搭配；评论区高赞额外力挺「都恩客」明太子法棍"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "一次测评6家上海明太子面包（贝纳派子/Onform/热档烘焙等），帮碳水党直接抄作业。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 25000,
+          "publishedAt": "2026-08-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-08",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sh-elephant3",
+      "name": "大象三明治 Elephant 3(上海静安陕西北路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "陕西北路/新闸路",
+      "address": "上海市静安区陕西北路549号-3号",
+      "lat": 31.234,
+      "lng": 121.4474,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "西瓜宇治抹茶牛乳三明治(27元)",
+        "巧克力香蕉朱古力牛乳三明治"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7668406057576462577",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "上海最火三明治？挺好。 #美食#甜品#甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7668406057576462577",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "队伍排到街那头的热门三明治，整体“挺好”但未到惊艳必排程度"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "奶油香顺但抹茶与西瓜味偏淡、巧克力偏廉价感，中规中矩"
+            },
+            "value": {
+              "score": 3,
+              "reason": "单价27元左右；网友指性价比一般"
+            },
+            "experience": {
+              "score": 2.5,
+              "reason": "排队太长且博主直指店家“标明低脂却隐瞒具体原料品牌”应公开透明"
+            }
+          },
+          "highlightQuote": "“上海最火三明治？挺好。” 路过顺买可尝鲜，专程排大队没必要、盼店家公开奶油品牌。",
+          "warningNote": "排队人极多、本地老客多认为顺路可吃无需刻意长队；店家未公开具体动物奶油品牌受博主点名。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 49000,
+          "publishedAt": "2026-07-31"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-31",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-jn-yangguang",
+      "name": "阳光手作(济南槐荫阳光100店)",
+      "city": "济南",
+      "district": "槐荫区",
+      "subArea": "阳光新路/阳光100商圈",
+      "address": "济南市槐荫区阳光新路35号阳光100六期商铺一带",
+      "lat": 36.6473,
+      "lng": 116.9625,
+      "category": "cafe",
+      "avgPrice": 25,
+      "mustOrder": [
+        "手作面包甜品"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7666524092967037873",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "命里有时终须有， #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7666524092967037873",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "济南本地人气手作烘焙店，大家都在搜关联其高好评"
+            },
+            "dishes": {
+              "score": 4
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“命里有时终须有”——济南高关注社区手作面包坊，吸引评论区大批甜品控追更。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 50000,
+          "publishedAt": "2026-07-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-26",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-jn-sanluo",
+      "name": "三泺面包职人 / Hakuna Matata(济南市中经三路店)",
+      "city": "济南",
+      "district": "市中区",
+      "subArea": "老商埠/经三路",
+      "address": "济南市市中区经三路114号(经三路人气打卡街区)",
+      "lat": 36.6629,
+      "lng": 116.9961,
+      "category": "cafe",
+      "avgPrice": 35,
+      "mustOrder": [
+        "法式草莓蛋糕卷(88元)",
+        "水氏酵母可颂(28元)",
+        "蜂蜜香草费南雪(12元)",
+        "25元3个盐卷"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7665784655090485177",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "济南的物价这么高？？？ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7665784655090485177",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "为“差评多因贵”而来实测，证实每毫升1元+橙花水等用料确实对得起工艺"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "法式草莓卷、水氏酵母可颂、黄油红豆可颂与12元费南雪层次感强"
+            },
+            "value": {
+              "score": 3,
+              "reason": "招牌单品28-88元在济南偏贵，但店内亦有25元3个的亲民盐卷"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“济南物价这么高？” 实测并非智商税，贵价原料与水氏酵母确实做出专业水准。",
+          "warningNote": "部分大众点评差评来自“感觉太贵”，点单可选12元费南雪或25元/3个盐卷试水。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 138000,
+          "publishedAt": "2026-07-24"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-24",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wx-youfu",
+      "name": "有福面包屋(无锡梁溪区)",
+      "city": "无锡",
+      "district": "梁溪区",
+      "subArea": "清扬路/五星家园周边",
+      "address": "江苏省无锡市梁溪区五星家园/清扬路周边社区",
+      "lat": 31.5491,
+      "lng": 120.2992,
+      "category": "cafe",
+      "avgPrice": 15,
+      "mustOrder": [
+        "明太子海盐卷(13元)",
+        "古早芋头仔",
+        "苹果柠檬黄米包",
+        "碱水布里欧修"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7663973408325420145",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "有人开店怒赔百万！有人只花10万，越做越大！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7663973408325420145",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "10万起步越做越大的无锡社区神店，产品力极强"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "明太子海盐卷无腥味壳脆内韧、乌米饭古早芋头仔芋泥顺滑、苹果柠檬黄米包获老客力推"
+            },
+            "value": {
+              "score": 5,
+              "reason": "无锡高房价下仅卖13元左右，份量充足性价比炸裂"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“有人赔百万，有人花10万越做越大！” 13元明太子海盐卷与古早芋头仔让人100%回味。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 70000,
+          "publishedAt": "2026-07-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-19",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-jn-xiatianjia",
+      "name": "夏天家面包(济南市中老商埠老店)",
+      "city": "济南",
+      "district": "市中区",
+      "subArea": "纬三路/老商埠",
+      "address": "济南市市中区纬三路一带(开店十余年社区老烘焙)",
+      "lat": 36.66,
+      "lng": 116.9907,
+      "category": "cafe",
+      "avgPrice": 12,
+      "mustOrder": [
+        "怀旧经典平价面包糕点"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7662589716484197683",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "开了10多年的面包店，还是10多年前的价格！ #脆脆鲨威化饼干 #脆脆鲨礼盒 #脆脆鲨礼袋 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7662589716484197683",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "开了10多年依然坚守十年前物价的济南老牌宝藏，视频带饼干品牌植入"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "传统平价手作口味稳定，受济南本地“自来水”食客十年追捧"
+            },
+            "value": {
+              "score": 5,
+              "reason": "物价停留在十年前，极其良心"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“开了10多年的面包店，还是10多年前的价格！” 下午4点常已售罄的济南老店。",
+          "warningNote": "下午4点多常全部售罄，需早去；原视频含脆脆鲨商务合作植入。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 61000,
+          "publishedAt": "2026-07-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-15",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wx-chenkaixin",
+      "name": "陈开心面包厨房(无锡梁溪中山路店)",
+      "city": "无锡",
+      "district": "梁溪区",
+      "subArea": "中山路/三阳广场",
+      "address": "无锡市梁溪区中山路118-20号置业新天地内",
+      "lat": 31.5781,
+      "lng": 120.2949,
+      "category": "cafe",
+      "avgPrice": 18,
+      "mustOrder": [
+        "炒菜面包",
+        "高含水盐可颂",
+        "韩式泡菜牛板筋贝果",
+        "芒果冰浆米面包"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7660736890471412153",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "炒菜面包？？日销2000个！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7660736890471412153",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "日销2000个炒菜面包的人气王，无锡本地游子归来必买清单"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "炒菜面包皮脆馅丰、牛板筋贝果与青苹果山楂奶酪米面包创意满分"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "价格实惠，本地网友高赞「难吃的不评、探这家很准」"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "日销2000个“炒菜面包”！高含水盐可颂配泡菜牛板筋贝果，无锡排队王实力名副其实。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 55000,
+          "publishedAt": "2026-07-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-10",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-qhd-popbakery",
+      "name": "POP BAKERY 泡泡玛特烘焙(秦皇岛阿那亚店)",
+      "city": "秦皇岛",
+      "district": "北戴河新区",
+      "subArea": "阿那亚六期文创街区",
+      "address": "河北省秦皇岛市北戴河新区阿那亚社区六期文创街区(海边纯白独栋)",
+      "lat": 39.7561,
+      "lng": 119.3705,
+      "category": "cafe",
+      "avgPrice": 45,
+      "mustOrder": [
+        "现做IP造型面包",
+        "哭娃花花巧克力蛋糕",
+        "橙光海岸芭菲"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7656923502364290481",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "烘焙行业也是好起来了，泡泡玛特都来卷了！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7656923502364290481",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "商务打卡探店但现做面包口味确超预期，比对周边景区更有竞争力"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "IP烘焙造型吸睛，现做面包口感丰富（个别款式微偏常规）"
+            },
+            "value": {
+              "score": 3,
+              "reason": "评论直指阿那亚物价整体偏贵(对比景区动辄40-58元，算客观)"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "海边纯白流线建筑出片"
+            }
+          },
+          "highlightQuote": "IP大厂跨界海边烘焙，商务合作视频但现做款口感竟超预期，比阿那亚周边更有看头。",
+          "warningNote": "评论区普遍认为属于明显商务推广，且位于阿那亚封闭景区内客单偏高。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 24000,
+          "publishedAt": "2026-06-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-30",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-gaga",
+      "name": "GAGA 面包咖啡(武汉江岸苗栗路/台北路店)",
+      "city": "武汉",
+      "district": "江岸区",
+      "subArea": "苗栗路/港澳台风情街",
+      "address": "武汉市江岸区苗栗路与台北路交口附近",
+      "lat": 30.6036,
+      "lng": 114.2821,
+      "category": "cafe",
+      "avgPrice": 24,
+      "mustOrder": [
+        "嘎嘎香大烧饼",
+        "彩椒酱佛卡夏",
+        "黑芝麻布丁",
+        "什锦蔬菜汤咖喱配恰巴塔",
+        "黑朗姆生巧法棍"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7655425519409114533",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "走过这条街的人，你知道你错过了这家店么？！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7655425519409114533",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "武汉本地藏极深的手作神店，被曝光后本地人直呼“排队两小时也要冲”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "把烧饼、汤咖喱与佛卡夏/恰巴塔玩出花样，黑芝麻布丁浓郁难忘"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "味道浓郁厚实，本地好评度极高"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“走过这条街的人，你知道你错过了这家店么？！” 武汉爆火私藏烘焙，烧饼佛卡夏惊艳全网。",
+          "warningNote": "视频爆火后高峰需排长队购买。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 83000,
+          "publishedAt": "2026-06-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-26",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-maimai",
+      "name": "麦麦面包 Boulangerie Engrain(武汉江汉新华路店)",
+      "city": "武汉",
+      "district": "江汉区",
+      "subArea": "西北湖/新华路",
+      "address": "武汉市江汉区新华路42号(西北湖商圈)",
+      "lat": 30.5957,
+      "lng": 114.2694,
+      "category": "cafe",
+      "avgPrice": 25,
+      "mustOrder": [
+        "麻辣牛肉棒(15元)",
+        "水果玉米芝士",
+        "香草奶酪咖滋"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7653264455690716857",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "让自己快乐快乐那才叫做意义！ #美食 #甜品 #甜品小学生 #让平凡小店闪光",
+          "douyinUrl": "https://www.douyin.com/video/7653264455690716857",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "老板不为赚钱只为热爱的顶配面粉神店，本地粉直接崩溃“私藏被抄”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "用1680元/袋呼罗珊四粒小麦+百分百烫种做出气球般Q弹水果玉米包、麻辣牛肉棒绝杀"
+            },
+            "value": {
+              "score": 4,
+              "reason": "原料极度奢华但15元麻辣牛肉棒依然诚意满格"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "用1680元一袋古老四粒小麦做15元牛肉棒！不为赚钱只为快乐的武汉顶级私藏店。",
+          "warningNote": "老板有计划出国进修一段时期再归来，出发前务必查好营业状态。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 103000,
+          "publishedAt": "2026-06-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-20",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-pangsong",
+      "name": "胖颂面包 PANGSONG(武汉江岸武汉新天地店)",
+      "city": "武汉",
+      "district": "江岸区",
+      "subArea": "解放公园路/武汉新天地",
+      "address": "武汉市江岸区解放公园路与长春街交汇处(武汉新天地商圈)",
+      "lat": 30.6109,
+      "lng": 114.2958,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "现烤可颂",
+        "肉桂糖布里欧修",
+        "版纳香蕉可可恰巴塔",
+        "提拉米苏梦之力法式吐司"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7650720182272884465",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "媳妇爱吃可颂？辞职开店！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7650720182272884465",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "为“媳妇爱吃可颂”辞职开出的硬核烘焙店，酥类与欧包双绝"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "可颂起酥精良、肉桂糖布里欧修及提拉米苏吐司均获高评价"
+            },
+            "value": {
+              "score": 4,
+              "reason": "定价在武汉独立烘焙中属合理适中（有网友觉偏小贵，多数认可品质）"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "因“媳妇爱吃可颂”辞职开店！从起酥可颂到梦之力提拉米苏吐司无一失手。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 37000,
+          "publishedAt": "2026-06-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-13",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-halo",
+      "name": "HALO 你好甜面包(武汉南湖时尚城店)",
+      "city": "武汉",
+      "district": "洪山区",
+      "subArea": "南湖大道/中南财大周边",
+      "address": "武汉市东湖新技术开发区南湖大道116号南湖时尚城K1栋1层商24号",
+      "lat": 30.4801,
+      "lng": 114.3809,
+      "category": "cafe",
+      "avgPrice": 19,
+      "mustOrder": [
+        "朗姆奥利奥可可米堡",
+        "开心果乳酪可可米堡",
+        "辣牛肉丝贝果",
+        "番茄肉脯奶酪米面包"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7647982319857884785",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "老板的娘说：大学生都很单纯，不能糊弄他们！ #美食 #甜品 #甜品小学生 #让平凡小店闪光",
+          "douyinUrl": "https://www.douyin.com/video/7647982319857884785",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“大学生都很单纯，不能糊弄他们！” 财大学子连吃三年的诚意校园神店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "全系米堡大馅爆浆（约19元拳头大），草莓奶酪抹茶米堡与牛肉丝贝果口碑稳"
+            },
+            "value": {
+              "score": 5,
+              "reason": "校内口碑和性价比极高，网友细算好原料后公认19元极良心"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "校园配送和门店服务很贴心"
+            }
+          },
+          "highlightQuote": "“大学生都很单纯，不能糊弄他们！” 19元拳头大米面包，财大同学一吃就是三年。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 117000,
+          "publishedAt": "2026-06-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-06",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-tiandijie",
+      "name": "武汉天地面包街巡礼(周一野 / 侯侯姐 / 奥田究)",
+      "city": "武汉",
+      "district": "江岸区",
+      "subArea": "武汉天地/胜利街面包一条街",
+      "address": "武汉市江岸区中山大道1592附3号(周一野武汉天地店及周边面包一条街)",
+      "lat": 30.6086,
+      "lng": 114.3024,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "周一野焦糖/杏仁可颂",
+        "侯侯姐梦游茶山蛋糕(29.9元)",
+        "奥田究恰巴塔"
+      ],
+      "avoidDishes": [
+        "部分无糖乌龙奶冻(微苦)",
+        "稻田秋(部分本地网友反馈黑榜)"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7646487188418413747",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "听说武汉这条街，有20多家面包店？！ #美食 #甜品#甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7646487188418413747",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "一天横扫武汉20+家面包聚落一条街，多家老店各具风味（推荐周一野/侯侯姐）"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "周一野可颂、侯侯姐29.9元4寸梦游茶山蛋糕不腻；同街「稻田秋」评论口碑两极"
+            },
+            "value": {
+              "score": 4,
+              "reason": "30元以内即可买到4寸优质蛋糕与手工恰巴塔"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "武汉面包一条街扫街指南：周一野焦糖可颂、侯侯姐29.9元黑虎皮蛋糕值得一试。",
+          "warningNote": "热销款容易下午售罄；评论区对同条街另一家「稻田秋」褒贬不一。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 73000,
+          "publishedAt": "2026-06-02"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-02",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-minuit",
+      "name": "minuit pâtisserie 深夜法式甜品(武汉三阳路店)",
+      "city": "武汉",
+      "district": "江岸区",
+      "subArea": "三阳路/融科天城",
+      "address": "武汉市江岸区京汉大道三阳路融科天城四期创意工坊B座422",
+      "lat": 30.6009,
+      "lng": 114.2934,
+      "category": "cafe",
+      "avgPrice": 50,
+      "mustOrder": [
+        "法式深夜微醺/创意甜品(堂食楼道坐席名场面)"
+      ],
+      "timeSlots": [
+        "latenight",
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7645709998702177265",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "吃饭都能蹲路边，吃甜品怎么就不能坐楼道了？ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7645709998702177265",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“在武汉就没差评”的8年深夜法甜传奇，甘愿坐楼道也要吃"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "开店8年本地食客评价强得可怕，出品零差评"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "工作室座位极少以至于得蹲/坐楼道吃，体验独特但较局促"
+            }
+          },
+          "highlightQuote": "“吃饭都能蹲路边，吃甜品怎么就不能坐楼道了？” 8年零差评的武汉法甜传说。",
+          "warningNote": "有本地评论提示店家曾出现阶段性闭店休整（如7月底停休），且位处写字楼工坊，去前务必查营业公告。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 46000,
+          "publishedAt": "2026-05-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-30",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-duotian",
+      "name": "多田面包(武汉江岸解放公园/武汉天地带)",
+      "city": "武汉",
+      "district": "江岸区",
+      "subArea": "解放公园/武汉天地",
+      "address": "武汉市江岸区解放公园/武汉天地一带",
+      "lat": 30.6139,
+      "lng": 114.2921,
+      "category": "cafe",
+      "avgPrice": 22,
+      "mustOrder": [
+        "辛咖喱牛肉法棍",
+        "黑芝麻法棍",
+        "野麦咖春",
+        "玉米包",
+        "肉桂卷"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7644792291021868294",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "如果买不到面包，千万别怪她们！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7644792291021868294",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“如果买不到面包千万别怪她们！” 人手有限但匠心度满分的武汉精品店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "辛咖喱牛肉法棍与黑芝麻法棍极具学习价值，野麦咖春与肉桂卷扎实"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "人手极少但制作精细到值得同行学习！晚到根本抢不到的武汉多田面包。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 50000,
+          "publishedAt": "2026-05-28"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-28",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-doukou",
+      "name": "豆蔻面包 Dough Co(武汉江汉新华路店)",
+      "city": "武汉",
+      "district": "江汉区",
+      "subArea": "万松园/新华路",
+      "address": "武汉市江汉区新华路29号(万松园商圈)",
+      "lat": 30.5933,
+      "lng": 114.2682,
+      "category": "cafe",
+      "avgPrice": 24,
+      "mustOrder": [
+        "云南玫瑰酵液黑米吐司",
+        "黄金卡珍洛代夫",
+        "加拿大有机枫糖咸黄油小脆皮",
+        "血麦秦黑一号"
+      ],
+      "avoidDishes": [
+        "酸种头茬抹茶卷(略干)"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7640579273603044529",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "做的挺好，就是卖不动… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7640579273603044529",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "天然酵母慢发功底深厚，酵液吐司与恰巴塔被老客奉为武汉最爱"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "云南玫瑰酵液黑米吐司与枫糖咸黄油小脆皮极香；头茬抹茶卷口感偏干，定位稍模糊"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "天然酵母慢发功力极深！云南玫瑰酵液黑米吐司牛坏了，就是个别酸种抹茶略偏干。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 24000,
+          "publishedAt": "2026-05-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-17",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-wh-maoshixuan",
+      "name": "卯时暄·面包菓子(武汉江岸台北一路台南大哥店)",
+      "city": "武汉",
+      "district": "江岸区",
+      "subArea": "台北一路/高雄公寓",
+      "address": "武汉市江岸区台北一路高雄公寓1层6号商网(港澳台风情街附近)",
+      "lat": 30.6074,
+      "lng": 114.2826,
+      "category": "cafe",
+      "avgPrice": 30,
+      "mustOrder": [
+        "豪华海陆空盐酥鸡(35元)",
+        "大湖草莓咸芝士吐司",
+        "迷你梦之力吉子磅吐司"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7637920528607128305",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "这家面包店，盐酥鸡绝对正宗！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7637920528607128305",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "台南大哥在武汉台北一路开的神店，不仅吐司棒，35元盐酥鸡竟还原台南夜市绝活"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "大湖草莓咸芝士吐司打面拌入草莓创意一绝，35元海陆空盐酥鸡(鸡肉+虾卷+香肠)被评绝对正宗"
+            },
+            "value": {
+              "score": 4,
+              "reason": "大份豪华盐酥鸡35元物有所值"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“这家面包店，盐酥鸡绝对正宗！” 台南大哥坐镇台北一路，草莓咸芝士吐司与夜市盐酥鸡双绝。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 79000,
+          "publishedAt": "2026-05-09"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-09",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-cc-ruifu",
+      "name": "瑞福饼房 L'Atelier du Reve(长春净月区店)",
+      "city": "长春",
+      "district": "净月开发区",
+      "subArea": "净月潭/金融大厦",
+      "address": "吉林省长春市净月开发区(金融大厦商圈一带)",
+      "lat": 43.8039,
+      "lng": 125.4019,
+      "category": "cafe",
+      "avgPrice": 32,
+      "mustOrder": [
+        "胡萝卜芝士蛋糕",
+        "巧克力杏子蛋糕",
+        "碱水结加黄油",
+        "土耳其烧烤恰巴塔"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7637620270131327482",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "吃完这顿，心情都变美丽了！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7637620270131327482",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“吃完这顿心情都变美丽了！” 工艺与调味毫无短板的长春口碑神店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "胡萝卜芝士蛋糕与巧克力杏子蛋糕令人印象极其深刻，咸口恰巴塔同样优秀"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "价格公道合理"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“吃完这顿，心情都变美丽了！” 胡萝卜芝士蛋糕与巧克力杏子蛋糕堪称满分。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 51000,
+          "publishedAt": "2026-05-09"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-09",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-bj-3nbakery",
+      "name": "3N Bakery(北京海淀善缘街店)",
+      "city": "北京",
+      "district": "海淀区",
+      "subArea": "善缘街/中关村",
+      "address": "北京市海淀区善缘街2号",
+      "lat": 39.9795,
+      "lng": 116.3051,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "法棍",
+        "门店招牌日常欧包"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7634126348080930469",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "好久没在北京见到这种店了！ #春晨无处不饮咖 #雀巢咖啡1+2#晨醒就喝雀巢1+2 #甜品#甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7634126348080930469",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“好久没在北京见到这种店了！” 虽带咖啡品牌联名标签，但熟客力赞评测完全真实"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "老客认证每款评测客观、出品一如既往稳定"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "工作人员与老板人超级 nice，被发现后本地常客哭喊“要说再见了”"
+            }
+          },
+          "highlightQuote": "北京海淀口碑静谧好店！虽视频带雀巢联名，熟客依然大赞“每个产品评测都真实极了”。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 32000,
+          "publishedAt": "2026-04-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-29",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-haiyou",
+      "name": "还有面包(哈尔滨小两口夫妻小店)",
+      "city": "哈尔滨",
+      "district": "道里区",
+      "subArea": "哈尔滨市区(具体街区待核实)",
+      "address": "黑龙江省哈尔滨市(原护士与动作演员小两口经营，已换更大门店，具体门牌待核实)",
+      "lat": 45.7623,
+      "lng": 126.6199,
+      "category": "cafe",
+      "avgPrice": 18,
+      "mustOrder": [
+        "夫妻手作系列面包(支持冷链快团团)"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7632796121710270565",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "被600万网友盘活的平凡小店！ #美食 #甜品 #甜品小学生 #让平凡小店闪光",
+          "douyinUrl": "https://www.douyin.com/video/7632796121710270565",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "被600万网友从倒闭边缘盘活的动人夫妻小店，口味同样超出预期"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "产品品尝远超博主预设期待，口碑与复购极高"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "支持快团团冷链寄全国且价格良心"
+            },
+            "experience": {
+              "score": 5,
+              "reason": "小两口真诚质朴打动全网，现已换上更大门店"
+            }
+          },
+          "highlightQuote": "被600万网友盘活的平凡夫妻店！产品风味远超预期，小两口已顺利换上更大更稳的新铺。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 124000,
+          "publishedAt": "2026-04-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-26",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-cc-mengmeng",
+      "name": "孟孟烘焙(长春朝阳桂林路店)",
+      "city": "长春",
+      "district": "朝阳区",
+      "subArea": "桂林路商圈",
+      "address": "吉林省长春市朝阳区桂林路10号楼门市",
+      "lat": 43.8642,
+      "lng": 125.3128,
+      "category": "cafe",
+      "avgPrice": 16,
+      "mustOrder": [
+        "豆浆老面包",
+        "香草米软欧",
+        "奶油蘑菇浓汤包",
+        "芝士牛肉碱水",
+        "东京卷",
+        "麻克球"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7630187110960354033",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "老板娘：过年才许的愿，没想到你真来了！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7630187110960354033",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“社区店用蓝风车奶油，好狠！” 安安静静极其低调的长春宝藏小店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "豆浆老面包、芝士牛肉碱水、奶油蘑菇浓汤包等7款连吃无雷，东京卷胜过名店"
+            },
+            "value": {
+              "score": 5,
+              "reason": "价格极其亲民，评论区2.4万赞感叹北方社区烘焙太舍得下本"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "低调温馨的邻里好店"
+            }
+          },
+          "highlightQuote": "2.4万赞惊呼北方社区小店用蓝风车奶油太狠！连吃7款美味且超实惠的长春桂林路宝藏。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 207000,
+          "publishedAt": "2026-04-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-19",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-promise",
+      "name": "Promise Bakery(沈阳巴斯克/可露丽私房名店)",
+      "city": "沈阳",
+      "district": "沈河区",
+      "subArea": "沈阳市区(具体门店地址待核实)",
+      "address": "辽宁省沈阳市(视频定位沈阳热店，老板名Monica，建议高德搜店确认)",
+      "lat": 41.7901,
+      "lng": 123.4249,
+      "category": "cafe",
+      "avgPrice": 38,
+      "mustOrder": [
+        "巴斯克蛋糕",
+        "可露丽"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7627711831600546929",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "你就做巴斯克吧！！！！！！ #美食 #甜品 #甜品小学生 #抖音商城",
+          "douyinUrl": "https://www.douyin.com/video/7627711831600546929",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“你就做巴斯克吧！！！！！！” 让全国网友震惊沈阳甜品水准的代表名店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "巴斯克与可露丽均被老客奉为私藏心头好"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“你就做巴斯克吧！” 曝光后沈阳网友哀嚎一片、可露丽与巴斯克口碑双绝。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 57000,
+          "publishedAt": "2026-04-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-12",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-cc-tiny4",
+      "name": "长春仅容4人的微小面包店(待核名·高争议)",
+      "city": "长春",
+      "district": "朝阳区",
+      "subArea": "长春市区(待核实具体店名)",
+      "address": "吉林省长春市(只能站4个人的微型面包铺，部分本地网友猜疑名过其实)",
+      "lat": 43.8688,
+      "lng": 125.3183,
+      "category": "cafe",
+      "avgPrice": 20,
+      "mustOrder": [
+        "招牌小面包"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7624967472088825009",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "只能站4个人的小店，一个细节打动了我！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7624967472088825009",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "博主被店里一个用心小细节打动，但评论区高赞当地网友评价两极"
+            },
+            "dishes": {
+              "score": 3,
+              "reason": "多名本地高赞评论直言「真木有那么好吃」「不如猫姐/黑草莓/雨先生」"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "极小空间但有温暖细节"
+            }
+          },
+          "highlightQuote": "“只能站4个人的小店，一个细节打动了我！” 但评论区不少长春本地人评价味道一般。",
+          "warningNote": "博主好感来自小店细节，多名本地老客直言口感未必胜过长春老牌烘焙店，注意预期管理。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 33000,
+          "publishedAt": "2026-04-05"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-05",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-shawo",
+      "name": "莎窝面包(沈阳和平文艺路/彩电塔片区)",
+      "city": "沈阳",
+      "district": "和平区",
+      "subArea": "青年大街/彩电塔夜市一带",
+      "address": "辽宁省沈阳市和平区青年大街彩电塔/文艺路商圈周边",
+      "lat": 41.7838,
+      "lng": 123.4224,
+      "category": "cafe",
+      "avgPrice": 25,
+      "mustOrder": [
+        "苹果肉桂卷(28元)",
+        "马戏团肉桂卷(20元)",
+        "椒香可可",
+        "布朗尼"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7622518433992939385",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "一个人的小店，说关门就关门！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7622518433992939385",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "一人独立掌勺“售完就关门”的佛系丹麦面包好店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "法国师傅传授丹麦技艺，马戏团肉桂卷外嘎嘣脆内芯湿润、苹果肉桂卷大块有脆感"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "20-28元大个传统丹麦酥价格合理"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“一个人的小店，说关门就关门！” 承袭法式丹麦功底，苹果肉桂卷与马戏团卷惊艳沈阳。",
+          "warningNote": "单人主理产量少且经常卖完早早就歇业关门，须趁早前往。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 19000,
+          "publishedAt": "2026-03-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-29",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-98hao",
+      "name": "98号面包铺(沈阳夫妻档宝藏小店)",
+      "city": "沈阳",
+      "district": "铁西区",
+      "subArea": "沈阳市区(具体街道待核实)",
+      "address": "辽宁省沈阳市(小两口夫妻宝藏面包铺，本地人直呼老巢又被掏了)",
+      "lat": 41.7951,
+      "lng": 123.3951,
+      "category": "cafe",
+      "avgPrice": 18,
+      "mustOrder": [
+        "招牌手作甜面包/吐司"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7621756796228093882",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "如果10年前，我有这样一家店…… #美食 #甜品 #甜品小学生 #抖音商城",
+          "douyinUrl": "https://www.douyin.com/video/7621756796228093882",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "让博主追忆“如果10年前有这样一家店”的温馨小两口面包铺，沈阳老客3600+赞认证"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "沈阳本土高保底级别隐藏宝藏，口碑极佳"
+            },
+            "value": {
+              "score": 5,
+              "reason": "平价且实在"
+            },
+            "experience": {
+              "score": 5,
+              "reason": "小两口恩爱幸福、人店皆暖心"
+            }
+          },
+          "highlightQuote": "“如果10年前，我有这样一家店……” 沈阳本地人公认的大保底宝藏，温暖又好吃。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 126000,
+          "publishedAt": "2026-03-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-27",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sh-yulian",
+      "name": "裕莲茶楼(上海南京西路兴业太古汇店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "南京西路/兴业太古汇",
+      "address": "上海市静安区南京西路789号兴业太古汇LG2-M47(多城连锁甜品茶饮名店)",
+      "lat": 31.2317,
+      "lng": 121.4576,
+      "category": "cafe",
+      "avgPrice": 38,
+      "mustOrder": [
+        "葱香牛轧万德福",
+        "焦糖可颂挞",
+        "奶麻薯焙茶泡芙",
+        "黑芝麻冰淇淋"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7618803759115783467",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "为了这条视频，半夜12点都不能睡觉… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7618803759115783467",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "为了拍这条半夜12点睡不着的连锁甜品实力派，材料工艺无愧顶流口碑"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "葱香牛轧万德福、焦糖可颂挞、焙茶泡芙与麻薯号角丰富细腻，老客甚至狂买千元蜜饯"
+            },
+            "value": {
+              "score": 4,
+              "reason": "价格略贵但结合一线用料与工艺具备性价比"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "连博主半夜12点都在爆测！焦糖可颂挞、万德福与焙茶泡芙，连锁界用料天花板之一。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 87000,
+          "publishedAt": "2026-03-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-19",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-bairimeng",
+      "name": "白日梦面包店(沈阳社区街区小店)",
+      "city": "沈阳",
+      "district": "沈河区",
+      "subArea": "沈阳市区居民区(下楼即达级)",
+      "address": "辽宁省沈阳市区居民区附近(沈阳网友认证下楼溜达两步即到的社区老窝)",
+      "lat": 41.8041,
+      "lng": 123.4281,
+      "category": "cafe",
+      "avgPrice": 20,
+      "mustOrder": [
+        "白日梦招牌手作欧包"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7616560210916531109",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "干烘焙？不如找个班上… #美食 #甜品 #甜品小学生 #瓜子二手车",
+          "douyinUrl": "https://www.douyin.com/video/7616560210916531109",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "虽带二手车商业标签，依然是沈阳本地人认证的居民区老窝宝藏"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "本地同行与食客均认证“老师打卡的都好”"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "沈阳居民区里的又一个本地人“老窝”被挖出，逛一圈就能顺手买走的踏实好包。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 28000,
+          "publishedAt": "2026-03-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-13",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-shicha",
+      "name": "时差面包(沈阳妈妈帮衬看店·社区宝藏)",
+      "city": "沈阳",
+      "district": "和平区",
+      "subArea": "沈阳市区(具体街道待核实)",
+      "address": "辽宁省沈阳市(小学生风格面包师+妈妈前台看店，具体门店待核实)",
+      "lat": 41.7868,
+      "lng": 123.4044,
+      "category": "cafe",
+      "avgPrice": 12,
+      "mustOrder": [
+        "抹茶碱水棒(12元)",
+        "法式布朗尼(15元)",
+        "大红米面包",
+        "日式生吐司"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7614553629986909179",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "如果没有妈妈在，可能撑不到现在！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7614553629986909179",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“如果没有妈妈在，可能撑不到现在！” 3.1万赞感动全网的沈阳母子档神店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "12元抹茶碱水棒用料扎实梗实超预期、15元布朗尼外酥内湿；营业额不高但绝不偷工减料"
+            },
+            "value": {
+              "score": 5,
+              "reason": "12-15元极度亲民（评论偶有外地网友误比较川渝连锁价，遭本土食客力挺用料成本）"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "母子同心经营小店温暖真挚"
+            }
+          },
+          "highlightQuote": "12元抹茶碱水棒用料多到震撼！妈妈帮衬看店的沈阳神店，3.1万赞宣告“本地人吃不到了”。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 191000,
+          "publishedAt": "2026-03-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-08",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-yangpangpang",
+      "name": "洋胖胖烘焙(哈尔滨·蓝带毕业生创业小店)",
+      "city": "哈尔滨",
+      "district": "南岗区",
+      "subArea": "哈尔滨市区(待核实门牌)",
+      "address": "黑龙江省哈尔滨市(蓝带毕业后自开小店，曾引发哈尔滨本地人高热议)",
+      "lat": 45.7465,
+      "lng": 126.6352,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "蓝带技艺手作甜品/面包"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7613590768653761209",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "花十几万学烘焙，毕业即失业… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7613590768653761209",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "蓝带毕业生老板不甘打杂自创小店，产品具正规法甜训练功底"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "哈尔滨老乡高赞直呼“被你曝光害我春节一口没吃上”"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“花十几万学烘焙，毕业即失业…” 蓝带学霸自己开小店做出扎实口碑，春节期间一口难求。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 28000,
+          "publishedAt": "2026-03-05"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-05",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-yuguo",
+      "name": "宇果面包(沈阳·一周仅开3天小店)",
+      "city": "沈阳",
+      "district": "皇姑区",
+      "subArea": "沈阳市区(具体街道待核实)",
+      "address": "辽宁省沈阳市(自学成才老板娘每周只开3天，具体门店高德待核实)",
+      "lat": 41.8191,
+      "lng": 123.4174,
+      "category": "cafe",
+      "avgPrice": 20,
+      "mustOrder": [
+        "百分百全麦橄榄油大蒜面包",
+        "柠檬安曼卷",
+        "酱油黑芝麻短法棍",
+        "青酱盐面包",
+        "锡兰肉桂卷"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7611948417543773178",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "一周只开3天小店，老板自学成才！ #美食 #甜品 #甜品小学生 #让平凡小店闪光",
+          "douyinUrl": "https://www.douyin.com/video/7611948417543773178",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "老板娘全凭热情自学成才、一周仅营业三天依然靠硬实力惊艳职业烘焙师"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "酱油黑芝麻短法棍、橄榄油大蒜全麦与柠檬安曼卷构思绝妙，品质优良"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "每周只开3天却做到全网震撼！自学成才老板娘的柠檬安曼卷与酱油黑芝麻短法棍封神。",
+          "warningNote": "一周仅开3天，务必提前确认当周营业日，避免跑空。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 52000,
+          "publishedAt": "2026-03-01"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-01",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-binglei",
+      "name": "炳磊串店(哈尔滨香坊结荣街店)",
+      "city": "哈尔滨",
+      "district": "香坊区",
+      "subArea": "结荣街/进乡街",
+      "address": "黑龙江省哈尔滨市香坊区结荣街6号(甜品博主跨界大赞的哈尔滨地道正餐/撸串)",
+      "lat": 45.7062,
+      "lng": 126.6724,
+      "category": "meal",
+      "avgPrice": 55,
+      "mustOrder": [
+        "东北老式炭火小串",
+        "地道哈尔滨烤串下酒菜"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7611481827257191721",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "哈尔滨的饭，严重影响我日常工作！ #美食 #哈尔滨 #甜品小学生#瓜子二手车",
+          "douyinUrl": "https://www.douyin.com/video/7611481827257191721",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "甜品博主实名感叹“哈尔滨的饭严重影响日常工作”，顺带打卡地道烤串神店"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "本地网友大叫“完了，连炳磊也让人发现了！” 烟火气爆棚"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“哈尔滨的饭，严重影响我日常工作！” 连甜品小学生都拜倒的哈尔滨本土神级撸串铺。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 38000,
+          "publishedAt": "2026-02-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-27",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-sy-anzai",
+      "name": "安仔面包 Annzee Bakery(沈阳北一经街总店)",
+      "city": "沈阳",
+      "district": "沈河区",
+      "subArea": "八经街/北一经街",
+      "address": "辽宁省沈阳市沈河区北一经街42号14栋1楼3门",
+      "lat": 41.7966,
+      "lng": 123.4269,
+      "category": "cafe",
+      "avgPrice": 22,
+      "mustOrder": [
+        "招牌法式甜点与手作欧包"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7607087662792559872",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "差一点错过了！！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7607087662792559872",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“给沈阳开了个好头！” 八经街同天双连发力赞的超级宝藏名店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "由同城同行名店（青森麦方）老板重磅推荐，冷天专程探访完全不虚此行"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "店主互动温暖真诚，曝光后沈阳食客排队激增"
+            }
+          },
+          "highlightQuote": "同日连发两条安利！同行大佬倾力推荐的沈阳八经街神店，“差点错过的顶尖宝藏”。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 64000,
+          "publishedAt": "2026-02-15"
+        },
+        {
+          "id": "vid-7607085433901632783",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "今天的甜品，给沈阳开了个好头！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7607085433901632783",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "同行大佬力荐，同日专程连拍力挺"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "同城烘焙手艺前排标杆"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "店主真诚用心"
+            }
+          },
+          "highlightQuote": "“差点错过的顶尖宝藏！” 同城高口碑小店，冷天打卡惊艳开启沈阳甜品之旅。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 75000,
+          "publishedAt": "2026-02-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-15",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-luyu",
+      "name": "鹿鱼咖啡馆/蛋糕(哈尔滨道里红专街店·谨慎避坑)",
+      "city": "哈尔滨",
+      "district": "道里区",
+      "subArea": "中央大街/红专街",
+      "address": "哈尔滨市道里区红专街43号(近中央大街)",
+      "lat": 45.7726,
+      "lng": 126.6093,
+      "category": "cafe",
+      "avgPrice": 48,
+      "mustOrder": [],
+      "avoidDishes": [
+        "榴莲蜡烛慕斯",
+        "牛奶巧克力慕斯",
+        "覆盆子巧克力慕斯"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 0,
+      "avoidReason": "造型摆盘优先于口感，多款慕斯性价比低且被评论区吐槽疑似解冻。",
+      "videos": [
+        {
+          "id": "vid-7606094402029416315",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "当无人在意甜品好不好吃后…… #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7606094402029416315",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2.5,
+              "reason": "“当无人在意甜品好不好吃后…” 开业13年环境出片但口感严重滑坡且不值售价"
+            },
+            "dishes": {
+              "score": 2,
+              "reason": "榴莲蜡烛、伯爵茶等多款慕斯口味平庸，评论区更直指疑似冷库解冻品"
+            },
+            "value": {
+              "score": 2,
+              "reason": "高价网红蛋糕售价与真实风味落差极大"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "店面装修和摆盘氛围感极好，适合拍照"
+            }
+          },
+          "highlightQuote": "13年网红拍照老店，摆盘精美但慕斯口味严重配不上售价、疑似解冻预制，纯吃甜品慎入。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 79000,
+          "publishedAt": "2026-02-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-13",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-shanye",
+      "name": "山也甜品店(哈尔滨道里原慕特甜品)",
+      "city": "哈尔滨",
+      "district": "道里区",
+      "subArea": "道里区核心片区",
+      "address": "黑龙江省哈尔滨市道里区(原名慕特，需定闹钟抢购的高人气甜品工作室)",
+      "lat": 45.7669,
+      "lng": 126.6036,
+      "category": "cafe",
+      "avgPrice": 40,
+      "mustOrder": [
+        "主理人手作季节限定甜品"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7603573604471421305",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "哈尔滨是有好吃甜品的！ #美食 #甜品 #甜品小学生 #抖音商城",
+          "douyinUrl": "https://www.douyin.com/video/7603573604471421305",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“哈尔滨是有好吃甜品的！” 博主专门用来回击“荒漠论”的定海神针级好店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "老粉从叫“慕特”吃到改名“山也”，热抢到要跑三趟定闹钟才吃上"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“哈尔滨是有好吃甜品的！” 本地吃货要定闹钟跑三趟才能抢到的殿堂级宝藏店。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 111000,
+          "publishedAt": "2026-02-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-06",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-songchi",
+      "name": "松弛面包(哈尔滨·接地气宝藏小店)",
+      "city": "哈尔滨",
+      "district": "南岗区",
+      "subArea": "哈尔滨市区",
+      "address": "黑龙江省哈尔滨市(评论直呼快改名叫“紧忙活”的宝藏社区铺)",
+      "lat": 45.7549,
+      "lng": 126.6263,
+      "category": "cafe",
+      "avgPrice": 15,
+      "mustOrder": [
+        "开心果红豆黄油恰巴塔",
+        "菠萝包巧克力",
+        "灯影牛肉恰巴塔",
+        "蓝莓巧克力法棍"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7602778217435004593",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "就算没流量…我也要发！ #美食 #甜品 #甜品小学生#让平凡小店闪光",
+          "douyinUrl": "https://www.douyin.com/video/7602778217435004593",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“就算没流量也要发”的实诚平价铺，曝光直接被1.8万赞冲到“改名紧忙活”"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "开心果红豆黄油恰巴塔、灯影牛肉恰巴塔制作用心且稳妥不踩雷"
+            },
+            "value": {
+              "score": 5,
+              "reason": "定价极实惠，普通人闭眼盲选都不踩坑"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“就算没流量…我也要发！” 实惠稳妥的哈尔滨开心果恰巴塔小店，火到评论区直呼“紧忙活”。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 122000,
+          "publishedAt": "2026-02-04"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-04",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-bj-bluegbakery",
+      "name": "Blue G Bakery(北京西城/海淀新风街店)",
+      "city": "北京",
+      "district": "西城区",
+      "subArea": "新风街/德胜门外",
+      "address": "北京市西城区新风街3号(紫园新风里店)",
+      "lat": 39.9614,
+      "lng": 116.3703,
+      "category": "cafe",
+      "avgPrice": 35,
+      "mustOrder": [
+        "全线重度浓抹系列抹茶甜品与蛋糕"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7596337816294268913",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "今夜无人入睡……… #美食 #甜品小学生#扫街吧2026 #扫街榜主理人计划 #高德扫街榜",
+          "douyinUrl": "https://www.douyin.com/video/7596337816294268913",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“今夜无人入睡！” 4.8万高赞认证让全国抹茶控发疯的北京顶级抹茶神店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "抹茶浓度、鲜度（讲究避光保存）与创意搭配令博主直接睡不着觉，店主亲自致谢"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“今夜无人入睡！” 让4.8万抹茶控当场发疯的北京新风街顶级抹茶烘焙，店主亲自现身答谢。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 435000,
+          "publishedAt": "2026-01-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-17",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-babiluoke",
+      "name": "巴彼洛克俄罗斯西饼(哈尔滨道里索菲亚教堂店)",
+      "city": "哈尔滨",
+      "district": "道里区",
+      "subArea": "索菲亚教堂/地段街",
+      "address": "哈尔滨市道里区地段街12号(索菲亚教堂斜侧)",
+      "lat": 45.7686,
+      "lng": 126.6203,
+      "category": "cafe",
+      "avgPrice": 15,
+      "mustOrder": [
+        "红菜汤(18元)",
+        "小土豆面包(8元)",
+        "女巫面包(9元)",
+        "鸡肉洋葱彼洛克(19元)",
+        "蔓越莓酸奶派(19.9元)"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7596053766312441594",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "这就是哈尔滨的景区店！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7596053766312441594",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "难得不坑游客的“哈尔滨景区店”！俄罗斯大姨手作家庭老味道，吃哭游客"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "8元绵软小土豆面包、9元黄油女巫包、18元牛肉香红菜汤与19元彼洛克全都正宗扎实"
+            },
+            "value": {
+              "score": 5,
+              "reason": "就在索菲亚教堂边上只要8-19元，打破景区刺客定律"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "俄罗斯大姨做派，人一早排多后“已经不会笑了”但出品超稳"
+            }
+          },
+          "highlightQuote": "索菲亚教堂旁的反差清流！8元小土豆包、18元红菜汤，景区里藏着俄罗斯大姨的家乡味。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 105000,
+          "publishedAt": "2026-01-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-17",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-dl-zhongjia",
+      "name": "众家面包店(大连金州店)",
+      "city": "大连",
+      "district": "金州区",
+      "subArea": "金州中心带",
+      "address": "辽宁省大连市金州区(从大连市区跑30公里打卡，青森麦方老板私藏力推)",
+      "lat": 39.1034,
+      "lng": 121.7114,
+      "category": "cafe",
+      "avgPrice": 18,
+      "mustOrder": [
+        "蒜香极生软法",
+        "京都豆腐吐司",
+        "黄油红豆碱水",
+        "油浸番茄培根恰巴塔"
+      ],
+      "avoidDishes": [
+        "泰式奶茶芝士蛋糕(待改进)",
+        "核桃与酒酿葡萄(待改进)"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7593800164659108091",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "大连才多大啊…我吃顿面包跑了30公里！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7593800164659108091",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "大连跑了30公里才挖到金州神铺！改良版极生软法与碱水极其惊艳"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "蒜香极生软法、京都豆腐吐司与红豆碱水极其出彩；部分蛋糕与酒酿款略逊一筹"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "金州地区物价厚道，晚去店员差点打包剩余下班"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“大连才多大啊，吃顿面包跑了30公里！” 连青森老板都私推的金州强店，极生软法绝佳。",
+          "warningNote": "距离大连市中心较远（约30公里至金州区），建议顺路自驾前往。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 23000,
+          "publishedAt": "2026-01-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-11",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-heb-danke",
+      "name": "丹科手工面包(哈尔滨花园街/文汇路俄式烘焙)",
+      "city": "哈尔滨",
+      "district": "南岗区",
+      "subArea": "花园街历史街区/文汇路",
+      "address": "哈尔滨市南岗区世林路/花园街历史文化街区(另设道里区文汇路47号店)",
+      "lat": 45.7582,
+      "lng": 126.6375,
+      "category": "cafe",
+      "avgPrice": 18,
+      "mustOrder": [
+        "传统俄式大列巴与手工风味面包"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7592438166386019237",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "哈尔滨是有好吃面包的！ #美食 #甜品 #甜品小学生 #抖音商城",
+          "douyinUrl": "https://www.douyin.com/video/7592438166386019237",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "哈尔滨“有好吃面包”的硬核实锤！本地老食客哭喊“继道里菜市场之后丹科也失守了”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "俄式地道手艺传统稳定，风味纯正"
+            },
+            "value": {
+              "score": 5,
+              "reason": "东北高性价比，本地居民日常大包"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“哈尔滨是有好吃面包的！” 本地人哭诉宝藏丹科继道里菜市场之后彻底沦陷要排队了。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 116000,
+          "publishedAt": "2026-01-07"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-dl-qingsen",
+      "name": "青森麦方(大连中山捷胜街店)",
+      "city": "大连",
+      "district": "中山区",
+      "subArea": "南山风景区/捷胜街",
+      "address": "辽宁省大连市中山区捷胜街(近南山/七七街)",
+      "lat": 38.9094,
+      "lng": 121.6435,
+      "category": "cafe",
+      "avgPrice": 25,
+      "mustOrder": [
+        "意式提拉米苏",
+        "梅珑蜜瓜奶油卷",
+        "麻薯烤地瓜",
+        "有机全麦飞鱼籽法棍",
+        "香草克林姆",
+        "碱水墨鱼肠仔包"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "breakfast"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7588610605381582458",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "为什么有的店，一次吃13个都不踩雷呢？！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7588610605381582458",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "让博主直呼“为什么能一次吃13个都不踩雷？！”的大连南山甜品天花板"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "从提拉米苏、蜜瓜奶油卷到飞鱼籽法棍、麻薯烤地瓜13连测全员过关，品类多且稳"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "用料考究且品类齐全，值得专程飞大连吃一圈"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "连吃13个居然零踩雷！南山脚下的大连烘焙门面担当，蜜瓜卷、提拉米苏与飞鱼籽法棍全优。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 106000,
+          "publishedAt": "2025-12-28"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-28",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-dl-xianyu",
+      "name": "咸鱼面包铺(私房团购/让平凡小店闪光系列)",
+      "city": "大连",
+      "district": "甘井子区",
+      "subArea": "待核实具体城市及取货点(视频同期大连系列发布)",
+      "address": "私房线上快团团及线下取货小店(评论大量求快团团码，地址出发前核实)",
+      "lat": 38.9474,
+      "lng": 121.5762,
+      "category": "cafe",
+      "avgPrice": 20,
+      "mustOrder": [
+        "快团团热销手作面包"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7586210614713240890",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "不求大富大贵、只愿快快乐乐！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7586210614713240890",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "“不求大富大贵、只愿快快乐乐！” 极其治愈初创烘焙人的温情小店"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "评论区全网求快团团链接且激励了无数独立面包店主坚持梦想"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 5,
+              "reason": "店主心态豁达治愈，极其圈粉"
+            }
+          },
+          "highlightQuote": "“不求大富大贵、只愿快快乐乐！” 9700+同行店主点赞被治愈，私房好手艺口碑极佳。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 139000,
+          "publishedAt": "2025-12-21"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-21",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-bj-butterfly",
+      "name": "沁蝶精品店 Butterfly Patisserie(北京朝阳瑰丽酒店内)",
+      "city": "北京",
+      "district": "朝阳区",
+      "subArea": "京广中心/北京瑰丽酒店",
+      "address": "北京市朝阳区朝阳门外大街1号北京瑰丽酒店内",
+      "lat": 39.9182,
+      "lng": 116.4554,
+      "category": "cafe",
+      "avgPrice": 78,
+      "mustOrder": [
+        "78元精品千层酥蛋挞"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7585440826432458027",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "78一个蛋挞，到底谁在买啊？？ #美食 #甜品 #甜品小学生#瓜子二手车",
+          "douyinUrl": "https://www.douyin.com/video/7585440826432458027",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "五星级酒店里的78元奢华蛋挞实测，烘烤酥皮工艺细节极到位，带二手车标签"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "开酥层次感极强且香气高级，评论区烘焙同好细究其起酥保湿工艺"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "78元一颗蛋挞属顶级奢侈定价，非日常性价比款"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "北京瑰丽酒店精品空间极有格调"
+            }
+          },
+          "highlightQuote": "“78一个蛋挞，到底谁在买啊？？” 北京瑰丽酒店顶级起酥工艺实测，贵妇下午茶体验。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 34000,
+          "publishedAt": "2025-12-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-19",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-dl-magmolly",
+      "name": "玛歌茉莉 MAGMOLLY PATISSERIE(大连中山洛川街店)",
+      "city": "大连",
+      "district": "中山区",
+      "subArea": "中山广场/洛川街",
+      "address": "辽宁省大连市中山区洛川街46号(小巧温馨法甜门店)",
+      "lat": 38.9202,
+      "lng": 121.64,
+      "category": "cafe",
+      "avgPrice": 42,
+      "mustOrder": [
+        "柑橘椰芒",
+        "法式柠檬慕斯挞",
+        "佛罗伦萨提拉米苏"
+      ],
+      "avoidDishes": [
+        "开心果巴斯克",
+        "法芙娜生巧挞2.0"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7583551399965052217",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "为什么能…又好吃又难吃！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7583551399965052217",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "“为什么能又好吃又难吃！” 同店产品极端两极分化，必须照着清单精准点单"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "柑橘椰芒、法式柠檬慕斯挞与提拉米苏浓郁惊喜；但开心果巴斯克与生巧挞2.0味单调失望"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "单品常规法甜价，选对品就值、选错直接踩坑"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "门店装修温馨用心，与山寨品牌“玛歌五号”无关"
+            }
+          },
+          "highlightQuote": "极其分裂的一家法甜店！柠檬慕斯挞与提拉米苏封神，开心果巴斯克和生巧挞却直接踩雷。",
+          "warningNote": "严格按推荐清单点柑橘/柠檬/提拉米苏系列，切勿乱点开心果巴斯克与生巧挞。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 21000,
+          "publishedAt": "2025-12-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-14",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-dl-simu",
+      "name": "四木手工烘焙(大连沙河口西安路片区)",
+      "city": "大连",
+      "district": "沙河口区",
+      "subArea": "西安路商圈",
+      "address": "辽宁省大连市沙河口区西安路商圈一带(位置较偏的宝藏日式包)",
+      "lat": 38.9117,
+      "lng": 121.5833,
+      "category": "cafe",
+      "avgPrice": 12,
+      "mustOrder": [
+        "柠檬凝乳乳酪包(12元)",
+        "超浓奶酪包(8元)",
+        "日式青酱鸡肉包(10元)",
+        "蒜香法棍(12元)",
+        "老干妈脆肠恰巴塔(16元)"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7582331676064992571",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "我小时候要能吃到这些，幸福死！！！ #美食 #甜品 #甜品小学生",
+          "douyinUrl": "https://www.douyin.com/video/7582331676064992571",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“我小时候要能吃到这些幸福死！！” 8-16元超高化口性日式排包天花板"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "日粉制作超柔软化口包体极适合老人小孩；老干妈脆肠恰巴塔与柠檬奶酪包创意绝妙"
+            },
+            "value": {
+              "score": 5,
+              "reason": "8-16元在大连毫无对手，1.6万赞感叹本地人也要买不到"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“我小时候要能吃到这些，幸福死！！！” 8元超浓奶酪包与12元蒜香软法，老少皆宜的神店。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 131000,
+          "publishedAt": "2025-12-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-11",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "cmx-zz-gudui",
+      "name": "谷堆面包(郑州现象级口碑老店)",
+      "city": "郑州",
+      "district": "金水区",
+      "subArea": "郑州市区(限号排队神店)",
+      "address": "河南省郑州市区(位置隐蔽曾被怀疑要倒闭，火到单日排至1800+号)",
+      "lat": 34.7636,
+      "lng": 113.6624,
+      "category": "cafe",
+      "avgPrice": 20,
+      "mustOrder": [
+        "手工欧包与招牌餐包"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7580941701461030885",
+          "bloggerId": "blogger-caomeixiong",
+          "title": "它应该生意好！！ #美食 #甜品 #甜品小学生 #抖音商城",
+          "douyinUrl": "https://www.douyin.com/video/7580941701461030885",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "“它应该生意好！！” 从门面冷清到排队1万7千号的传奇良心烘焙店"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "本地老客称面包极美味、且早年端午节曾自包粽子送给留校大学生，人品手艺双顶级"
+            },
+            "value": {
+              "score": 5,
+              "reason": "价格公道良心"
+            },
+            "experience": {
+              "score": 5,
+              "reason": "老板娘极善良温暖，但爆火后排队已极其夸张"
+            }
+          },
+          "highlightQuote": "“它应该生意好！” 端午会自己包粽子送留校学生的郑州传奇小店，现已排号破万。",
+          "warningNote": "极度爆火，评论区显示订购排号已达上万号，现场及线上购买均需超强耐心。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 55000,
+          "publishedAt": "2025-12-07"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-07",
+      "updatedAt": "2026-12-07"
+    }
+  ]
+}

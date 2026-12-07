@@ -3,6 +3,7 @@ import dageFeed from './bloggers/dage.json';
 import pangshiFeed from './bloggers/pangshi.json';
 import wulalaFeed from './bloggers/wulala.json';
 import xiaozhenFeed from './bloggers/xiaozhen.json';
+import caomeixiongFeed from './bloggers/caomeixiong.json';
 import { mergeBloggerFeeds } from './mergeBloggers';
 
 export const CITY_PRESETS: CityPreset[] = [
@@ -33,6 +34,10 @@ export const CITY_PRESETS: CityPreset[] = [
   { name: '青岛', lat: 36.104, lng: 120.371, zoom: 12 },
   { name: '武汉', lat: 30.585, lng: 114.274, zoom: 12 },
   { name: '沈阳', lat: 41.798, lng: 123.424, zoom: 12 },
+  { name: '哈尔滨', lat: 45.764, lng: 126.625, zoom: 12 },
+  { name: '济南', lat: 36.665, lng: 117.015, zoom: 12 },
+  { name: '大连', lat: 38.918, lng: 121.625, zoom: 12 },
+  { name: '长春', lat: 43.866, lng: 125.320, zoom: 12 },
 ];
 
 export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
@@ -41,8 +46,9 @@ export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
     pangshiFeed as BloggerFeedFile,
     xiaozhenFeed as BloggerFeedFile,
     wulalaFeed as BloggerFeedFile,
+    caomeixiongFeed as BloggerFeedFile,
   ],
-  'multi-4bloggers-20261207'
+  'multi-5bloggers-20261207b'
 );
 
 export const SEED_BLOGGERS: Blogger[] = SEED_DATASET.bloggers;
