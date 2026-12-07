@@ -6,6 +6,7 @@ import {
   RotateCcw,
   Search,
   SlidersHorizontal,
+  Smartphone,
   X,
 } from 'lucide-react';
 import {
@@ -40,6 +41,8 @@ interface SidebarPanelProps {
   onOpenRoutePlanner?: () => void;
   onSelectPlace: (placeId: string) => void;
   onHoverPlace: (placeId: string | null) => void;
+  showInstallEntry?: boolean;
+  onOpenInstallGuide?: () => void;
 }
 
 const STATUS_OPTIONS: {
@@ -78,6 +81,8 @@ export function SidebarPanel({
   onOpenRoutePlanner,
   onSelectPlace,
   onHoverPlace,
+  showInstallEntry = false,
+  onOpenInstallGuide,
 }: SidebarPanelProps) {
   const [showAdvanced, setShowAdvanced] = useState(false);
   const [cityPickerOpen, setCityPickerOpen] = useState(false);
@@ -165,7 +170,7 @@ export function SidebarPanel({
         type="button"
         data-testid="sidebar-reopen-btn"
         onClick={onToggleOpen}
-        className="pointer-events-auto apple-glass absolute bottom-6 left-1/2 -translate-x-1/2 md:bottom-auto md:top-3.5 md:left-3.5 md:translate-x-0 z-[1000] flex items-center gap-2 rounded-full px-4 py-2.5 md:px-3.5 md:py-2 text-xs font-semibold text-zinc-100 hover:bg-white/10 transition cursor-pointer shadow-2xl whitespace-nowrap"
+        className="pointer-events-auto apple-glass absolute bottom-[calc(var(--sab)+20px)] left-1/2 -translate-x-1/2 md:bottom-auto md:top-3.5 md:left-3.5 md:translate-x-0 z-[1000] flex items-center gap-2 rounded-full px-4 py-2.5 md:px-3.5 md:py-2 text-xs font-semibold text-zinc-100 hover:bg-white/10 transition cursor-pointer shadow-2xl whitespace-nowrap"
       >
         <AppleEmoji emoji="🧭" size={16} />
         <span className="md:hidden">搜店 · 列表</span>
@@ -179,7 +184,7 @@ export function SidebarPanel({
   }
 
   return (
-    <aside className="pointer-events-auto apple-glass absolute inset-x-3 top-3 bottom-3 md:inset-x-auto md:top-3.5 md:bottom-3.5 md:left-3.5 z-[1010] md:z-[1000] flex md:w-[348px] flex-col rounded-[24px] md:rounded-[26px] overflow-visible">
+    <aside className="pointer-events-auto apple-glass absolute inset-x-3 top-[calc(var(--sat)+10px)] bottom-[calc(var(--sab)+10px)] md:inset-x-auto md:top-3.5 md:bottom-3.5 md:left-3.5 z-[1010] md:z-[1000] flex md:w-[348px] flex-col rounded-[24px] md:rounded-[26px] overflow-visible">
       {/* Header: Brand + Search + City + Status */}
       <div className="px-4 pt-3.5 pb-3 space-y-2.5 border-b border-white/8">
         <div className="flex items-center justify-between">
@@ -347,6 +352,22 @@ export function SidebarPanel({
               >
                 <AppleEmoji emoji="🧭" size={11} />
                 <span>排路线</span>
+              </button>
+            )}
+
+            {showInstallEntry && onOpenInstallGuide && (
+              <button
+                type="button"
+                data-testid="sidebar-install-guide-btn"
+                onClick={() => {
+                  setCityPickerOpen(false);
+                  onOpenInstallGuide();
+                }}
+                title="如何将 Travel Food 添加到手机桌面"
+                className="shrink-0 inline-flex items-center gap-1 rounded-full border border-white/12 bg-white/6 px-2.5 py-1 text-[11px] font-medium text-zinc-200 hover:bg-white/12 transition cursor-pointer"
+              >
+                <Smartphone className="h-3 w-3 text-amber-300" />
+                <span>存到桌面</span>
               </button>
             )}
 

@@ -1,5 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AddPlaceModal, type AddModalInitialMode } from './components/AddPlaceModal';
+import {
+  AddToHomeScreenBanner,
+  AddToHomeScreenModal,
+  useAddToHomeScreen,
+} from './components/AddToHomeScreenTips';
 import { DataStudioModal } from './components/DataStudioModal';
 import { MapCanvas } from './components/MapCanvas';
 import { PlaceDetailDrawer } from './components/PlaceDetailDrawer';
@@ -98,6 +103,7 @@ export function App() {
   const [isRoutePlannerOpen, setIsRoutePlannerOpen] = useState(false);
   const [routeCity, setRouteCity] = useState('上海');
   const [routeDays, setRouteDays] = useState<RouteDaysOption>(1);
+  const a2hs = useAddToHomeScreen();
   const [routeParty, setRouteParty] = useState<RoutePartyOption>('any');
   const [routeSourceMode, setRouteSourceMode] =
     useState<RouteSourceMode>('city_top');
@@ -639,7 +645,7 @@ export function App() {
   };
 
   return (
-    <div className="relative h-screen h-[100dvh] w-screen overflow-hidden bg-[#141518]">
+    <div className="fixed inset-0 h-full w-full overflow-hidden bg-[#141518]">
       <MapCanvas
         places={filteredPlaces}
         allPlacesCount={dataset.places.length}
@@ -734,6 +740,8 @@ export function App() {
         onOpenRoutePlanner={handleOpenRoutePlanner}
         onSelectPlace={handleSelectPlace}
         onHoverPlace={setHoveredPlaceId}
+        showInstallEntry={!a2hs.isStandalone}
+        onOpenInstallGuide={a2hs.openModal}
       />
 
       <RoutePlannerDrawer
@@ -921,8 +929,37 @@ export function App() {
         }}
       />
 
+      <AddToHomeScreenBanner
+        visible={
+          a2hs.showBanner &&
+          !isSidebarOpen &&
+          !selectedPlace &&
+          !isRoutePlannerOpen
+        }
+        canNativeInstall={a2hs.canNativeInstall}
+        onAction={() => {
+          if (a2hs.canNativeInstall) {
+            void a2hs.triggerNativeInstall();
+          } else {
+            a2hs.openModal();
+          }
+        }}
+        onDismiss={a2hs.dismissBanner}
+      />
+
+      <AddToHomeScreenModal
+        isOpen={a2hs.isModalOpen}
+        env={a2hs.env}
+        canNativeInstall={a2hs.canNativeInstall}
+        onNativeInstall={() => {
+          void a2hs.triggerNativeInstall();
+        }}
+        onClose={a2hs.closeModal}
+        onDismissForever={a2hs.dismissBanner}
+      />
+
       {toast && (
-        <div className="pointer-events-none apple-glass fixed bottom-6 left-1/2 z-[1300] -translate-x-1/2 rounded-full px-5 py-2.5 text-xs font-medium text-white shadow-2xl">
+        <div className="pointer-events-none apple-glass fixed bottom-[calc(var(--sab)+24px)] left-1/2 z-[1300] -translate-x-1/2 rounded-full px-5 py-2.5 text-xs font-medium text-white shadow-2xl">
           {toast}
         </div>
       )}

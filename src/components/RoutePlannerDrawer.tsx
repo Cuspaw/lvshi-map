@@ -150,7 +150,7 @@ export function RoutePlannerDrawer({
     <aside
       data-testid="route-planner-drawer"
       style={{ '--drawer-top': `${topOffset}px` } as CSSProperties}
-      className="pointer-events-auto apple-glass absolute left-2.5 right-2.5 bottom-2.5 top-auto max-h-[82dvh] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1025] flex md:w-[430px] lg:w-[450px] flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
+      className="pointer-events-auto apple-glass absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto max-h-[calc(100%-var(--sat)-var(--sab)-68px)] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1025] flex md:w-[430px] lg:w-[450px] flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
     >
       <div className="md:hidden mx-auto mt-2 mb-0.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />
 

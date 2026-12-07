@@ -297,7 +297,25 @@ export function MapCanvas({
     clusterGroupRef.current = clusterGroup;
     routeLayerRef.current = routeLayer;
 
+    const handleResize = () => {
+      map.invalidateSize({ animate: false });
+    };
+    const resizeObserver =
+      typeof ResizeObserver !== 'undefined' && containerRef.current
+        ? new ResizeObserver(handleResize)
+        : null;
+    if (resizeObserver && containerRef.current) {
+      resizeObserver.observe(containerRef.current);
+    }
+    window.visualViewport?.addEventListener('resize', handleResize);
+    window.addEventListener('resize', handleResize);
+    const settleTimer = window.setTimeout(handleResize, 250);
+
     return () => {
+      window.clearTimeout(settleTimer);
+      window.removeEventListener('resize', handleResize);
+      window.visualViewport?.removeEventListener('resize', handleResize);
+      resizeObserver?.disconnect();
       map.remove();
       mapRef.current = null;
       tileLayerRef.current = null;
@@ -462,8 +480,10 @@ export function MapCanvas({
       <div
         ref={topBarRef}
         data-testid="map-top-bar"
-        className={`pointer-events-none absolute top-3 right-3 md:top-3.5 md:right-3.5 z-[1000] flex flex-wrap items-center justify-between gap-1.5 transition-[left] duration-200 ${
-          isSidebarOpen ? 'left-3 md:left-[374px]' : 'left-3 md:left-[188px]'
+        className={`pointer-events-none absolute top-[calc(var(--sat)+10px)] right-[calc(var(--sar)+12px)] md:top-3.5 md:right-3.5 z-[1000] flex flex-wrap items-center justify-between gap-1.5 transition-[left] duration-200 ${
+          isSidebarOpen
+            ? 'left-[calc(var(--sal)+12px)] md:left-[374px]'
+            : 'left-[calc(var(--sal)+12px)] md:left-[188px]'
         }`}
       >
         <div className="min-w-0 w-full md:w-auto max-w-full">{topLeftSlot}</div>
@@ -567,7 +587,7 @@ export function MapCanvas({
 
       {/* Coordinate picking banner */}
       {isPickingLocation && (
-        <div className="pointer-events-auto absolute top-16 left-1/2 z-[1100] -translate-x-1/2 flex items-center gap-3 rounded-full border border-amber-400/50 bg-amber-500 px-5 py-2.5 text-xs font-semibold text-zinc-950 shadow-2xl">
+        <div className="pointer-events-auto absolute top-[calc(var(--sat)+64px)] left-1/2 z-[1100] -translate-x-1/2 flex items-center gap-3 rounded-full border border-amber-400/50 bg-amber-500 px-5 py-2.5 text-xs font-semibold text-zinc-950 shadow-2xl">
           <span className="inline-flex items-center gap-1.5">
             <AppleEmoji emoji="📍" size={15} />
             <span>请在地图上点击目标店铺位置，自动填入经纬度</span>
