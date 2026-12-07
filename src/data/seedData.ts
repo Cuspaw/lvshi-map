@@ -12,6 +12,9 @@ import pangshiFeed from './bloggers/pangshi.json';
 import wulalaFeed from './bloggers/wulala.json';
 import xiaozhenFeed from './bloggers/xiaozhen.json';
 import caomeixiongFeed from './bloggers/caomeixiong.json';
+import dazhuanchuziFeed from './bloggers/dazhuanchuzi.json';
+import niangaoFeed from './bloggers/niangao.json';
+import dabiaoge995Feed from './bloggers/dabiaoge995.json';
 import { mergeBloggerFeeds } from './mergeBloggers';
 
 export const CITY_PRESETS: CityPreset[] = [
@@ -46,6 +49,26 @@ export const CITY_PRESETS: CityPreset[] = [
   { name: '济南', lat: 36.665, lng: 117.015, zoom: 12 },
   { name: '大连', lat: 38.918, lng: 121.625, zoom: 12 },
   { name: '长春', lat: 43.866, lng: 125.320, zoom: 12 },
+  { name: '苏州', lat: 31.300, lng: 120.619, zoom: 12 },
+  { name: '温州', lat: 28.012, lng: 120.658, zoom: 12 },
+  { name: '南宁', lat: 22.817, lng: 108.327, zoom: 12 },
+  { name: '威海', lat: 37.508, lng: 122.121, zoom: 12 },
+  { name: '澳门', lat: 22.198, lng: 113.546, zoom: 13 },
+  { name: '珠海', lat: 22.262, lng: 113.553, zoom: 12 },
+  { name: '六盘水', lat: 26.592, lng: 104.835, zoom: 12 },
+  { name: '长沙', lat: 28.198, lng: 112.982, zoom: 12 },
+  { name: '湖州', lat: 30.872, lng: 120.095, zoom: 12 },
+  { name: '福州', lat: 26.080, lng: 119.300, zoom: 12 },
+  { name: '荆州', lat: 30.308, lng: 112.248, zoom: 12 },
+  { name: '防城港', lat: 21.615, lng: 108.352, zoom: 12 },
+  { name: '峨眉山', lat: 29.599, lng: 103.486, zoom: 12 },
+  { name: '秦皇岛', lat: 39.932, lng: 119.578, zoom: 12 },
+  { name: '锦州', lat: 41.111, lng: 121.139, zoom: 12 },
+  { name: '常德', lat: 29.026, lng: 111.693, zoom: 12 },
+  { name: '高邮', lat: 32.785, lng: 119.439, zoom: 12 },
+  { name: '宁波', lat: 29.874, lng: 121.550, zoom: 12 },
+  { name: '芜湖', lat: 31.334, lng: 118.384, zoom: 12 },
+  { name: '台北', lat: 25.033, lng: 121.530, zoom: 12 },
 ];
 
 const CONTRIBUTORS = contributorsMap as Record<string, BloggerContributor>;
@@ -56,6 +79,9 @@ const RAW_FEEDS: BloggerFeedFile[] = [
   xiaozhenFeed as BloggerFeedFile,
   wulalaFeed as BloggerFeedFile,
   caomeixiongFeed as BloggerFeedFile,
+  dazhuanchuziFeed as BloggerFeedFile,
+  niangaoFeed as BloggerFeedFile,
+  dabiaoge995Feed as BloggerFeedFile,
 ];
 
 export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
@@ -65,7 +91,7 @@ export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
       ? { ...feed, blogger: { ...feed.blogger, contributor } }
       : feed;
   }),
-  'multi-5bloggers-20261207-strict'
+  'multi-8bloggers-20261207-strict'
 );
 
 export const SEED_BLOGGERS: Blogger[] = SEED_DATASET.bloggers;
