@@ -1,0 +1,4045 @@
+{
+  "blogger": {
+    "id": "blogger-xiaozhen",
+    "name": "小珍来咯",
+    "handle": "@XiaoZhenlla",
+    "avatarEmoji": "🍜",
+    "avatarColor": "#FF375F",
+    "specialty": "全国地方小炒 · 夜市菜场小吃与高性价比硬菜探店",
+    "bio": "600.7万粉丝，7469.5万获赞｜「跟我一起好好吃好每一顿饭，开开心心过好每一天」；已完整录入近一年（2025-12-07 至 2026-12-07）63条实体探店视频及评论区避雷核验。",
+    "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAKmiI2Cz3DQ4HceU1M7zjYL6wxTHhoq3CtcBEVUmzMHK2-3LP0M-RVON_JVL1WNbq"
+  },
+  "places": [
+    {
+      "id": "xiaozhen-cd-wangdefu",
+      "name": "王得福贵阳铁板烧(成都东郊记忆店)",
+      "city": "成都",
+      "district": "成华区",
+      "subArea": "东郊记忆",
+      "address": "成都市成华区跳蹬河街道建设南支路1号东郊记忆内",
+      "lat": 30.6711,
+      "lng": 104.1204,
+      "category": "meal",
+      "avgPrice": 78,
+      "mustOrder": [
+        "现炒脆哨炒饭",
+        "酱香铁板牛油/鱿鱼须",
+        "糖醋铁板烧",
+        "黑芝麻冰浆",
+        "虎皮鸡爪"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7715689468593769782",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "成都东郊记忆现炒现拌的铁板烧第一次吃 酱香和糖醋两种不同风味～#好好吃饭 #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7715689468593769782",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "酱香与糖醋双口味铁板烧现炒现拌，脆哨炒饭粒粒分明"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点赞肥肠结子润脆、腰花脆嫩、糖醋口味解腻，黑芝麻冰浆醇香"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "四川本地食客反馈吃到后段偏咸，建议配冰浆或饮品解腻"
+            }
+          },
+          "highlightQuote": "现炒脆哨炒饭配酱香与糖醋双拼铁板烧，再来一碗黑芝麻冰浆解腻。",
+          "warningNote": "多位四川本地网友（海昌路/鹭洲里店常客）反馈口味整体偏咸，吃到后面略口重。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 80000,
+          "durationText": "15:09",
+          "publishedAt": "2026-12-05"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "xiaozhen-cq-tiaopi-huoguo",
+      "name": "重庆手工苕皮居民楼老火锅(待核实店名)",
+      "city": "重庆",
+      "district": "渝中区",
+      "subArea": "解放碑",
+      "address": "重庆市渝中区居民楼老巷（视频主打手工苕皮涮火锅与蛋炒饭，未公开门牌店名）",
+      "lat": 29.5607,
+      "lng": 106.5725,
+      "category": "meal",
+      "avgPrice": 85,
+      "mustOrder": [
+        "手工苕皮",
+        "老咸菜蛋炒饭",
+        "带皮黄牛肉",
+        "白千层",
+        "卤鸡爪"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7714261868830870810",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "手工苕皮涮火锅 简直震撼美味～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7714261868830870810",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "重辣牛油锅底配手工苕皮与炒白咸菜蛋炒饭，烟火气足"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "手工苕皮涮煮吸汁软糯，重庆网友识别蛋炒饭为做烧白用的老咸菜炒制"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "重庆本地人表示其特辣蘸料加小米辣劲道十足，不耐辣者需慎点特辣"
+            }
+          },
+          "highlightQuote": "手工苕皮涮进重庆特辣红油锅，配上一碗老咸菜炒香的蛋炒饭。",
+          "warningNote": "视频未露出具体店名，且重庆本地网友提醒锅底及蘸料辣度极高，外地游客建议微辣起步。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 141000,
+          "durationText": "15:58",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "xiaozhen-hy-chuanxiaobai",
+      "name": "串小白烧烤(衡阳华新总店)",
+      "city": "衡阳",
+      "district": "蒸湘区",
+      "subArea": "华新开发区",
+      "address": "衡阳市蒸湘区华兴街道永和路金柘小区57栋",
+      "lat": 26.9086,
+      "lng": 112.5497,
+      "category": "meal",
+      "avgPrice": 145,
+      "mustOrder": [
+        "现切牛肉串",
+        "牛油串",
+        "蒜香排骨",
+        "炭烤鲜货"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "queueTip": "湖南本地食客评论称门庭若市极少空位，饭点及夜宵档排队明显，建议错峰前往。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7713808305688218922",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "这家店有点颠覆我对烧烤的认知 唯一缺点就是我家附近没有～#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7713808305688218922",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "湘派鲜货烧烤代表，现点现烤趁热上桌颠覆常规烧烤体验"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "主打食材新鲜现串不隔夜，评论称「趁热吃秒光才对味」"
+            },
+            "value": {
+              "score": 3,
+              "reason": "多位湖南本地人反馈人均偏贵（两人猛吃约500-600元起步）"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "口碑极佳但排队时间长，衡阳本地人评价与周边李霸蛮等水准相近"
+            }
+          },
+          "highlightQuote": "食材新鲜度极高的湘派烧烤，现烤现吃，唯一缺点是太火要排队。",
+          "warningNote": "单价高于普通路边烧烤，评论区提示两人吃饱常超500元，建议按需点串避免浪费。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 168000,
+          "durationText": "18:56",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "id": "xiaozhen-hz-zhengagong",
+      "name": "郑阿公顺德鸡煲(杭州萧山店)",
+      "city": "杭州",
+      "district": "萧山区",
+      "subArea": "市心北路",
+      "address": "杭州市萧山区盈丰街道市心北路民营企业大厦北门1层108室",
+      "lat": 30.236,
+      "lng": 120.25,
+      "category": "meal",
+      "avgPrice": 82,
+      "mustOrder": [
+        "顺德鸡煲拌饭",
+        "双皮奶",
+        "砂锅鸡煲"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7712314842283019547",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "锅刚端上来 立马扣一碗米饭拌进去 一口香晕了～#好好吃饭 #人间烟火 #杭州美食",
+          "douyinUrl": "https://www.douyin.com/video/7712314842283019547",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "砂锅鸡煲端上桌直接扣米饭拌汤汁，浙江本地粉丝偶遇认证「宝藏小店」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "鸡煲酱汁香浓拌饭一绝，上海/杭州老客强推餐前后配一碗双皮奶"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "杭州多名本地网友现场偶遇实测好评，复购率高"
+            }
+          },
+          "highlightQuote": "鸡煲端上来立马扣一碗米饭拌进浓郁汤汁，饭后必配双皮奶。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 108000,
+          "durationText": "15:08",
+          "publishedAt": "2026-11-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-26",
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "xiaozhen-sz-tianjinhua",
+      "name": "老牌·田金花卤味螺蛳粉(苏州平江悦店)",
+      "city": "苏州",
+      "district": "姑苏区",
+      "subArea": "平江新城",
+      "address": "苏州市姑苏区莲升路777号阳光城平江悦商铺",
+      "lat": 31.3342,
+      "lng": 120.6148,
+      "category": "snack",
+      "avgPrice": 32,
+      "mustOrder": [
+        "卤味螺蛳粉",
+        "6元糖水自助"
+      ],
+      "avoidDishes": [
+        "部分批评称粉偏脆不够软弹"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "avoidReason": "评论区1.6万赞质疑近期密集投广，且多名广西及苏州实测网友吐槽粉质偏脆、汤底怪异不鲜并出现胃灼烧感。",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7711235607833365769",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "这家螺蛳粉 我对你无话可说～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7711235607833365769",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2.5,
+              "reason": "视觉配料与糖水自助吸睛，但评论区「投广质疑」与「广西人差评」争议大"
+            },
+            "dishes": {
+              "score": 2.5,
+              "reason": "506赞广西网友直言粉口感差，336赞实测反馈粉偏脆、不鲜且吃完胃不适"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "平均约20元一碗加6元糖水自助，价格不算贵但口味两极分化"
+            },
+            "experience": {
+              "score": 3,
+              "reason": "多位网友表示已刷到多位网红同期探店，存在明显推广痕迹"
+            }
+          },
+          "highlightQuote": "卤味配料与6元糖水自助看似丰富，但本地及广西网友对粉质与汤底口碑两极分化明显。",
+          "warningNote": "1.6万赞评论质疑密集商业投流；506赞广西网友及336赞食客实测指出粉体偏脆、汤味怪异易胃灼烧。",
+          "avoidDishes": [
+            "部分批评称粉偏脆不够软弹"
+          ],
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 359000,
+          "durationText": "14:36",
+          "publishedAt": "2026-11-23"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-23",
+      "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "xiaozhen-cq-xianghuoguo",
+      "name": "象火锅(重庆观音桥总店)",
+      "city": "重庆",
+      "district": "江北区",
+      "subArea": "观音桥",
+      "address": "重庆市江北区建新北路三支路38号附9-10-11号",
+      "lat": 29.5774,
+      "lng": 106.5294,
+      "category": "meal",
+      "avgPrice": 88,
+      "mustOrder": [
+        "嫩牛肉",
+        "发鱿鱼",
+        "耙鸡脚",
+        "牛蹄筋",
+        "蛋炒饭",
+        "皮蛋圆子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7709817206548237594",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "一个有人情味的火锅店 美食真的抚慰人心～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7709817206548237594",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "观音桥社区老火锅，双胞胎兄弟经营氛围有人情味，多条高赞实测认可"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点赞鸭血、肥肠、耙鸡脚、牛蹄筋与发鱿鱼鲜美入味，香油锅底香浓"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "AI要点明确提及菜价便宜实惠，评论区网友打卡后给到「夯」级好评"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "店主互动温暖（会送可乐），评论赞「没有生硬广子味」"
+            }
+          },
+          "highlightQuote": "观音桥巷子里的暖心社区老火锅，菜价便宜，耙鸡脚与发鱿鱼煮进红汤香油超满足。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 476000,
+          "durationText": "18:43",
+          "publishedAt": "2026-11-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-19",
+      "updatedAt": "2026-11-19"
+    },
+    {
+      "id": "xiaozhen-st-chuangxintuji",
+      "name": "创新土鸡火锅(汕头龙湖新溪总店)",
+      "city": "汕头",
+      "district": "龙湖区",
+      "subArea": "新溪片区",
+      "address": "广东省汕头市龙湖区金新路与金鸿公路交叉口东北50米",
+      "lat": 23.3841,
+      "lng": 116.7444,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "清汤土鸡片",
+        "鸡杂/未成型鸡蛋黄"
+      ],
+      "avoidDishes": [
+        "去皮鸡胸口感偏柴部位"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "avoidReason": "评论区指出老板全程陪同赠鸭疑似推广，且广东本地食客实测吐槽汤底没味、去皮鸡肉偏柴不如潮汕牛肉惊艳。",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7709068710375394569",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "从未吃过这样的火锅 口感和味道都很不一样 平淡中透露出的惊艳～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7709068710375394569",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2.5,
+              "reason": "无骨起皮切法形式新颖，但本地口碑质疑口味平淡与老板全程加戏"
+            },
+            "dishes": {
+              "score": 2.5,
+              "reason": "广东网友（32赞）实测「汤底没味、鸡肉柴，起皮后一律像吃鸡胸肉」"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3,
+              "reason": "评论吐槽老板将员工鸭拿去赠送拍摄，「明显推广感，普通食客难有同款待遇」"
+            }
+          },
+          "highlightQuote": "主打类似潮汕牛肉切法的土鸡火锅，但本地食客反馈去皮后鸡肉偏柴、汤底偏淡。",
+          "warningNote": "多名评论质疑老板全程陪同赠菜属于商业推广，且本地食客实测鸡肉柴、汤底寡淡。",
+          "avoidDishes": [
+            "去皮鸡胸口感偏柴部位"
+          ],
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 114000,
+          "durationText": "17:09",
+          "publishedAt": "2026-11-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-17",
+      "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "xiaozhen-sz-hengyang-xiaochao",
+      "name": "深圳衡阳小炒明档菜馆(待核实店名)",
+      "city": "深圳",
+      "district": "福田区",
+      "subArea": "深圳市区",
+      "address": "深圳市明档现炒衡阳土菜馆（主打渣江假羊肉与衡东脆肚，未公开具体门牌）",
+      "lat": 22.5458,
+      "lng": 114.0528,
+      "category": "meal",
+      "avgPrice": 68,
+      "mustOrder": [
+        "油豆腐蒸五花肉",
+        "衡东脆肚",
+        "渣江假羊肉",
+        "擂辣麻拐",
+        "8秒炒吊龙"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7707563075641101606",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次吃衡阳小炒就被惊艳了 道道下饭有味儿#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7707563075641101606",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "明档现切现炒的衡阳风味，黄贡椒提味下饭，在深圳性价比突出"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "油豆腐蒸五花肉、衡东脆肚与渣江假羊肉获点赞，但衡阳本地人评价辣度迎合广东略偏温和"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "AI与衡阳网友均认可衡阳小炒性价比高、有几块钱平价菜"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "大湾区食客打卡称实惠但人多需排队，土生衡阳人提醒地道程度不及衡阳本地"
+            }
+          },
+          "highlightQuote": "深圳少见的明档衡阳小炒，油豆腐蒸五花肉与渣江假羊肉地道下饭、定价亲民。",
+          "warningNote": "衡阳本地食客实测指出该店辣度为迎合广东人口味有所调低，专程远行不必抱过高预期。",
+          "reviewNature": "unknown",
+          "extractionSource": "comment_ai",
+          "likesCount": 163000,
+          "durationText": "15:58",
+          "publishedAt": "2026-11-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-13",
+      "updatedAt": "2026-11-13"
+    },
+    {
+      "id": "xiaozhen-cq-malatang",
+      "name": "重庆校园周边街边麻辣烫(待核实店名)",
+      "city": "重庆",
+      "district": "沙坪坝区",
+      "subArea": "大学城/校园周边",
+      "address": "重庆市高校附近街边麻辣烫（满30减5活动档口，未公开招牌）",
+      "lat": 29.6019,
+      "lng": 106.2977,
+      "category": "snack",
+      "avgPrice": 35,
+      "mustOrder": [
+        "小肥肠",
+        "鸭血",
+        "手工串串",
+        "燕饺",
+        "泡面"
+      ],
+      "avoidDishes": [
+        "预制雪媚娘甜品"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7706337617536765220",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次吃重庆麻辣烫 感受街边风味的麻辣鲜香～#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7706337617536765220",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "街边麻辣烫汤底浓郁入味、小肥肠与鸭血不错，但整体亮点不及重庆老火锅"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "小肥肠与鸭血获好评；但甜品雪媚娘吃一口即弃（评论1.0万赞调侃预制感厚）"
+            },
+            "value": {
+              "score": 4,
+              "reason": "满30减5，实付约50元买两大盆分量足"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "粉丝在学校附近偶遇真实自费打卡，但博主本场兴致一般，属日常顺路解馋"
+            }
+          },
+          "highlightQuote": "重庆街头重味麻辣烫，小肥肠和鸭血入味解馋，但避开附带甜品。",
+          "warningNote": "视频中博主吃了一口雪媚娘便放回盒中（1.0万赞热评），甜品疑为厚皮预制品建议跳过。",
+          "avoidDishes": [
+            "预制雪媚娘甜品"
+          ],
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 190000,
+          "durationText": "11:34",
+          "publishedAt": "2026-11-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-11-10"
+    },
+    {
+      "id": "xiaozhen-km-xiaozhan-mixian",
+      "name": "肖蘸罐罐米线(昆明文明街老街店)",
+      "city": "昆明",
+      "district": "五华区",
+      "subArea": "昆明老街文明街",
+      "address": "昆明市五华区文明街（昆明老街历史文化街区）",
+      "lat": 25.0448,
+      "lng": 102.7111,
+      "category": "snack",
+      "avgPrice": 38,
+      "mustOrder": [
+        "百香果罐罐米线",
+        "烤鸡",
+        "包浆豆腐",
+        "烤猪皮",
+        "鲜花饼"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7702703140419685641",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "云南特色百香果罐罐米线 一口鲜汤太惊艳了#好好吃饭 #人间烟火 #云南美食",
+          "douyinUrl": "https://www.douyin.com/video/7702703140419685641",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "昆明高人气百香果酸汤罐罐米线，酸鲜开胃，云南本地网友（656赞）力挺超级好吃"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "百香果鲜汤与米线融合惊艳，烤鸡、包浆豆腐与烤猪皮风味丰富"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "昆明慢节奏老街氛围加分，但评论提醒外地分店菜品不全，认准昆明门店"
+            }
+          },
+          "highlightQuote": "云南特色百香果罐罐米线一口鲜酸入魂，配包浆豆腐与烤猪皮超治愈。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 223000,
+          "durationText": "16:33",
+          "publishedAt": "2026-10-31"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-31",
+      "updatedAt": "2026-10-31"
+    },
+    {
+      "id": "xiaozhen-cq-dingyanjing",
+      "name": "丁眼镜火锅(重庆解放碑宏声巷总店)",
+      "city": "重庆",
+      "district": "渝中区",
+      "subArea": "解放碑",
+      "address": "重庆市渝中区宏声巷9号楼2单元1-1号",
+      "lat": 29.559,
+      "lng": 106.5669,
+      "category": "meal",
+      "avgPrice": 82,
+      "mustOrder": [
+        "大码嫩肉片",
+        "卤肥肠",
+        "鲜毛肚",
+        "发鱿鱼",
+        "虎皮大鸡脚",
+        "豆腐丸子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7702375871700602175",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "来自一个“老父亲”开的火锅店 让你能吃饱把菜量加大码～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7702375871700602175",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "藏在解放碑社区楼下的大分量火锅，小酥肉、嫩肉片与卤肥肠分量实在"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "菜量加大码，毛肚、发鱿鱼与豆腐丸子口碑较好"
+            },
+            "value": {
+              "score": 4,
+              "reason": "居民区老店分量足，四川访客打卡表示好吃且离酒店近"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "店家提供袖套、围裙贴心；但298赞重庆本地网友提醒偏游客打卡向，邻近还有更多本地社区老店"
+            }
+          },
+          "highlightQuote": "菜量加大码的居民楼火锅，「老父亲」式贴心服务，毛肚与虎皮鸡脚很扎实。",
+          "warningNote": "298赞重庆本地评论提醒该店游客打卡属性较重，建议避开周末晚高峰。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 464000,
+          "durationText": "18:08",
+          "publishedAt": "2026-10-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-30",
+      "updatedAt": "2026-10-30"
+    },
+    {
+      "id": "xiaozhen-lz-jiemei-luosifen",
+      "name": "姐妹螺蛳粉 & 水南曾姐豆浆(柳州水南路店)",
+      "city": "柳州",
+      "district": "鱼峰区",
+      "subArea": "水南路",
+      "address": "广西柳州市鱼峰区水南路98号（近蒙记老牌豆浆）",
+      "lat": 24.3187,
+      "lng": 109.4184,
+      "category": "snack",
+      "avgPrice": 22,
+      "mustOrder": [
+        "原味螺蛳粉加空心菜",
+        "炒螺蛳粉",
+        "蛋散配冰豆浆",
+        "老油条"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7699781930530688297",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "吃螺蛳粉一定要来柳州么 被一口蛋散配豆浆惊艳～#好好吃饭 #人间烟火 #亚朵星球深睡稳压枕",
+          "douyinUrl": "https://www.douyin.com/video/7699781930530688297",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "柳州本地居民楼下夜宵组合，螺蛳粉配隔壁水南曾姐豆浆蛋散一绝"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "柳州网友（315赞）认证粉8元+蛋2元快乐，当地食客补充炒螺蛳粉更惊艳"
+            },
+            "value": {
+              "score": 5,
+              "reason": "10元起吃饱的高性价比柳州本地夜宵街"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "视频开头含#亚朵星球深睡稳压枕 植入；现场烟火气十足，隔壁曾姐与对面蒙记豆浆都很火"
+            }
+          },
+          "highlightQuote": "来柳州必试的夜宵组合：水南路姐妹螺蛳粉配隔壁曾姐冰豆浆泡蛋散！",
+          "warningNote": "视频前半段含#亚朵星球深睡稳压枕 品牌植入；探店部分系柳州本地水南路实拍。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 346000,
+          "durationText": "11:42",
+          "publishedAt": "2026-10-23"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-23",
+      "updatedAt": "2026-10-23"
+    },
+    {
+      "id": "xiaozhen-st-cuowei",
+      "name": "厝味火锅(汕头十一合村店)",
+      "city": "汕头",
+      "district": "龙湖区",
+      "subArea": "十一合村",
+      "address": "广东省汕头市龙湖区十一合村中路南十九巷8号",
+      "lat": 23.3878,
+      "lng": 116.7395,
+      "category": "meal",
+      "avgPrice": 92,
+      "mustOrder": [
+        "潮汕卤水锅底",
+        "鹅肠/鲜切肉",
+        "卤味涮菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7698251458919091475",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "小众赛道的小众火锅之卤水火锅 涮鞋垫子都好吃#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7698251458919091475",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "小众潮汕卤水火锅赛道，626赞广东本地食客认证「卤水锅底嘎嘎香」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "卤水越煮越醇厚，「涮鞋垫子都好吃」级的醇香咸鲜锅底"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "十一合艺术村内特色小院，饭点热火朝天"
+            }
+          },
+          "highlightQuote": "潮汕小众卤水火锅，浓郁卤水锅底久涮不咸，广东本地人认证嘎嘎香。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 332000,
+          "durationText": "13:17",
+          "publishedAt": "2026-10-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-19",
+      "updatedAt": "2026-10-19"
+    },
+    {
+      "id": "xiaozhen-sd-wugujiyu",
+      "name": "顺德粤菜馆(无骨鲫鱼·百锅百味探店)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "顺德片区",
+      "address": "佛山市顺德区本地粤菜大排档（#百锅百味百事可乐 合作期，未公开具体店名）",
+      "lat": 22.834,
+      "lng": 113.2565,
+      "category": "meal",
+      "avgPrice": 115,
+      "mustOrder": [
+        "无骨鲫鱼",
+        "煎金蚝",
+        "猪天梯",
+        "炒饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7696100846525762866",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "终于吃到没有刺的鲫鱼了 也是体会到粤菜的魅力～#尝百锅百味配百事才对味 #百锅百味百事可乐 #好好吃饭",
+          "douyinUrl": "https://www.douyin.com/video/7696100846525762866",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "如愿吃到无骨鲫鱼及猪天梯、煎金蚝等地道顺德食材，工艺讲究"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "无骨鲫鱼鲜嫩无刺，但广东本地网友提醒金蚝为晒干蚝风味独特且鱼需趁热先吃"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "含#百锅百味百事可乐 商业合作标签；门店未点白米饭仅提供炒饭"
+            }
+          },
+          "highlightQuote": "终于吃到剔骨干净的无骨鲫鱼，还有猪天梯与晒干煎金蚝等刁钻粤味。",
+          "warningNote": "含#百事可乐 品牌活动合作；广东网友提示无骨鲫鱼和金蚝放凉后风味下降，上桌建议先吃。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 184000,
+          "durationText": "12:47",
+          "publishedAt": "2026-10-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-13",
+      "updatedAt": "2026-10-13"
+    },
+    {
+      "id": "xiaozhen-st-xiefeiji",
+      "name": "谢肥记牛肉火锅(汕头龙湖金鸿公路店)",
+      "city": "汕头",
+      "district": "龙湖区",
+      "subArea": "金鸿公路",
+      "address": "广东省汕头市龙湖区金鸿公路8923号",
+      "lat": 23.3816,
+      "lng": 116.7466,
+      "category": "meal",
+      "avgPrice": 110,
+      "mustOrder": [
+        "蒸汽牛肉",
+        "白切牛腩",
+        "五花趾",
+        "雪花/吊龙",
+        "胸口油"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "queueTip": "90.6万点赞爆火视频后门店客流暴增，7057赞评论直言小珍彻底带火了这家店，建议避开正餐高峰。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7695617424514632994",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "潮汕牛肉火锅的魅力在于新鲜的食材 简单锅底碰撞出的美味～#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7695617424514632994",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "90.6万赞现象级爆款探店，334赞潮汕人认证「真的好吃」"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "蒸汽牛肉嫩滑无需蘸料，白切牛腩带胶质筋头，五花趾、雪花、吊龙、胸口油现切极鲜"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "大排档明档现切新鲜看得见，爆火后预计排队明显"
+            }
+          },
+          "highlightQuote": "蒸汽牛肉配现切五花趾与雪花吊龙，潮汕本地人认证的新鲜清甜！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 906000,
+          "durationText": "16:43",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-12",
+      "updatedAt": "2026-10-12"
+    },
+    {
+      "id": "xiaozhen-sr-xila",
+      "name": "嘻辣·江西小炒(上饶信州店)",
+      "city": "上饶",
+      "district": "信州区",
+      "subArea": "信州中心城区",
+      "address": "江西省上饶市信州区嘻辣门店（靠近万达/中心城区片区）",
+      "lat": 28.4477,
+      "lng": 117.9508,
+      "category": "meal",
+      "avgPrice": 58,
+      "mustOrder": [
+        "香辣蒜香鸡爪",
+        "口味鱼",
+        "牛胸口爆鸭脚筋",
+        "手工脆皮豆腐",
+        "酸黄瓜炒牛肚"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7690040242782489866",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "我为江西菜花生 不是为了辣而辣 而是复合有味儿的味道#好好吃饭 #人间烟火 #上饶美食推荐 #长长长假美食判官 #我的假期生活图鉴 #我的长长长假",
+          "douyinUrl": "https://www.douyin.com/video/7690040242782489866",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "打破「江西菜只有死辣」偏见，复合鲜香软糯极具层次感"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "牛胸口爆鸭脚筋、手工脆皮豆腐与鸡爪获赞复合香辣极下饭"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "辣度真实，广东网友（715赞）提醒上饶点「不辣」锅底余威仍很辣，且偏咸下饭"
+            }
+          },
+          "highlightQuote": "复合香辣有味儿的江西菜！牛胸口爆鸭脚筋和手工脆皮豆腐绝配米饭。",
+          "warningNote": "本地与外地网友均提示江西菜整体辣度与咸度高，不吃辣者慎点。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 376000,
+          "durationText": "10:27",
+          "publishedAt": "2026-09-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-27",
+      "updatedAt": "2026-09-27"
+    },
+    {
+      "id": "xiaozhen-gz-diandiandianxin",
+      "name": "点点心思(广州越秀珠光路太昌店)",
+      "city": "广州",
+      "district": "越秀区",
+      "subArea": "北京路/珠光路",
+      "address": "广东省广州市越秀区珠光路209号铺",
+      "lat": 23.1262,
+      "lng": 113.2683,
+      "category": "meal",
+      "avgPrice": 48,
+      "mustOrder": [
+        "招牌虾饺",
+        "干蒸烧卖",
+        "叉烧包",
+        "下午茶时段4.5折茶点"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon"
+      ],
+      "queueTip": "14点后全场4.5折性价比极高（1.2万赞广州本地人确认），建议下午2点前后错峰饮茶。",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7688648725316537610",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "广东早茶全场4.5折 不仅分量足还好吃～#好好吃饭 #人间烟火 #美食volg #长长长假美食判官 #我的假期生活图鉴 #我的长长长假",
+          "douyinUrl": "https://www.douyin.com/video/7688648725316537610",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "1.4万赞+4804赞广州本地食客集体背书，分店多且出品稳"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "虾饺皮薄馅大（注：含芹菜粒介意者需留意），干蒸分量足"
+            },
+            "value": {
+              "score": 5,
+              "reason": "下午2点后全场4.5折，本地人实测性价比极高"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "老广日常茶楼氛围好；评论区留意到视频含配音广告词片段"
+            }
+          },
+          "highlightQuote": "广州本地人认证的点点心思，下午茶4.5折吃虾饺干蒸，分量足又划算。",
+          "warningNote": "视频中含口播广告词；另据180赞评论提示，该店虾饺内含少量芹菜粒，不喜芹菜者留意。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 445000,
+          "durationText": "11:05",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-23",
+      "updatedAt": "2026-09-23"
+    },
+    {
+      "id": "xiaozhen-cq-dongyanjing",
+      "name": "董眼镜火锅(重庆洪崖洞沧白路总店)",
+      "city": "重庆",
+      "district": "渝中区",
+      "subArea": "洪崖洞/解放碑",
+      "address": "重庆市渝中区解放碑街道沧白路75号（洪崖洞11楼观景平台对面）",
+      "lat": 29.5633,
+      "lng": 106.5754,
+      "category": "meal",
+      "avgPrice": 92,
+      "mustOrder": [
+        "透油大包子",
+        "毛肚火锅包",
+        "紫米包",
+        "免费腊肉箜饭",
+        "冒节子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "avoidReason": "评论区921赞、308赞、198赞多名真实去店网友集体避雷：高峰期既无免费箜饭也无视频里的特色包子，实际体验落差大。",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7687525824567807267",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "火锅店的包子怎么这么好吃？平平无奇的细粉儿太惊艳了#好好吃饭 #人间烟火 #美食volg #我的长长长假 #长长长假美食判官 #我的假期生活图鉴",
+          "douyinUrl": "https://www.douyin.com/video/7687525824567807267",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2,
+              "reason": "视频盛赞免费箜饭与包子，但评论区大量游客实测「去了要啥没啥」"
+            },
+            "dishes": {
+              "score": 2.5,
+              "reason": "198赞重庆本地人直呼「就是普通不能再普通的火锅店」，特色面点常断货"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "冲着免费箜饭前往却未吃到，性价比预期落空"
+            },
+            "experience": {
+              "score": 2,
+              "reason": "921赞+308赞高赞反馈高峰期无免费饭、无包子，服务与展示严重不符"
+            }
+          },
+          "highlightQuote": "视频主打火锅店现蒸包子与免费箜饭，但高赞真实食客反馈到店常遇双双缺货。",
+          "warningNote": "921赞、308赞、198赞多名打卡网友实测避雷：高峰时段根本见不到免费箜饭与包子，建议改去社区老火锅。",
+          "reviewNature": "unknown",
+          "extractionSource": "comment_ai",
+          "likesCount": 440000,
+          "durationText": "18:53",
+          "publishedAt": "2026-09-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-20",
+      "updatedAt": "2026-09-20"
+    },
+    {
+      "id": "xiaozhen-hz-zhuli",
+      "name": "竹哩·井原里(杭州滨江凯瑞金座店)",
+      "city": "杭州",
+      "district": "滨江区",
+      "subArea": "滨江区政府",
+      "address": "杭州市滨江区科技馆街1505号凯瑞金座3楼",
+      "lat": 30.2475,
+      "lng": 120.2239,
+      "category": "meal",
+      "avgPrice": 368,
+      "mustOrder": [
+        "生腌甜虾",
+        "罗氏虾",
+        "日料刺身拼盘"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7684248744862190890",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次吃生腌甜虾 刷新日料自助给我的惊喜～#好好吃饭 #诺梵巧克力月饼 #纯可可脂巧克力 #巧克力月饼",
+          "douyinUrl": "https://www.douyin.com/video/7684248744862190890",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "杭州知名日料自助，生腌甜虾与罗氏虾爽滑甜鲜，仪式感强"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "刺身及生腌品类丰富，但网友科普商业甜虾多为熟冻后腌制"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "商务/约会型自助环境好，视频内含#诺梵巧克力月饼 品牌植入"
+            }
+          },
+          "highlightQuote": "杭州滨江竹哩日料放题，主打生腌甜虾与海鲜刺身畅吃。",
+          "warningNote": "视频片中含#诺梵巧克力月饼 植入；杭州各门店价位可能因时段不同建议提前团购核对。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 231000,
+          "durationText": "12:17",
+          "publishedAt": "2026-09-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-11",
+      "updatedAt": "2026-09-11"
+    },
+    {
+      "id": "xiaozhen-nc-laoyezi",
+      "name": "老爷子烧菜馆(南昌铁路八村店)",
+      "city": "南昌",
+      "district": "西湖区",
+      "subArea": "铁路八村/站前路",
+      "address": "江西省南昌市站前路铁路八村农贸市场一号店面",
+      "lat": 28.6658,
+      "lng": 115.9199,
+      "category": "meal",
+      "avgPrice": 55,
+      "mustOrder": [
+        "不辣江西家常菜",
+        "烧鸡爪",
+        "鱼汤"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "avoidReason": "145赞本地实测评论「避雷反向抹零第一人」：3人1.5元/位餐位费强收5元拒退，且菜量少于视频展示、服务态度差。",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7676816660845694235",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "江西菜不仅不辣？ 还量大实惠？啊？#好好吃饭 #喜之郎夏日奇冰脆脆冰 #电解质脆脆冰",
+          "douyinUrl": "https://www.douyin.com/video/7676816660845694235",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2,
+              "reason": "视频展现量大实惠，但评论区高赞真实消费纠纷拉低综合口碑"
+            },
+            "dishes": {
+              "score": 3,
+              "reason": "实测网友称味道中规中矩，且鸡爪盘量明显少于博主镜头所拍"
+            },
+            "value": {
+              "score": 2,
+              "reason": "存在「反向抹零」（4.5元餐位费收5元拒绝退0.5元）收费争议"
+            },
+            "experience": {
+              "score": 1.5,
+              "reason": "环境简陋且提出账单异议后店家态度强硬无所谓，体验极差"
+            }
+          },
+          "highlightQuote": "铁路八村菜场旁的老字号赣菜，但高赞网友曝光「反向抹零」与分量缩水纠纷。",
+          "warningNote": "145赞实测避雷：餐位费反向抹零多收且拒退，实际分量小于视频拍摄盘量，视频含#喜之郎脆脆冰 植入。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 242000,
+          "durationText": "11:00",
+          "publishedAt": "2026-08-22"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-22",
+      "updatedAt": "2026-08-22"
+    },
+    {
+      "id": "xiaozhen-sd-liangxilai",
+      "name": "亮喜来私房菜(佛山顺德大良店)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "大良街道",
+      "address": "广东省佛山市顺德区大良街道新松西三街1号首层",
+      "lat": 22.8256,
+      "lng": 113.2461,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "无骨鲫鱼(必点)",
+        "无骨多宝鱼",
+        "白灼罗氏虾",
+        "铁板脆肠",
+        "鱼香茄子煲"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "无骨鲫鱼极抢手容易售罄（博主到店即售罄改点多宝鱼），建议提前预订或早到。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7672325342534634767",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "总是会被顺德菜一次又一次惊艳到 食材好 味道好 价格好～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7672325342534634767",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "大排档式顺德私房菜，食材鲜度与刀工俱佳，价格实惠"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "1996+1578赞广东食客力荐无骨鲫鱼极其鲜甜，白灼罗氏虾与鱼肉茄子煲同样亮眼"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "顺德街坊型私房菜，性价比获肯定"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "小珍想点的无骨鲫鱼售罄改吃多宝鱼，广东老饕建议无骨鲫鱼售罄时优先选鲈鱼更清甜"
+            }
+          },
+          "highlightQuote": "顺德大良宝藏大排档私房菜，白灼罗氏虾与鱼香茄子煲绝佳，早去抢无骨鲫鱼！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 304000,
+          "durationText": "12:01",
+          "publishedAt": "2026-08-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-10",
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "id": "xiaozhen-gy-xunweijianghu",
+      "name": "寻味江湖烧烤(贵阳南明福州街店)",
+      "city": "贵阳",
+      "district": "南明区",
+      "subArea": "福州街",
+      "address": "贵州省贵阳市南明区福州街片区",
+      "lat": 26.586,
+      "lng": 106.7094,
+      "category": "meal",
+      "avgPrice": 68,
+      "mustOrder": [
+        "酱爆牛肉",
+        "脆哨炒饭",
+        "包浆豆腐",
+        "板筋",
+        "安顺小肠",
+        "冰浆"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7670825799095749938",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "一口香拽了的脆哨炒饭 感受贵阳夏日烟火气～才21度？#好好吃饭 #人间烟火 #贵州辣有自己的脾气",
+          "douyinUrl": "https://www.douyin.com/video/7670825799095749938",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "贵阳夏夜大排档标杆，麻将桌式炭烤铁签配酱爆牛肉与脆哨炒饭超香"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "酱爆牛肉裹糊爆汁，包浆豆腐外焦里嫩，脆哨炒饭油香不腻，可备注免折耳根"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "麻将桌摆满调料烟火气极强，贵州本地粉丝纷纷打卡同款"
+            }
+          },
+          "highlightQuote": "贵阳夏日21度的烟火夜宵：麻将桌炭烤铁签、酱爆牛肉与香拽脆哨炒饭。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 241000,
+          "durationText": "14:33",
+          "publishedAt": "2026-08-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    },
+    {
+      "id": "xiaozhen-sd-zhenchengzhaziwei",
+      "name": "珍成炸滋味(佛山顺德勒流龙眼店)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "勒流龙眼村",
+      "address": "广东省佛山市顺德区勒流镇海边沙路综合楼5号",
+      "lat": 22.8478,
+      "lng": 113.1619,
+      "category": "snack",
+      "avgPrice": 28,
+      "mustOrder": [
+        "广式炸串",
+        "炸鱿鱼/蔬菜",
+        "顺德蒸鲜奶"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "queueTip": "14赞顺德本地人提醒每次去都要排队，且下午出摊太晚可能售罄。",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7669597410892533044",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "还是会被广东炸串的食材和味道一次一次惊艳到～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7669597410892533044",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "1175赞广东老客认证「开了二十几年」，食材新鲜广式炸野风味独到"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "炸物香脆不油腻，搭配顺德本地蒸鲜奶甜品一口惊艳"
+            },
+            "value": {
+              "score": 5,
+              "reason": "评论实测满桌炸串仅39元，极其平价实惠"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "村口老牌炸物小店，人多常排队"
+            }
+          },
+          "highlightQuote": "顺德勒流开了二十多年的老牌广式炸串，满满一大份不到40元配蒸鲜奶绝绝子。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 208000,
+          "durationText": "13:03",
+          "publishedAt": "2026-08-03"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-03",
+      "updatedAt": "2026-08-03"
+    },
+    {
+      "id": "xiaozhen-hz-hangjingyuan",
+      "name": "杭景元东北麻辣烫(杭州滨江天街店)",
+      "city": "杭州",
+      "district": "滨江区",
+      "subArea": "滨江天街",
+      "address": "杭州市滨江区江汉路15号（龙湖滨江天街附近）",
+      "lat": 30.2034,
+      "lng": 120.1984,
+      "category": "snack",
+      "avgPrice": 36,
+      "mustOrder": [
+        "东北黏糊麻辣烫(加银耳香菜)",
+        "6元糖水自助"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7667251998714023195",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "东北麻辣烫都进化成这样了么 还有6元糖水自助～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7667251998714023195",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "杭州粉丝偶遇实测的改良版东北黏糊麻辣烫，配6元糖水自助很讨喜"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "麻酱裹满食材很香浓（加银耳、香菜口碑好）；东北网友提醒正宗老式东北麻辣烫不放麻酱"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "博主拿得丰盛，评论预估大份约两百元，日常一人食约30-45元"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "老板爱放韩流BGM氛围轻松，201赞杭州本地粉丝现场偶遇认证"
+            }
+          },
+          "highlightQuote": "黏糊麻酱派东北麻辣烫配上6元冰爽糖水自助，加银耳吸汁口感极佳。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 463000,
+          "durationText": "10:31",
+          "publishedAt": "2026-07-28"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-28",
+      "updatedAt": "2026-07-28"
+    },
+    {
+      "id": "xiaozhen-gy-lijikaorou",
+      "name": "李记特色烤肉(贵阳花溪群升店)",
+      "city": "贵阳",
+      "district": "花溪区",
+      "subArea": "群升大智慧",
+      "address": "贵州省贵阳市花溪区群升大智慧A7栋1-14号",
+      "lat": 26.4421,
+      "lng": 106.6675,
+      "category": "meal",
+      "avgPrice": 72,
+      "mustOrder": [
+        "烤鸡爪(必点)",
+        "贵州七毛小猪肉串",
+        "无骨烤猪蹄",
+        "安顺烤肠",
+        "怪卤炒饭"
+      ],
+      "avoidDishes": [
+        "折耳根(不习惯者慎选)"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "queueTip": "3995赞网友打卡反馈排队一个多小时，建议提早取号。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7666712295707299118",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次吃贵州烧烤太惊艳了 火候调味把握的恰到好处～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7666712295707299118",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "贵阳本地火候精准的特色电烤串与怪卤炒饭，贵州本地人狂推"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "烤鸡爪外焦里糯为博主心中最优，怪卤炒饭配脆哨豆豉极其上头"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "小肉串7毛一串性价比拉满"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "虽为电烤但老板一份一份用心现烤，博主长评力挺用心程度；仅折耳根风味因人而异"
+            }
+          },
+          "highlightQuote": "7毛一串的贵州鲜肉串配外焦里糯烤鸡爪与怪卤炒饭，贵州辣椒粉魂穿！",
+          "avoidDishes": [
+            "折耳根(不习惯者慎选)"
+          ],
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 338000,
+          "durationText": "14:45",
+          "publishedAt": "2026-07-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-26",
+      "updatedAt": "2026-07-26"
+    },
+    {
+      "id": "xiaozhen-hb-xianhaiji",
+      "name": "鲜海纪海鲜面馆(石家庄湾里庙店)",
+      "city": "石家庄",
+      "district": "新华区",
+      "subArea": "湾里庙/勒泰",
+      "address": "河北省石家庄市新华路街道湾里庙商圈附近",
+      "lat": 38.0438,
+      "lng": 114.4849,
+      "category": "snack",
+      "avgPrice": 48,
+      "mustOrder": [
+        "XL海鲜捞面(小青龙+鱿鱼)",
+        "黄鱼海鲜汤面",
+        "青口贝"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7666191627727146276",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "小青龙鱿鱼海鲜捞面 面条劲道挂汁儿太鲜了～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7666191627727146276",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "在河北吃到的现炒海鲜浇头潮汕捞面，无味精鸡精纯海鲜吊鲜"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "面条劲道挂满咸鲜微甜酱汁，黄鱼奶白汤底鲜而不腻"
+            },
+            "value": {
+              "score": 4,
+              "reason": "AI记录小黄鱼18元、鱿鱼22元、小青龙29.9元/只（评论指出29.9元小青龙多为冻货规格）"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "1.9万赞网友调侃在河北吃潮汕面；河北本地人提醒该连锁有石家庄/保定/郑州分店"
+            }
+          },
+          "highlightQuote": "现炒小青龙与鱿鱼浇头配劲道捞面，无鸡精靠海鲜本身提鲜挂汁。",
+          "warningNote": "41赞评论提示29.9元一只的小青龙属于平价冻货小青龙，不可按活鲜大青龙预期。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 393000,
+          "durationText": "11:10",
+          "publishedAt": "2026-07-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-25",
+      "updatedAt": "2026-07-25"
+    },
+    {
+      "id": "xiaozhen-sd-nongcunshizhuang",
+      "name": "农村食庄(佛山顺德伦教永丰店)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "伦教永丰村",
+      "address": "广东省佛山市顺德区伦教街道永丰村大街一巷2号",
+      "lat": 22.8662,
+      "lng": 113.2202,
+      "category": "meal",
+      "avgPrice": 75,
+      "mustOrder": [
+        "顺德招牌豆腐(必点)",
+        "现蒸鸡",
+        "捞汁小海鲜"
+      ],
+      "avoidDishes": [
+        "烧鹅(远途食客反馈偏柴)"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "173.9万赞超爆火！6.9万赞本地食客哭诉「台风天都没位置」、平时大排长龙。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7665542156819451151",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "一家特别温暖的农村大排档 品尝到在外面都没见过的菜品～#人间烟火 #好好吃饭 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7665542156819451151",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "3.0万+3.3万赞顺德本地食客认证的偏僻宝藏村落饭堂，氛围极温暖"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "3166赞实测招牌豆腐巨下饭；但部分百公里奔赴食客吐槽烧鹅皮不脆偏柴"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "接地气乡村大排档定价亲民"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "爆火后排队严重，专程开百公里拔草烧鹅易有落差，周边顺路吃豆腐和蒸鸡更佳"
+            }
+          },
+          "highlightQuote": "顺德伦教村里的温暖本地大排档，一块嫩滑豆腐就能配几碗饭！",
+          "warningNote": "视频173.9万赞爆红后极难抢位；有远途自驾食客反馈专程为烧鹅去会失望（皮不脆、肉偏柴）。",
+          "avoidDishes": [
+            "烧鹅(远途食客反馈偏柴)"
+          ],
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 1739000,
+          "durationText": "15:11",
+          "publishedAt": "2026-07-23"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-23",
+      "updatedAt": "2026-07-23"
+    },
+    {
+      "id": "xiaozhen-cs-binjiang-caishi",
+      "name": "长沙滨江农贸市场(石岭塘) & 老伙计麻辣烫",
+      "city": "长沙",
+      "district": "岳麓区",
+      "subArea": "石岭塘/含光路",
+      "address": "湖南省长沙市岳麓区(湘江新区)含光路390号锦尚生鲜市场(原滨江农贸市场)及对面麻辣烫",
+      "lat": 28.2334,
+      "lng": 112.9744,
+      "category": "snack",
+      "avgPrice": 35,
+      "mustOrder": [
+        "老伙计益阳麻辣烫(脆毛肚/广式腊肠/豆泡塞肉)",
+        "10元蜂蜜小面包",
+        "15元手撕烤鸭",
+        "榨菜烧麦"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7664517706191834409",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "平价农贸市场100元都用不完 吃到让我惊艳的麻辣烫～#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7664517706191834409",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "100元逛吃不完的长沙烟火菜场！823赞+2262赞周边居民实名强推"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "对面老伙计益阳麻辣烫牛油香浓辣有后劲，菜场蜂蜜小面包与秋季限定炸藕丸口碑极佳"
+            },
+            "value": {
+              "score": 5,
+              "reason": "15元烤鸭、10元一大份小面包，物价极度友好"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "市井生活气息拉满（提示15元烤鸭为冻白条鸭身，追求脆皮整鸭可跳过）"
+            }
+          },
+          "highlightQuote": "100元逛吃不完的石岭塘老菜场，对面益阳牛油麻辣烫与刚出炉蜂蜜小面包必冲！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 332000,
+          "durationText": "15:53",
+          "publishedAt": "2026-07-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-20",
+      "updatedAt": "2026-07-20"
+    },
+    {
+      "id": "xiaozhen-xm-zhengdanghuo",
+      "name": "正当火重庆火锅(厦门集美IOI店)",
+      "city": "厦门",
+      "district": "集美区",
+      "subArea": "杏林湾/IOI商场",
+      "address": "福建省厦门市集美区杏林湾路IOI Palm City内",
+      "lat": 24.6068,
+      "lng": 118.0635,
+      "category": "meal",
+      "avgPrice": 98,
+      "mustOrder": [
+        "重庆红汤海鲜火锅",
+        "现切牛油锅",
+        "鲜活海鲜涮菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7664129147261750538",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次感受到海鲜与热辣的重庆火锅这么搭～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7664129147261750538",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "厦门集美本地粉丝认出的海鲜配重庆老火锅，热辣鲜香融合度高"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "海鲜鲜甜搭配醇厚牛油红锅不违和"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "商圈内门店环境干净舒适"
+            }
+          },
+          "highlightQuote": "在厦门集美把活鲜海味涮进热辣重庆牛油锅，鲜辣碰撞意外合拍。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 265000,
+          "durationText": "13:51",
+          "publishedAt": "2026-07-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-19",
+      "updatedAt": "2026-07-19"
+    },
+    {
+      "id": "xiaozhen-cs-wangbeilou",
+      "name": "望北楼·长沙土菜(岳麓区金星北路店)",
+      "city": "长沙",
+      "district": "岳麓区",
+      "subArea": "望岳/金星北路",
+      "address": "湖南省长沙市岳麓区望岳街道金星北路与北二环交口附近（谷峰小学北侧约151米）",
+      "lat": 28.252,
+      "lng": 112.9256,
+      "category": "meal",
+      "avgPrice": 78,
+      "mustOrder": [
+        "冰川茄子",
+        "雪花牛肉",
+        "秘制凤爪",
+        "秘制猪脚",
+        "口味虾",
+        "桑拿腰花"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7661939600503409974",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "不一样的湘菜 好吃到光盘～#好好吃饭 #美食volg #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7661939600503409974",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "不走寻常网红路线的精品长沙土菜，789赞网友一眼认出并种草"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "雪花牛肉、秘制猪脚、冰川茄子与桑拿腰花道道惊艳光盘，食材新鲜现做"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "AI要点认证餐厅环境优雅、服务热情，适合好友聚餐"
+            }
+          },
+          "highlightQuote": "让人吃到光盘的精品新派湘菜，秘制凤爪、冰川茄子配雪花牛肉超下饭。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 266000,
+          "durationText": "15:02",
+          "publishedAt": "2026-07-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-13",
+      "updatedAt": "2026-07-13"
+    },
+    {
+      "id": "xiaozhen-sz-wayidao",
+      "name": "蛙一刀麻椒鱼火锅(深圳石岩总店)",
+      "city": "深圳",
+      "district": "宝安区",
+      "subArea": "石岩街道",
+      "address": "广东省深圳市宝安区石岩街道浪心社区青年东路53号B栋109室",
+      "lat": 22.685,
+      "lng": 113.9301,
+      "category": "meal",
+      "avgPrice": 65,
+      "mustOrder": [
+        "招牌红锅美蛙(江西辣)",
+        "乌鱼花",
+        "花鲢鱼头",
+        "肥肠",
+        "特色蛋炒饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7660821598445767945",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "美娃鱼我可以顿顿吃 但他竟然还凉菜水果随便吃～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7660821598445767945",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "123赞四川出差食客实测盛赞「在深圳太有性价比」，美蛙肥肠一绝"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "现泼热油激发麻辣香，牛蛙腿弹牙、鱼头胶质强、肥肠软糯，蛋炒饭配原汤绝佳"
+            },
+            "value": {
+              "score": 5,
+              "reason": "实测人均仅60多元，9.9元自助素菜加免费凉菜水果（限堂食不可打包）"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "市井大排档热火气足，岗头分店也获广东本地食客推荐"
+            }
+          },
+          "highlightQuote": "深圳宝安石岩60+人均神仙美蛙鱼！9.9元素菜配免费凉菜水果，去骨蛙肉拌蛋炒饭香迷糊了。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 246000,
+          "durationText": "13:51",
+          "publishedAt": "2026-07-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-10",
+      "updatedAt": "2026-07-10"
+    },
+    {
+      "id": "xiaozhen-zz-tianjinhua",
+      "name": "老牌·田金花卤味螺蛳粉(郑州门店)",
+      "city": "郑州",
+      "district": "金水区",
+      "subArea": "国贸360商圈",
+      "address": "河南省郑州市金水区花园路国贸360商圈一带（门店营业状态出发前建议核实）",
+      "lat": 34.7843,
+      "lng": 113.6754,
+      "category": "snack",
+      "avgPrice": 30,
+      "mustOrder": [
+        "卤味漂亮饭螺蛳粉",
+        "6元新式糖水畅吃"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7659304261909564681",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "螺蛳粉迎来了属于自己的漂亮饭 6元新式糖水随便吃～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7659304261909564681",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "65.4万赞高人气视频，432赞+751赞河南郑州本地网友正在店里吃并认证「郑州前三」"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "配料丰富卖相漂亮，配6元新式糖水随便吃解辣；广西网友提醒螺蛳粉本质非臭味酸笋"
+            },
+            "value": {
+              "score": 4,
+              "reason": "6元新式糖水自助加分"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "视频前45秒博主唱歌被2314赞网友调侃可跳过；部分分店近期信息波动建议行前核实"
+            }
+          },
+          "highlightQuote": "卤味配料拉满的「漂亮饭」螺蛳粉，配6元新式糖水自助，郑州本地粉丝口碑不错。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 654000,
+          "durationText": "15:36",
+          "publishedAt": "2026-07-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-06",
+      "updatedAt": "2026-07-06"
+    },
+    {
+      "id": "xiaozhen-nc-wumingyouzha",
+      "name": "樟树林无名油炸(南昌佘山路店)",
+      "city": "南昌",
+      "district": "东湖区",
+      "subArea": "樟树林/佘山路",
+      "address": "江西省南昌市东湖区佘山路66号樟树林文化生活公园附近",
+      "lat": 28.7005,
+      "lng": 115.9118,
+      "category": "snack",
+      "avgPrice": 32,
+      "mustOrder": [
+        "炸香蕉(糖霜脆壳)",
+        "油炸皮蛋",
+        "小脚板/大脚板豆制品",
+        "盘龙茄子",
+        "鸡脚"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7658605000385498420",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "江西炸串也是属于小众食材集聚地了 吃完念念不忘～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7658605000385498420",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "2520赞南昌老客「从小吃到大」的十几年油炸摊，江西油炸小众食材集大成"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "770赞本地食客强推裹糖霜炸香蕉与流心炸皮蛋，盘龙茄子与小脚板酥脆不齁咸"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "街边摊平价风味"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "樟树林老街烟火气十足，现炸现刷甜辣混合酱"
+            }
+          },
+          "highlightQuote": "南昌人从小吃到大的佘山路无名油炸：裹糖霜炸香蕉、流心炸皮蛋与酥脆小脚板必点！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 419000,
+          "durationText": "11:51",
+          "publishedAt": "2026-07-04"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-04",
+      "updatedAt": "2026-07-04"
+    },
+    {
+      "id": "xiaozhen-cq-beibuyuan",
+      "name": "北步园老火锅(重庆戴家巷筒子楼店)",
+      "city": "重庆",
+      "district": "渝中区",
+      "subArea": "戴家巷/临江门",
+      "address": "重庆市渝中区戴家巷26-1单元（近临江门地铁站）",
+      "lat": 29.5641,
+      "lng": 106.5735,
+      "category": "meal",
+      "avgPrice": 88,
+      "mustOrder": [
+        "双黄蛋嫩肉片",
+        "手磨豆花",
+        "大刀白肉",
+        "抹茶红豆花卷",
+        "土匪锅巴",
+        "冬菜炒饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7655997958835555603",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "没想到居民楼里藏了个火锅村，一顿烟火气拉满的重庆老火锅#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7655997958835555603",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "66.4万赞高人气居民楼「火锅村」，7169赞+4517赞重庆四川网友「已去不欠」打卡认可"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "双黄蛋嫩肉片、手磨豆花、土匪锅巴与冬菜炒饭全部受到当地食客好评"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "居民楼窗口风景独特、老板娘热情，雨天吃老火锅氛围感拉满"
+            }
+          },
+          "highlightQuote": "藏在戴家巷居民楼里的「火锅村」，窗景配特辣老锅、手磨豆花和土匪锅巴超有氛围！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 664000,
+          "durationText": "18:40",
+          "publishedAt": "2026-06-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-27",
+      "updatedAt": "2026-06-27"
+    },
+    {
+      "id": "xiaozhen-sr-huishen",
+      "name": "辉婶饭堂·二十年江西菜(婺源弦高古城店)",
+      "city": "上饶",
+      "district": "婺源县",
+      "subArea": "弦高古城",
+      "address": "江西省上饶市婺源县考川路22-1号",
+      "lat": 29.2654,
+      "lng": 117.8539,
+      "category": "meal",
+      "avgPrice": 68,
+      "mustOrder": [
+        "蛋煎麻糍",
+        "小米辣爆炒鸡脚",
+        "爆炒雪花吊龙",
+        "牛腩烧鸭脚筋",
+        "酱爆牛蛙",
+        "牛肉拌粉"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7651915862827371810",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "江西菜里的辣椒才是下饭神器 好吃到剩下的底料都要打包回去#好好吃饭 #婺源美食 #辉婶饭堂",
+          "douyinUrl": "https://www.douyin.com/video/7651915862827371810",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "婺源知名二十年赣菜馆，辣椒底料香到想打包，蛋煎麻糍糯脆惊艳"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "鸡脚一抿脱骨、牛腩带筋奶香配鸭脚筋脆爽、牛肉拌粉挂汁Q弹"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "标题带#辉婶饭堂 店铺话题且推介「雾里花开」饮料；多名食客提醒赣菜辣度偏猛（连韭菜炒蛋都放小米辣）"
+            }
+          },
+          "highlightQuote": "婺源20年老牌赣菜！小米辣鸡脚与牛腩鸭脚筋下饭到剩下底料都想打包，蛋煎麻糍必点。",
+          "warningNote": "标题含店铺专属话题与饮品推介疑似品牌联动；江西本地辣度较高，不善吃辣者点菜务必提前备注。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 371000,
+          "durationText": "11:59",
+          "publishedAt": "2026-06-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-16",
+      "updatedAt": "2026-06-16"
+    },
+    {
+      "id": "xiaozhen-hz-yuku",
+      "name": "鱼酷活鱼烤鱼(杭州门店)",
+      "city": "杭州",
+      "district": "滨江区",
+      "subArea": "滨江商圈",
+      "address": "杭州市滨江区连锁购物中心门店（#鱼酷活鱼烤鱼 品牌合作探店）",
+      "lat": 30.2119,
+      "lng": 120.208,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "酸汤烤鱼",
+        "经典麻辣烤鱼",
+        "拉丝芝士红薯"
+      ],
+      "avoidDishes": [
+        "荔枝口味烤鱼(网友实测踩雷)"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7649687700286606643",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "不爱吃酸的人 爱上了酸汤烤鱼#好好吃饭 #鱼酷活鱼烤鱼 #了不起的中国菜",
+          "douyinUrl": "https://www.douyin.com/video/7649687700286606643",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "全国连锁活鱼烤鱼新品测评，连不爱吃酸的小珍都认可酸汤口味"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "1489+2921赞网友认可新品味道；但也有食客提醒荔枝味极其劝退，点常规/酸汤更稳"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "明确带#鱼酷活鱼烤鱼 商业话题；连锁标准化出品稳定但缺乏地方小店惊喜感"
+            }
+          },
+          "highlightQuote": "鱼酷新品酸汤烤鱼实测，酸香开胃，适合商圈聚餐解馋。",
+          "warningNote": "带#鱼酷活鱼烤鱼 官方品牌合作标签；评论区提示避开荔枝味烤鱼（多名网友称太甜腻难吃）。",
+          "avoidDishes": [
+            "荔枝口味烤鱼(网友实测踩雷)"
+          ],
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 221000,
+          "durationText": "09:53",
+          "publishedAt": "2026-06-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-10",
+      "updatedAt": "2026-06-10"
+    },
+    {
+      "id": "xiaozhen-tj-jufuyuan",
+      "name": "聚福缘菜馆(天津河西隆昌路店)",
+      "city": "天津",
+      "district": "河西区",
+      "subArea": "隆昌路/爱国道",
+      "address": "天津市河西区挂甲寺街道隆昌路鹤望里39门1号",
+      "lat": 39.0925,
+      "lng": 117.2092,
+      "category": "meal",
+      "avgPrice": 62,
+      "mustOrder": [
+        "老味八珍豆腐",
+        "红烧牛窝骨",
+        "津味爆三样",
+        "炸茄盒"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7648172614556339462",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "天津菜每家都有自己的特色 但都有量大的共同点～#好好吃饭 #美食volg #女生解馋小零食",
+          "douyinUrl": "https://www.douyin.com/video/7648172614556339462",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "15赞天津本地食客认证前两天刚吃过同桌同款，菜量大到令人震惊"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "八珍豆腐外脆里嫩、牛窝骨入味，满满一桌传统天津菜极具分量感"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "典型天津老菜馆大份平价路线"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "自带#女生解馋小零食 电商标签；另有6赞评论提醒交流时注意言辞尊重服务员"
+            }
+          },
+          "highlightQuote": "被天津菜的分量震惊！隆昌路老牌聚福缘八珍豆腐配牛窝骨，实诚到吃不完。",
+          "warningNote": "视频带#女生解馋小零食 电商带货标签；另外天津老菜馆盘子极大，点菜务必减半。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 159000,
+          "durationText": "14:50",
+          "publishedAt": "2026-06-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-06",
+      "updatedAt": "2026-06-06"
+    },
+    {
+      "id": "xiaozhen-tj-xiaohongfang",
+      "name": "津门小红坊海鲜·海胆水饺(天津河西围堤道店)",
+      "city": "天津",
+      "district": "河西区",
+      "subArea": "围堤道",
+      "address": "天津市河西区围堤道55号",
+      "lat": 39.0926,
+      "lng": 117.2118,
+      "category": "meal",
+      "avgPrice": 125,
+      "mustOrder": [
+        "干煸鱿鱼须",
+        "海肠捞饭",
+        "八珍豆腐",
+        "海胆水饺",
+        "捞汁鲍鱼",
+        "烤海肠"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7645236676117155113",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "天津海鲜做法各有不同 道道各有风味～#好好吃饭 #美食vlog日常 #人间烟火 #心动天津畅游计划",
+          "douyinUrl": "https://www.douyin.com/video/7645236676117155113",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "4058赞北京天津食客认证「去天津必吃小红坊」，海鲜品类极其齐全"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "4376赞天津本地人点明「干煸鱿鱼须才是真特色」；海肠捞饭与八珍豆腐同样稳"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "5赞评论指出罗氏虾单价138略偏贵，海鲜按时价点单"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "海鲜大排档夜宵氛围热闹，天津本地人亦推荐河西「必点海鲜」作备选"
+            }
+          },
+          "highlightQuote": "天津小红坊海鲜全席：本地人强推干煸鱿鱼须，再搭海肠捞饭与海胆水饺！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 447000,
+          "durationText": "15:58",
+          "publishedAt": "2026-05-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-29",
+      "updatedAt": "2026-05-29"
+    },
+    {
+      "id": "xiaozhen-cq-tianbang",
+      "name": "天棒老火锅(重庆渝中磨坊巷老店)",
+      "city": "重庆",
+      "district": "渝中区",
+      "subArea": "解放碑/较场口",
+      "address": "重庆市渝中区新华路磨坊巷25号楼1楼1-2号",
+      "lat": 29.5581,
+      "lng": 106.5757,
+      "category": "meal",
+      "avgPrice": 80,
+      "mustOrder": [
+        "现卤肥肠炒饭(必点)",
+        "1元烤苕皮/烤豆干",
+        "烤猪蹄",
+        "千层肚",
+        "糖心鱿鱼",
+        "黑豆花"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7644496437832600838",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "再次被重庆火锅惊艳了 肥肠炒饭吃完念念不忘～#好好吃饭 #美食vlog日常 #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7644496437832600838",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "77.6万赞！2.5万赞重庆本地人高呼「我最爱的天棒老火锅」，烟火气封神"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "现卤肥肠炒饭饭少料多粒粒油润，糖心鱿鱼与卤腱子肉在九宫格里越煮越香"
+            },
+            "value": {
+              "score": 5,
+              "reason": "烤苕皮、烤豆干低至1元一串（1360赞网友惊叹物价）"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "藏在较场口磨坊巷居民楼下，本地常客反复回购"
+            }
+          },
+          "highlightQuote": "磨坊巷居民楼下的神仙天棒老火锅！1元烤苕皮配现卤肥肠炒饭，重庆本地人强推。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 776000,
+          "durationText": "14:36",
+          "publishedAt": "2026-05-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-27",
+      "updatedAt": "2026-05-27"
+    },
+    {
+      "id": "xiaozhen-hz-jiamao-yeshi",
+      "name": "杭州萧山加贸夜市(绿布围挡夜市)",
+      "city": "杭州",
+      "district": "萧山区",
+      "subArea": "加贸/萧山夜市",
+      "address": "浙江省杭州市萧山区加贸夜市（绿布围挡临时夜市摊区，点位存在变动）",
+      "lat": 30.2415,
+      "lng": 120.2375,
+      "category": "snack",
+      "avgPrice": 45,
+      "mustOrder": [
+        "销魂烤鸡腿",
+        "温岭泡虾",
+        "光头老爸烤冷面",
+        "皮蛋馄饨"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "avoidReason": "2.7万赞浙江本地居民直呼「看到是我家门口夜市一下子失望了」，且夜市属临时绿布围挡点位不稳定，另有772赞质疑未打码拍路人观感不佳。",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7641896644660759849",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "遇到不好吃不要钱的烤冷面 很不一样的小吃街 连位置都不一样#美食volg #人间烟火 #好好吃饭",
+          "douyinUrl": "https://www.douyin.com/video/7641896644660759849",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2.5,
+              "reason": "镜头感十足但2.7万赞当地网友泼冷水，普通家门口夜市不必专程远赴"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "烤冷面（不好吃免单）、温岭泡虾与烤鸡腿现场表现尚可"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "寻常夜市定价（评论区有网友问烤冷面28元是否偏贵）"
+            },
+            "experience": {
+              "score": 2,
+              "reason": "临时围挡夜市环境一般、位置难找，且2.7万赞本地人表示远低于期待"
+            }
+          },
+          "highlightQuote": "隐藏在绿布围挡里的萧山加贸夜市，烤冷面与温岭泡虾出镜吸睛，但当地人直言期望落差大。",
+          "warningNote": "2.7万赞本地网友反馈实为普通家门口夜市、不必跨城专程拔草；临时夜市点位亦不稳定。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 382000,
+          "durationText": "08:48",
+          "publishedAt": "2026-05-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-20",
+      "updatedAt": "2026-05-20"
+    },
+    {
+      "id": "xiaozhen-hz-shanxian",
+      "name": "杭州善贤地铁站小吃街(鲅鱼大饺子 & 塔克寿司)",
+      "city": "杭州",
+      "district": "拱墅区",
+      "subArea": "善贤/舟山东路",
+      "address": "浙江省杭州市拱墅区沈半路与舟山东路交叉口善贤地铁站商业街内",
+      "lat": 30.321,
+      "lng": 120.1501,
+      "category": "snack",
+      "avgPrice": 32,
+      "mustOrder": [
+        "爆汁薄皮鲅鱼大饺子",
+        "酸辣粉",
+        "塔克寿司"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7639629773773262114",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "地铁站里的加大版美食 爆汁薄皮饺子吃完一次念念不忘～#美食vlog #人间烟火 #女生解馋小零食",
+          "douyinUrl": "https://www.douyin.com/video/7639629773773262114",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "地铁站里的加大版小吃聚集地，鲅鱼大饺子薄皮爆汁惊艳"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "现包鲅鱼大饺子鲜嫩多汁；山东网友补充烟台/青岛胶东原版鲅鱼饺风味更佳"
+            },
+            "value": {
+              "score": 4,
+              "reason": "地铁口高校周边平价小吃"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "杭州粉丝周三晚现场偶遇确认地点；带#女生解馋小零食 标签"
+            }
+          },
+          "highlightQuote": "杭州善贤地铁站里的超大号薄皮鲅鱼饺子，咬开爆汁，顺路嗦粉吃塔克寿司超惬意。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 202000,
+          "durationText": "09:34",
+          "publishedAt": "2026-05-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-14",
+      "updatedAt": "2026-05-14"
+    },
+    {
+      "id": "xiaozhen-cd-maokaoya",
+      "name": "成都老派冒烤鸭小店(待核实店名)",
+      "city": "成都",
+      "district": "武侯区",
+      "subArea": "成都老城区",
+      "address": "四川省成都市武侯区老城区社区冒烤鸭店（视频未公开具体店名）",
+      "lat": 30.6349,
+      "lng": 104.067,
+      "category": "meal",
+      "avgPrice": 48,
+      "mustOrder": [
+        "老派冒烤鸭",
+        "冒鸭肠",
+        "素菜拼盘",
+        "解渴水果"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7633349063697648922",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "原来成都老派冒烤鸭是这种味道 一口惊艳吃完还想吃～#美食vlog #人间烟火 #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7633349063697648922",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "卤汤现冒烤鸭配鸭肠香辣过瘾，视频偶遇外国友人互动出圈"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "鸭皮浸满红油卤汁依然带香，鸭肠脆嫩下饭"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "市井老派冒烤鸭氛围，评论区借此科普冒菜与钵钵鸡冷热区别"
+            }
+          },
+          "highlightQuote": "成都老派现冒烤鸭配脆鸭肠，浸满热卤红油汤底太适合配米饭！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 180000,
+          "durationText": "09:44",
+          "publishedAt": "2026-04-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-27",
+      "updatedAt": "2026-04-27"
+    },
+    {
+      "id": "xiaozhen-cd-fuqi-malatang",
+      "name": "夫妻麻辣烫(成都金牛区工人村店)",
+      "city": "成都",
+      "district": "金牛区",
+      "subArea": "马鞍西路工人村",
+      "address": "四川省成都市金牛区马鞍西路张家巷工人村28栋底商（桥下路边）",
+      "lat": 30.6799,
+      "lng": 104.0707,
+      "category": "snack",
+      "avgPrice": 38,
+      "mustOrder": [
+        "干拌麻辣烫",
+        "牛油泡面",
+        "猪油飘香蛋炒饭",
+        "溏心蛋"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7630890506876243246",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "麻辣烫里的牛油泡面 猪油炒的香香饭 雨天里的人间烟火～#美食vlog #人间烟火 #女生必备生活好物 #满级吃商通关赛",
+          "douyinUrl": "https://www.douyin.com/video/7630890506876243246",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "9173赞四川本地人实名认证「夫妻麻辣烫挺好吃的」，工人村外头老味道"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "9173赞高赞秘籍「一定要喊老板做干拌」，再配猪油蛋炒饭与牛油泡面神仙搭配"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "居民区桥下市井价位亲民"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "雨天路边烟火气拉满；视频带#女生必备生活好物 活动标签"
+            }
+          },
+          "highlightQuote": "工人村桥下的夫妻麻辣烫！9000+赞本地人秘籍：一定要喊干拌配猪油蛋炒饭！",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 324000,
+          "durationText": "13:28",
+          "publishedAt": "2026-04-21"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-21",
+      "updatedAt": "2026-04-21"
+    },
+    {
+      "id": "xiaozhen-cd-kanshangkan-tihua",
+      "name": "坎上坎毛豆蹄花 & 口味轩面馆(成都东郊记忆片区)",
+      "city": "成都",
+      "district": "成华区",
+      "subArea": "建设南支路",
+      "address": "四川省成都市成华区建设南支路东郊记忆附近（两店相邻可拼桌）",
+      "lat": 30.6696,
+      "lng": 104.1163,
+      "category": "meal",
+      "avgPrice": 42,
+      "mustOrder": [
+        "30元夜蹄花(免费续当归汤)",
+        "一口鲜面/素椒杂酱面",
+        "5元绍子蒸蛋",
+        "3-4元蛋烘糕"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7630763655155567898",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次吃成都夜蹄花太震惊了 蛋烘糕终于也是吃到了#美食vlog #人间烟火 #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7630763655155567898",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "经营20余年老店可跨店拼桌吃蹄花+面+蛋烘糕，10年老客评论现身认证"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "蹄花软烂无腥当归汤免费续，面条可点一两多品尝，5元肉末绍子蒸蛋鲜嫩"
+            },
+            "value": {
+              "score": 5,
+              "reason": "蹄花30元一只、蛋烘糕3-4元、蒸蛋5元，博主实测比重庆常见45元蹄花实惠"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "两家店老板熟络支持跨店归还餐具，深夜烟火感十足"
+            }
+          },
+          "highlightQuote": "30元一只软烂夜蹄花配5元绍子蒸蛋与梅干菜蛋烘糕，还能拼桌吃一两素椒杂酱面！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 208000,
+          "durationText": "12:39",
+          "publishedAt": "2026-04-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-20",
+      "updatedAt": "2026-04-20"
+    },
+    {
+      "id": "xiaozhen-cd-zhangjihaoshihui",
+      "name": "张记好实惠冒菜(成都武侯燃灯寺东街店)",
+      "city": "成都",
+      "district": "武侯区",
+      "subArea": "武侯祠/体院",
+      "address": "四川省成都市武侯区燃灯寺东街14号附11-12号",
+      "lat": 30.6409,
+      "lng": 104.0729,
+      "category": "meal",
+      "avgPrice": 45,
+      "mustOrder": [
+        "特辣红油冒菜",
+        "大份鸭肠/肥肠",
+        "小份荤素自选",
+        "玉兰片",
+        "门口冰粉"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7628908247805725986",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "第一次吃成都冒菜 一定要配米饭 热辣凉风太惬意了～#人间烟火 #美食vlog #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7628908247805725986",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "127.3万赞超高热视频！武侯老馆子，数十公里外都有食客专程跑来吃"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "各类菜品可点小份实现丰俭由人，特辣红油下饭，配隔壁冰粉解辣一绝"
+            },
+            "value": {
+              "score": 5,
+              "reason": "37赞本地常客实测「100元可以吃好多种」，小份点单极划算"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "老巷热辣市井风，本地食客提示其实辣度相对不算死辣"
+            }
+          },
+          "highlightQuote": "百元点满十几种小份菜的体院老冒菜！鸭肠肥肠配特辣红油汤拌饭超香。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 1273000,
+          "durationText": "11:03",
+          "publishedAt": "2026-04-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-15",
+      "updatedAt": "2026-04-15"
+    },
+    {
+      "id": "xiaozhen-cd-wucipaopao",
+      "name": "无刺泡泡·重庆烤鱼(成都门店)",
+      "city": "成都",
+      "district": "青羊区",
+      "subArea": "金沙商圈",
+      "address": "四川省成都市青羊区无刺泡泡·重庆烤鱼商场门店（以实际营业门店为准）",
+      "lat": 30.6823,
+      "lng": 104.0089,
+      "category": "meal",
+      "avgPrice": 88,
+      "mustOrder": [
+        "泡椒烤鱼配拌面",
+        "酸汤土豆泥",
+        "包浆豆腐",
+        "水果炸猪排",
+        "芝士烤红薯",
+        "雪花流星糍粑"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7627020871726550310",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "烤鱼拌面再加土豆泥真的太香了 小吃个顶个的好吃#妈呀太香了 #美食vlog #好好吃饭",
+          "douyinUrl": "https://www.douyin.com/video/7627020871726550310",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "烤鱼配小吃阵容极其丰富，烤鱼汁拌面加土豆泥吃法获赞"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "包浆豆腐、水果炸猪排、牛油果冰沙等小吃比主菜更出彩，风格神似烤匠"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "店内提供免费专属服务及抽奖活动，聚餐氛围轻松"
+            }
+          },
+          "highlightQuote": "烤鱼汁拌面再加一勺酸汤土豆泥！小吃多到吃不过来的川渝风味烤鱼店。",
+          "reviewNature": "unknown",
+          "extractionSource": "comment_ai",
+          "likesCount": 224000,
+          "durationText": "12:48",
+          "publishedAt": "2026-04-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-10",
+      "updatedAt": "2026-04-10"
+    },
+    {
+      "id": "xiaozhen-xz-jianguomixian",
+      "name": "建国刘记米线 & 建国炸串(徐州云龙丰储街店)",
+      "city": "徐州",
+      "district": "云龙区",
+      "subArea": "丰储街/户部山",
+      "address": "江苏省徐州市云龙区兴隆街建国公寓旁（近丰储街）",
+      "lat": 34.2562,
+      "lng": 117.1875,
+      "category": "snack",
+      "avgPrice": 28,
+      "mustOrder": [
+        "双倍肉酱米线(配酸甜萝卜)",
+        "手炸羊肉串",
+        "炸羊肝",
+        "无碱炸鱿鱼",
+        "炸里脊",
+        "炸藕盒"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7625939969177029928",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "藏在小区里的小店 炸串配米线的适配程度就像我和你～#美食vlog #人间烟火 #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7625939969177029928",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "6.7万赞店家互动+1.8万赞外地打卡热潮！小区近道里的徐州味神组合"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "米线软糯Q弹配肉酱酸萝卜，建国炸串配甜辣混酱，羊肝嫩如豆腐无腥味"
+            },
+            "value": {
+              "score": 5,
+              "reason": "居民区老店平价亲民，出租车司机都推荐的地道小馆"
+            },
+            "experience": {
+              "score": 5,
+              "reason": "6506赞热评赞小女孩招呼顾客超暖心，抄近道烟火体验满分"
+            }
+          },
+          "highlightQuote": "徐州丰储街小区里的神仙搭档：先撸建国炸串配甜辣酱，再喝一碗双倍肉酱米线！",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 527000,
+          "durationText": "11:57",
+          "publishedAt": "2026-04-07"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-07",
+      "updatedAt": "2026-04-07"
+    },
+    {
+      "id": "xiaozhen-xz-pengchenglaoshi",
+      "name": "彭城老拾烧烤(徐州丰储街小康人家总店)",
+      "city": "徐州",
+      "district": "云龙区",
+      "subArea": "丰储北巷",
+      "address": "江苏省徐州市云龙区丰储北巷81号-2号（近户部山地铁站）",
+      "lat": 34.256,
+      "lng": 117.1876,
+      "category": "meal",
+      "avgPrice": 82,
+      "mustOrder": [
+        "油包肝(必点)",
+        "盐烤白串羊肉",
+        "牛胸口油",
+        "羊肚崩",
+        "大骨汤手擀面",
+        "烙馍卷串配甜醋"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7619209711283473705",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "徐州烧烤将羊肉进行到底 一口羊包肝肉太对味了～#美食vlog #人间烟火 #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7619209711283473705",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "1393赞店家官号互动+24赞实测「味道不错」，徐州烧烤把羊肉玩出花"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "白串奶香浓、油包肝外油润内嫩无腥，烙馍卷串蘸甜醋+香菜馓子解腻，配手擀面收尾绝了"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "上层温串下层烤串保证温度，深夜碳水烤肉满足感爆棚"
+            }
+          },
+          "highlightQuote": "徐州羊肉烧烤教科书！盐烤白串配油包肝、烙馍卷馓子蘸甜醋，最后干一碗手擀面。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 366000,
+          "durationText": "15:42",
+          "publishedAt": "2026-03-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-20",
+      "updatedAt": "2026-03-20"
+    },
+    {
+      "id": "xiaozhen-xz-xiangmanyuan",
+      "name": "香满园鸡鱼馆(徐州煤建一街店)",
+      "city": "徐州",
+      "district": "泉山区",
+      "subArea": "煤建一街",
+      "address": "江苏省徐州市泉山区煤建一街",
+      "lat": 34.2623,
+      "lng": 117.1616,
+      "category": "meal",
+      "avgPrice": 65,
+      "mustOrder": [
+        "蒜爆鲤鱼",
+        "黑鱼两吃",
+        "尖椒小公鸡",
+        "脆皮茄子",
+        "睢宁卷煎",
+        "鱼籽鱼泡"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7618146668445273385",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "量大还实惠的居民楼老菜馆 点的菜样样都好吃～#美食vlog #人间烟火 #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7618146668445273385",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "1219赞十年徐州客赞「吃到最好吃的蒜爆鱼」，煤建一街居民楼老馆"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "蒜爆鱼与睢宁卷煎分量十足；但819赞本地常客反馈「现在做的没有以前好吃了」"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "居民楼老菜馆，菜量大且实惠"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "煤建一街美食集中（67赞居民顺带推荐隔壁彬彬菜馆、凤霞把子肉等）"
+            }
+          },
+          "highlightQuote": "徐州煤建一街量大实惠居民楼老馆子，蒜爆鲤鱼与尖椒小公鸡下饭硬菜。",
+          "warningNote": "819赞本地常客提醒近期出品风味略不及早年巅峰期，但蒜爆鱼仍受多数食客认可。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 284000,
+          "durationText": "12:59",
+          "publishedAt": "2026-03-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-17",
+      "updatedAt": "2026-03-17"
+    },
+    {
+      "id": "xiaozhen-xz-xiaoshi-liumixian",
+      "name": "小史凉皮 & 六中米线(徐州云龙逛吃线)",
+      "city": "徐州",
+      "district": "云龙区",
+      "subArea": "矿山东路/六中周边",
+      "address": "江苏省徐州市云龙区矿山东路向西（小史卷皮）至徐州高级中学南校区周边（六中米线）",
+      "lat": 34.2498,
+      "lng": 117.1968,
+      "category": "snack",
+      "avgPrice": 25,
+      "mustOrder": [
+        "现卷凉皮",
+        "热汤米线",
+        "炸鸡"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7616259455679810859",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "徐州米线喝了一碗又一碗 今天喝完明天还想喝～#美食vlog #人间烟火#女生必备生活好物",
+          "douyinUrl": "https://www.douyin.com/video/7616259455679810859",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "7621+3715赞河南江苏网友集体怀旧「徐州卷凉皮与六中米线终于被找到了」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "趁热吃的现卷凉皮满手油香、米线喝完一碗还想喝，配炸鸡神级碳水线"
+            },
+            "value": {
+              "score": 5,
+              "reason": "地道校园周边平价小吃"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "精准踩中徐州本地人私藏路线（小珍回复确认六中米线）；视频带#女生必备生活好物 标签"
+            }
+          },
+          "highlightQuote": "徐州本地人私藏学生时代逛吃线：小史热乎卷凉皮+六中浓郁热汤米线！",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 357000,
+          "durationText": "08:58",
+          "publishedAt": "2026-03-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-12",
+      "updatedAt": "2026-03-12"
+    },
+    {
+      "id": "xiaozhen-jy-axu-zhujiaofan",
+      "name": "隆江镇大集 · 阿许猪脚饭(揭阳惠来隆江店)",
+      "city": "揭阳",
+      "district": "惠来县",
+      "subArea": "隆江镇",
+      "address": "广东省揭阳市惠来县隆江镇老街集市（阿许猪脚饭及周边光饼、腌水果摊）",
+      "lat": 22.9999,
+      "lng": 116.1773,
+      "category": "snack",
+      "avgPrice": 28,
+      "mustOrder": [
+        "正宗隆江猪脚饭(四点金/猪蹄)",
+        "炸豆干",
+        "戚继光光饼",
+        "集市腌水果"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7612551075173797161",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "老式实惠南方赶大集 吃正宗隆江猪脚饭跟平常吃的有什么不同？#人间烟火 #美食vlog #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7612551075173797161",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "深入原产地隆江镇赶南方老集，19赞食客实名「吃完之前多年猪脚饭都白吃了」"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "猪脚软烂脱骨皮多筋糯，配灵魂卤汁米饭与炸豆干绝配"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "老式赶大集按斤称重实惠（4846赞广东网友提醒腌水果外地买易贵，当地人买更值）"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "博主贴心说明阿姨怕她吃不完未按整只肘子算钱，满满南方集市温情"
+            }
+          },
+          "highlightQuote": "奔赴原产地隆江赶大集！四点金猪脚皮糯筋软拌卤汁饭，再啃一口古法光饼。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 164000,
+          "durationText": "10:42",
+          "publishedAt": "2026-03-02"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-02",
+      "updatedAt": "2026-03-02"
+    },
+    {
+      "id": "xiaozhen-jy-yushan",
+      "name": "玉山餐厅 · 大型KTV版大排档(揭阳普宁店)",
+      "city": "揭阳",
+      "district": "普宁市",
+      "subArea": "普宁市区",
+      "address": "广东省揭阳市普宁市玉山餐厅（记辉饭店大排档）",
+      "lat": 23.3005,
+      "lng": 116.1583,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "蒜蓉虾膏泡面",
+        "98元小青龙",
+        "炸粿肉",
+        "厚合烙",
+        "墨斗包",
+        "真南瓜羹",
+        "糕烧番薯芋(金玉满堂)"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7611011222913289518",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "没见过这种场面 大型KTV版大排档 边吃边唱～#人间烟火 #美食volg #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7611011222913289518",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "罕见的大型边唱边吃KTV版潮汕大排档，明档海鲜点单氛围爆棚"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点赞98元小青龙紧实、蒜蓉虾膏泡面吸满鲜味、炸粿肉配马蹄酥脆，金玉满堂粉糯"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "680赞网友称「珍珍吃的我都吃得起」，小青龙98元一只定价亲民"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "边听《海阔天空》边撸潮汕海鲜粿肉，氛围感拉满"
+            }
+          },
+          "highlightQuote": "大开眼界的普宁大型KTV大排档！98元小青龙、蒜蓉虾膏泡面配炸粿肉边吃边唱。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 245000,
+          "durationText": "18:42",
+          "publishedAt": "2026-02-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-26",
+      "updatedAt": "2026-02-26"
+    },
+    {
+      "id": "xiaozhen-jy-chenji-laomian",
+      "name": "陈记海鲜捞面(揭阳榕城老店)",
+      "city": "揭阳",
+      "district": "榕城区",
+      "subArea": "榕城老街",
+      "address": "广东省揭阳市榕城区市区老店（主打先炒后浇头鱿鱼盖牛肉面）",
+      "lat": 23.5294,
+      "lng": 116.3573,
+      "category": "snack",
+      "avgPrice": 38,
+      "mustOrder": [
+        "鱿鱼炒面盖牛肉(必点)",
+        "海鲜捞面",
+        "牛肉盖饭",
+        "熟地猪杂汤(慎点)"
+      ],
+      "avoidDishes": [
+        "熟地猪杂汤(外地游客易不习惯中药味)"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7609159452419198214",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "先炒后浇头 这碗鱿鱼盖牛肉面真的盖了帽了～#美食vlog #人间烟火 #好好吃饭",
+          "douyinUrl": "https://www.douyin.com/video/7609159452419198214",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "食材现炒锅气十足的揭阳老店，鱿鱼炒面盖鲜嫩牛肉「盖了帽」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "牛肉带奶香味、海鲜捞面葱油鲜香黏糊；但熟地汤药味厚，169赞福建网友提醒外地人慎点"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "11赞广东网友提到春节熟地汤常售罄，老店质感足"
+            }
+          },
+          "highlightQuote": "先炒后浇头的揭阳鱿鱼炒面盖嫩牛肉，锅气把食材鲜甜全锁进面里！",
+          "warningNote": "169赞热评提示「熟地猪杂汤」中药味偏重，很多外地游客喝不惯，点单前请斟酌。",
+          "avoidDishes": [
+            "熟地猪杂汤(外地游客易不习惯中药味)"
+          ],
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 189000,
+          "durationText": "10:20",
+          "publishedAt": "2026-02-21"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-21",
+      "updatedAt": "2026-02-21"
+    },
+    {
+      "id": "xiaozhen-qd-sunlaoda",
+      "name": "佳宏孙老大麻辣串(青岛市北洛阳路店)",
+      "city": "青岛",
+      "district": "市北区",
+      "subArea": "洛阳路",
+      "address": "山东省青岛市市北区洛阳路24号小区内",
+      "lat": 36.0961,
+      "lng": 120.3791,
+      "category": "snack",
+      "avgPrice": 52,
+      "mustOrder": [
+        "老板自创苦肠/套肠",
+        "大肠头",
+        "鸭皮肠",
+        "筋头牛肋条",
+        "青椒松板肉",
+        "五香大脆骨"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7602875198253108521",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "从未吃过这样的麻辣涮串 老板自创各种肉串太惊艳了#妈呀太香了 #人间烟火 #美食vlog",
+          "douyinUrl": "https://www.douyin.com/video/7602875198253108521",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "14+55赞青岛本地老客「宝藏小店被发现了」，老板自创十余种特色肉串"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "青岛特色苦肠、套肠、牛心管配特辣酱/沙茶/花椒油八味混调秘制蘸料绝配"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "居民小区内宝藏涮串小馆，视频发布当晚就有青岛网友冲去现场打卡"
+            }
+          },
+          "highlightQuote": "青岛小区里的自创肉串宝藏麻辣涮串！苦肠、大肠头配筋头牛肋条蘸八味混调酱。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 180000,
+          "durationText": "13:52",
+          "publishedAt": "2026-02-04"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-04",
+      "updatedAt": "2026-02-04"
+    },
+    {
+      "id": "xiaozhen-sh-xl-omakase",
+      "name": "上海980元XL巨型寿司Omakase放题(待核实店名)",
+      "city": "上海",
+      "district": "长宁区",
+      "subArea": "中山公园/长宁国际",
+      "address": "上海市长宁区日料板前Omakase放题门店（980元/位巨型手握，未公开具体店名）",
+      "lat": 31.2183,
+      "lng": 121.4146,
+      "category": "meal",
+      "avgPrice": 980,
+      "mustOrder": [
+        "XL比巴掌大巨型寿司",
+        "松叶蟹/大腹手握",
+        "牛肉刺身",
+        "冷酸鱼"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7599584567191768339",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "XL版寿司比巴掌还大 omakase终于吃爽了～#年味争霸赛开赛了 #诺梵松露 #诺梵坚果金松露 #无限回购的宝藏单品",
+          "douyinUrl": "https://www.douyin.com/video/7599584567191768339",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "比巴掌还大的XL巨型寿司视觉震撼，满足大口吃板前寿司的爽感"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "14赞评论赞冷酸鱼超好吃；但4.9万赞热评笑称普通人「吃两贯就饱、去自助难回本」"
+            },
+            "value": {
+              "score": 3,
+              "reason": "评论点出980元/位高端定价，大胃王才划算，普通食客陪吃压力大"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "片中含#诺梵松露 巧克力植入；4610赞热评提醒在外勿随便投喂陌生小朋友防过敏"
+            }
+          },
+          "highlightQuote": "980元一位的上海XL巨型手握Omakase，大口吞下比巴掌还大的寿司太爽了！",
+          "warningNote": "含#诺梵坚果金松露 品牌植入；980元/位单价较高且单贯体积巨大，小鸟胃食客谨慎拔草。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 467000,
+          "durationText": "13:18",
+          "publishedAt": "2026-01-26"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-26",
+      "updatedAt": "2026-01-26"
+    },
+    {
+      "id": "xiaozhen-qd-qianhaiyan",
+      "name": "前海沿(青岛市南中山路67号店)",
+      "city": "青岛",
+      "district": "市南区",
+      "subArea": "中山路/天主教堂",
+      "address": "山东省青岛市市南区中山路67号悦喜客来广场F2层",
+      "lat": 36.0708,
+      "lng": 120.3108,
+      "category": "meal",
+      "avgPrice": 85,
+      "mustOrder": [
+        "海肠捞饭(必点)",
+        "海胆水饺",
+        "脆皮香酥鸡",
+        "粉丝虾",
+        "酸辣鱿鱼"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7598158177758154047",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "青岛菜初体验，我的白月光盖饭一口惊艳~#美食vlog #妈呀太香了 #心动打卡指南",
+          "douyinUrl": "https://www.douyin.com/video/7598158177758154047",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "青岛必吃胶东菜代表，「白月光海肠捞饭」获13赞青岛网友实名认证"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "炒饭浇海肠浓汁锅气十足，香酥鸡与海胆水饺也获吉林/浙江食客力荐"
+            },
+            "value": {
+              "score": 4,
+              "reason": "5赞山东本地网友列出明价：水饺60、海肠捞饭80、香酥鸡60，份量大性价比稳"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "临海景点商圈位置佳，适合来青岛第一顿打卡"
+            }
+          },
+          "highlightQuote": "青岛菜初体验白月光！先炒后浇汁的海肠捞饭配上鲜甜海胆水饺与香酥鸡。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 226000,
+          "durationText": "12:31",
+          "publishedAt": "2026-01-22"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-22",
+      "updatedAt": "2026-01-22"
+    },
+    {
+      "id": "xiaozhen-sy-qianchaoshangyan",
+      "name": "乾潮盛宴海鲜自助(沈阳和平太原里店)",
+      "city": "沈阳",
+      "district": "和平区",
+      "subArea": "太原街/太原里",
+      "address": "辽宁省沈阳市和平区天津南街10号B115商铺（太原里商圈，高价自助营业情况出发前请致电核实）",
+      "lat": 41.7886,
+      "lng": 123.3919,
+      "category": "meal",
+      "avgPrice": 648,
+      "mustOrder": [
+        "蒜蓉铁板小波龙",
+        "小青龙",
+        "帝王蟹腿",
+        "雪蟹",
+        "红毛蟹",
+        "爆黄面包蟹",
+        "罗氏虾"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "3810赞博主本人置顶提示：海鲜品类有季节性，前往前务必提前打电话确认想吃的蟹类是否在供。",
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7595897788492238126",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "648一位海鲜自助 个个爆黄口口香~#妈呀太香了 #美食vlog #心动打卡指南",
+          "douyinUrl": "https://www.douyin.com/video/7595897788492238126",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "648元/位高端活鲜蟹虾畅吃，爆黄面包蟹与铁板小波龙视觉与口感在线"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点记录十余种蟹虾现蒸现铁板，帝王蟹腿与罗氏虾新鲜饱满"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "463赞辽宁本地人客观评价：食材值648但普通胃口吃一只波龙青龙就饱，大胃王更回本"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "环境优雅服务周到；小珍明确澄清「不是广，自费实拍」"
+            }
+          },
+          "highlightQuote": "648元一位的沈阳顶级海鲜自助！帝王蟹腿、爆黄蟹与铁板小波龙畅吃，非广自费实拍。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 223000,
+          "durationText": "12:58",
+          "publishedAt": "2026-01-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-16",
+      "updatedAt": "2026-01-16"
+    },
+    {
+      "id": "xiaozhen-sy-dadongfushi",
+      "name": "沈阳大东副食品商场(沈河东顺城街店)",
+      "city": "沈阳",
+      "district": "沈河区",
+      "subArea": "大东门/中街",
+      "address": "辽宁省沈阳市沈河区东顺城街100号",
+      "lat": 41.791,
+      "lng": 123.4519,
+      "category": "scenic",
+      "avgPrice": 45,
+      "mustOrder": [
+        "现炸锅贴",
+        "老式灌肠(切片吃更香)",
+        "现烤鱿鱼",
+        "香酥鸭",
+        "鱼饼",
+        "蟹黄酥"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon"
+      ],
+      "queueTip": "4.6万赞三大美食地标之一！3014+455赞沈阳本地人哀嚎「门口全是白棉袄排队」，建议早市刚开门错峰前往。",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7592037940180569380",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "好多吃的我都没见过 东北副食品商场好吃又好逛~#人间烟火 #妈呀太香了 #美食vlog",
+          "douyinUrl": "https://www.douyin.com/video/7592037940180569380",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "78.9万赞！与长春中东大市场、哈尔滨道里菜市场并称东北三大美食集市"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "现做锅贴、香酥鸭、鱼饼与蟹黄酥品类多到眼花缭乱；423赞沈阳网友提醒灌肠切片吃更好吃"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "老牌国营副食商场物价实在"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "极度火爆导致冬季游客爆满大排长龙，本地人直言都快挤不进去"
+            }
+          },
+          "highlightQuote": "东北三大美食殿堂之一「沈阳大东副食」！锅贴、灌肠、蟹黄酥一网打尽，早起错峰冲。",
+          "warningNote": "3014+455赞本地网友提示旅游旺季大排长龙拥挤严重，错峰早晨前往体验更佳。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 789000,
+          "durationText": "13:03",
+          "publishedAt": "2026-01-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-06",
+      "updatedAt": "2026-01-06"
+    },
+    {
+      "id": "xiaozhen-sy-fengtian-xita",
+      "name": "奉天烤鳗鱼·首创八爪鱼拌面(沈阳西塔店)",
+      "city": "沈阳",
+      "district": "和平区",
+      "subArea": "西塔商业街",
+      "address": "辽宁省沈阳市和平区安图街3号10门2楼（西塔街博曼广场后）",
+      "lat": 41.8028,
+      "lng": 123.3987,
+      "category": "meal",
+      "avgPrice": 78,
+      "mustOrder": [
+        "拉丝芝士饼(2861赞力荐)",
+        "首创八爪鱼拌面",
+        "烤鳗鱼"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7589928372982107428",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "见世面的小吃 万物皆可tree#妈呀太香了 #抖音商城年终狂欢季 #女生必备生活好物",
+          "douyinUrl": "https://www.douyin.com/video/7589928372982107428",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "沈阳西塔朝族风味小吃代表，2861赞辽宁食客认证「芝士饼巨好吃」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "芝士饼拉丝浓郁，八爪鱼拌面鲜辣劲道"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4,
+              "reason": "西塔街韩餐小吃集聚区氛围好；带#抖音商城年终狂欢季 电商活动标签"
+            }
+          },
+          "highlightQuote": "沈阳西塔街必逛韩式风味：拉丝芝士饼配热辣八爪鱼拌面超满足！",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 329000,
+          "durationText": "10:30",
+          "publishedAt": "2025-12-31"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-31",
+      "updatedAt": "2025-12-31"
+    },
+    {
+      "id": "xiaozhen-cs-haofugui",
+      "name": "郝富贵小炒肉(长沙五一广场怡长街店)",
+      "city": "长沙",
+      "district": "天心区",
+      "subArea": "五一广场",
+      "address": "湖南省长沙市天心区怡长街17号（五一广场国金街3号口步行150米）",
+      "lat": 28.1974,
+      "lng": 112.9697,
+      "category": "meal",
+      "avgPrice": 65,
+      "mustOrder": [
+        "招牌小炒肉(干三碗饭)",
+        "下饭炒鸡蛋",
+        "湘味辣椒炒肉"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7588261990028643626",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "湘菜里的辣椒都是下饭的 各个量大管饱～#妈呀太香了 #美食vlog #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7588261990028643626",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "五一广场高性价比量大下饭湘菜，17赞湖南食客认可「小炒肉与鸡蛋可干三碗饭」"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "湘式辣椒香气足、份量大管饱；2718赞提醒不吃火鸡面级辣度者谨慎选择"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "五一商圈平价下饭馆子"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "67赞评论质疑刚入口即夸略显夸张（小珍回复真爱吃没演）"
+            }
+          },
+          "highlightQuote": "长沙五一广场宝藏下饭小炒肉，辣椒焦香配嫩鸡蛋实打实干三碗饭！",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 274000,
+          "durationText": "14:11",
+          "publishedAt": "2025-12-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-27",
+      "updatedAt": "2025-12-27"
+    },
+    {
+      "id": "xiaozhen-cq-hepingniangzao",
+      "name": "合平酿造·精酿小炉子烤串(重庆南岸回龙湾店)",
+      "city": "重庆",
+      "district": "南岸区",
+      "subArea": "回龙湾美食街",
+      "address": "重庆市南岸区学府大道回龙湾美食街",
+      "lat": 29.5109,
+      "lng": 106.5663,
+      "category": "bar",
+      "avgPrice": 92,
+      "mustOrder": [
+        "油边",
+        "牛胸口油",
+        "彩椒牛肉",
+        "五花肉卷辣白菜",
+        "猪天梯",
+        "烤蜂蜜小面包",
+        "精酿啤酒"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7583601459212668211",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "围炉烧烤肉汁四溢 老板吃商在我之上～#妈呀太香了 #美食vlog #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7583601459212668211",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "774赞店家联动+474赞旅游食客认可「在重庆吃到的最好吃烤串之一」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点记录牛胸口、油边、紫苏肥牛卷及蜂蜜小面包等肉质鲜嫩多汁"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "围炉自烤配精酿小酒，店家有温度体验佳"
+            }
+          },
+          "highlightQuote": "在火锅之都重庆吃到的有温度围炉小串！牛胸口油、紫苏牛肉配蜂蜜烤面包绝了。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 200000,
+          "durationText": "14:55",
+          "publishedAt": "2025-12-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-14",
+      "updatedAt": "2025-12-14"
+    },
+    {
+      "id": "xiaozhen-nc-liangshiyiting",
+      "name": "两室一厅烧菜馆(南昌老店)",
+      "city": "南昌",
+      "district": "西湖区",
+      "subArea": "站前西路/南浦路",
+      "address": "江西省南昌市西湖区站前西路南浦路居民巷内（20年老牌“顶级小破店”）",
+      "lat": 28.6688,
+      "lng": 115.8905,
+      "category": "meal",
+      "avgPrice": 62,
+      "mustOrder": [
+        "肉末茄子",
+        "香菜炒肠结",
+        "梅干菜烧鸡爪",
+        "鱼籽鱼泡",
+        "韭菜炒螺肉",
+        "炒西瓜皮",
+        "卤猪蹄/肘子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "90.1万赞爆火！9050赞南昌老客哀叹「吃了十多年别发了，我又要排队了」，建议错峰早去。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7582418576422800692",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "好吃到全部光盘 道道不同道道惊喜～#美食vlog #人间烟火 #妈呀太香了",
+          "douyinUrl": "https://www.douyin.com/video/7582418576422800692",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "90.1万赞+9050赞十几年本地老客哭着认证的「顶级小破店」，8道全光盘"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "1999年老店底蕴，肉末茄子油香下饭、鸡爪软糯脱骨、炒西瓜皮脆爽解腻，菜叶都想打包"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "居民区苍蝇老馆分量实在价格接地气"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "小珍辟谣「两室一厅只是格局不是店名」，爆火后排队极长"
+            }
+          },
+          "highlightQuote": "1999年开至今的南昌顶级小破店！8道赣菜道道光盘，连菜叶底汁都想打包当夜宵。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 901000,
+          "durationText": "15:02",
+          "publishedAt": "2025-12-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-11",
+      "updatedAt": "2025-12-11"
+    },
+    {
+      "id": "xiaozhen-nc-hongdenglong",
+      "name": "红灯笼水煮(南昌东湖羊子街姐妹店)",
+      "city": "南昌",
+      "district": "东湖区",
+      "subArea": "羊子街",
+      "address": "江西省南昌市东湖区羊子街（开了20年的老巷南昌水煮）",
+      "lat": 28.6775,
+      "lng": 115.8948,
+      "category": "snack",
+      "avgPrice": 45,
+      "mustOrder": [
+        "水煮麻圆",
+        "油炸皮蛋",
+        "炸香蕉",
+        "炸脚板(脆如薯片)",
+        "水煮八宝/牛肚",
+        "薄荷水"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7581424142432423209",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "吃到从未吃到过的食材 口感味道都太惊艳了～#人间烟火 #妈呀太香了 #美食vlog",
+          "douyinUrl": "https://www.douyin.com/video/7581424142432423209",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "42.3万赞！20年老巷南昌水煮标杆，麻圆+油炸皮蛋+薄荷水搭配地道"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "炸脚板酥脆似薯片、水煮麻圆外焦里糯、油炸香蕉外酥内甜，本地人认证yyds"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "68赞江西本地网友提醒「南昌水煮其实不算便宜」，拿得多结账易偏高"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "巷弄老店烟火足，水煮+卤味+炸串一站式吃齐"
+            }
+          },
+          "highlightQuote": "开了20年的南昌老巷水煮！水煮麻圆、油炸皮蛋、脆脚板配薄荷水清凉解辣。",
+          "warningNote": "68赞本地网友提醒南昌水煮按签/件计价「其实可贵了」，挑选食材时注意控制单价。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 423000,
+          "durationText": "14:53",
+          "publishedAt": "2025-12-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-08",
+      "updatedAt": "2025-12-08"
+    }
+  ]
+}

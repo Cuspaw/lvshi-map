@@ -1,0 +1,1366 @@
+{
+  "version": 2,
+  "bloggers": [
+    {
+      "id": "blogger-dage-shanghai",
+      "name": "达哥在上海",
+      "handle": "@ddw550",
+      "avatarEmoji": "🥢",
+      "avatarColor": "#FF9F0A",
+      "specialty": "上海本地馆子 · 全国碳水与烟火气探店",
+      "bio": "974.6万粉丝，记录上海及全国吃喝日常，佬居羊肉面主理人。",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAe6ww-KW3nCqmIFuwcUz53hN0c73cKndHGTc13X7pGko"
+    }
+  ],
+  "places": [
+    {
+      "id": "dage-sh-laojv-yuyuan",
+      "name": "佬居羊肉面(静安愚园路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "愚园路",
+      "address": "静安区愚园路（新店刚开业，另有黄浦广西北路470弄总店、徐汇宛平南路店）",
+      "lat": 31.2248,
+      "lng": 121.441,
+      "category": "snack",
+      "avgPrice": 58,
+      "mustOrder": [
+        "羊汤钢丝面",
+        "热气白切羊肉",
+        "红烧羊肉",
+        "羊蹄子",
+        "羊腰子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "09:00 起营业（以门店最新公告为准）",
+      "queueTip": "达哥自家门店，近期刚在愚园路开出新店；饭点常排队且粉丝反馈店面不算大，也可前往黄浦区广西北路470弄店或徐汇宛平南路店。",
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 3,
+      "videos": [
+        {
+          "id": "vid-7716108703195859299",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "来看一个羊肉店老板，在上海静安区愚园路过【国际羊肉日】的快乐！",
+          "douyinUrl": "https://www.douyin.com/video/7716108703195859299",
+          "stance": "must_go",
+          "reviewNature": "revisit",
+          "extractionSource": "comment_ai",
+          "likesCount": 175000,
+          "publishedAt": "2026-12-06",
+          "durationText": "04:20",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "自家主力羊肉面店，近一月连拍 4 条展示每日现切热气羊肉"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点提及羊腰子、羊蹄子、羊肺配灵魂甜咸酱油蘸料、羊汤面"
+            },
+            "value": {
+              "score": null,
+              "reason": "视频未直接报菜单明细；参考大众点评人均约 55-60 元"
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "评论区反馈出餐翻台快，但门店偏小、饭点易排队"
+            }
+          },
+          "highlightQuote": "挑选热气羊肉多部位搭配自调甜咸酱油+大蒜小料汁，再配一碗羊汤面蘸满汤汁。",
+          "warningNote": "博主自家店铺视角为主；评论区有顾客反馈偶发红烧羊肉去毛不净或店面较挤，达哥已回复持续优化。"
+        },
+        {
+          "id": "vid-7713522902335548072",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "来看一个羊肉店老板，在上海静安区愚园路“国际羊肉日”上班的一天",
+          "douyinUrl": "https://www.douyin.com/video/7713522902335548072",
+          "stance": "must_go",
+          "reviewNature": "revisit",
+          "extractionSource": "comment_ai",
+          "likesCount": 551000,
+          "publishedAt": "2026-11-29",
+          "durationText": "04:08",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "展示愚园路门店日常备料、煮钢丝面与顾客互动"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "评论区高频点名羊蹄子软糯巨香、热气羊肉部位丰富"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "门店较紧凑，高峰期人多"
+            }
+          },
+          "highlightQuote": "愚园路新店实拍，羊蹄子、羊腰子蘸汁配钢丝面。"
+        },
+        {
+          "id": "vid-7710913868226751650",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "来看一个羊肉店老板，回到上海后在静安区愚园路度过“国际羊肉日”的一天",
+          "douyinUrl": "https://www.douyin.com/video/7710913868226751650",
+          "stance": "worth_try",
+          "reviewNature": "revisit",
+          "extractionSource": "comment_ai",
+          "likesCount": 397000,
+          "publishedAt": "2026-11-22",
+          "durationText": "04:33",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "静安新店开业前从徐汇店调货试吃，红烧羊肉与羊排出品稳定"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "红烧羊肉、羊排、钢丝面表现稳"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "静安店开业前试营业衔接，从徐汇店现送热气羊肉。"
+        },
+        {
+          "id": "vid-7703109200276542888",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "来看一个羊肉店老板 沉浸式参加一周一度上海“国际羊肉日”",
+          "douyinUrl": "https://www.douyin.com/video/7703109200276542888",
+          "stance": "must_go",
+          "reviewNature": "revisit",
+          "extractionSource": "comment_ai",
+          "likesCount": 393000,
+          "publishedAt": "2026-11-01",
+          "durationText": "03:54",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "羊排、羊蹄子、羊腰子配羊汤面与红烧羊肉，评论区互动极高"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "AI要点提及羊排、羊蹄、羊肝、羊肚等全羊部位搭配甜咸酱油蘸汁"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "“国际羊肉日”经典吃法：白切热气羊部位配灵魂小料汁与羊汤面。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-06",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-sh-chunhe",
+      "name": "春和面馆(常德路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "长寿路 / 常德路",
+      "address": "静安区常德路1081号（近长寿路口）",
+      "lat": 31.2442,
+      "lng": 121.4337,
+      "category": "snack",
+      "avgPrice": 36,
+      "mustOrder": [
+        "大排面",
+        "辣肉面",
+        "本帮浇头拌面"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "全天营业（早至夜）",
+      "queueTip": "老牌本帮面馆，常德路长寿路一带，饭点翻台快。",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7706059846981964643-chunhe",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在上海静安区把个人认为宣判封顶的美食一网打尽（合集）",
+          "douyinUrl": "https://www.douyin.com/video/7706059846981964643",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 446000,
+          "publishedAt": "2026-11-10",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "入选达哥「静安封顶美食」合集，且获本地老食客评论认可"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "本地评论：「春和面馆，从小吃到大」"
+            },
+            "value": {
+              "score": null,
+              "reason": "该条合集无 AI 总结，未具体报单店账单"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "静安老字号本帮面馆代表，评论区高赞实名认出打卡店铺。",
+          "warningNote": "原视频含品牌赞助标签（#美菱），具体菜品细节需以门店为准。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-sh-xiaoma",
+      "name": "小马菜饭(芷江中路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "芷江中路 / 西藏北路",
+      "address": "静安区芷江中路448号101室",
+      "lat": 31.2557,
+      "lng": 121.4648,
+      "category": "meal",
+      "avgPrice": 32,
+      "mustOrder": [
+        "上海菜饭",
+        "红烧大排",
+        "骨头汤"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "10:30 - 20:30（参考）",
+      "queueTip": "社区实惠本帮快餐菜饭店，午市周边上班族较多。",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "none",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7706059846981964643-xiaoma",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在上海静安区把个人认为宣判封顶的美食一网打尽（合集）",
+          "douyinUrl": "https://www.douyin.com/video/7706059846981964643",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 446000,
+          "publishedAt": "2026-11-10",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "静安区本帮合集打卡点位之一，烟火气家常菜饭"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "接地气上海咸肉菜饭与家常菜"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "芷江中路平价工作餐定位"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "藏在静安北片区的人气菜饭馆，实惠管饱。",
+          "warningNote": "原视频带品牌联动，单店细分菜评未在文本中展开。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-sh-wusan",
+      "name": "吴三生煎馆(芷江中路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "芷江中路",
+      "address": "静安区芷江中路（近通阁路一带）",
+      "lat": 31.2555,
+      "lng": 121.4666,
+      "category": "snack",
+      "avgPrice": 22,
+      "mustOrder": [
+        "鲜肉生煎",
+        "小馄饨",
+        "牛肉粉丝汤"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "openHours": "05:30 - 14:00（午后打烊，建议早午前往）",
+      "queueTip": "只做早市和午市！下午两点后容易关门，别跑空。",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7706059846981964643-wusan",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在上海静安区把个人认为宣判封顶的美食一网打尽（合集）",
+          "douyinUrl": "https://www.douyin.com/video/7706059846981964643",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 446000,
+          "publishedAt": "2026-11-10",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "静安合集推荐点位，高人气社区生煎铺"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "现煎老上海生煎底脆汤足"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "典型上海早点平价区间"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "和小马菜饭都在芷江中路一带，适合早午餐顺路连刷。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-sh-awei",
+      "name": "阿伟餐厅(陈家宅路店)",
+      "city": "上海",
+      "district": "静安区",
+      "subArea": "陈家宅路 / 西藏北路",
+      "address": "静安区陈家宅路38号 SOHO·迎家",
+      "lat": 31.26,
+      "lng": 121.4634,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "白烧鳝丝",
+        "炸猪排",
+        "本帮现炒小菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "11:00 - 13:00, 17:00 - 22:00",
+      "queueTip": "午晚分时段营业，硬菜现买现炒，多人聚餐或大桌建议提前预订。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7706059846981964643-awei",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在上海静安区把个人认为宣判封顶的美食一网打尽（合集）",
+          "douyinUrl": "https://www.douyin.com/video/7706059846981964643",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 446000,
+          "publishedAt": "2026-11-10",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "由弄堂老店搬迁至 SOHO·迎家的人气本帮小馆"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "白烧鳝丝、炸猪排口碑扎实，讲究锅气现炒"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "达哥静安合集压轴本帮菜馆之一，适合朋友小聚点菜。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-zz-chunping",
+      "name": "春平牛肉店(诏安总店)",
+      "city": "漳州",
+      "district": "诏安县",
+      "subArea": "四都镇309省道",
+      "address": "漳州市诏安县四都镇309省道后岗村（近诏安东高速口）",
+      "lat": 23.7838,
+      "lng": 117.2677,
+      "category": "meal",
+      "avgPrice": 55,
+      "mustOrder": [
+        "极品卤牛肉",
+        "卤牛腩",
+        "药膳牛杂汤锅",
+        "生菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "10:30 - 21:00（参考）",
+      "queueTip": "接地气路边老字号，常按人头/预算配菜，自驾经诏安东很顺路。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 3,
+      "videos": [
+        {
+          "id": "vid-7715367466654648896",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在福建漳州诏安马路边吃极品卤牛肉，老板热情如火牛腩好吃到没朋友！宣判封顶",
+          "douyinUrl": "https://www.douyin.com/video/7715367466654648896",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 724000,
+          "publishedAt": "2026-12-04",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "标题直接「宣判封顶」，72.4万高赞爆款视频"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "闽粤风味卤黄牛肉与牛腩软烂入味、油脂香浓"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "评论提及大份牛肉实拍仅约200元，分量扎实"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "评论高赞称赞「老板热情大气有大爱」，乡村路边小店氛围朴实"
+            }
+          },
+          "highlightQuote": "卤牛肉与牛腩软烂入味不腻，老板极其热情实在，宣判封顶级路边老店。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-ny-niuroutang",
+      "name": "南阳和平街牛肉汤老店(王记)",
+      "city": "南阳",
+      "district": "宛城区",
+      "subArea": "和平街 / 联合街老城区",
+      "address": "南阳市宛城区和平街一带老城区（具体摊点以老街现场为准）",
+      "lat": 32.9922,
+      "lng": 112.5403,
+      "category": "snack",
+      "avgPrice": 50,
+      "mustOrder": [
+        "肥瘦牛肉汤(30元碗)",
+        "原味牛肉甜汤",
+        "油馍头",
+        "火烧",
+        "牛杂"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "openHours": "06:00 - 14:00（早午市为主）",
+      "queueTip": "老街无明显连锁牌匾，本地人推荐先喝原味甜汤，再加盐、牛油辣椒与油馍头泡着吃。",
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "none",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7714625741288146280",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在河南南阳小巷子里喝牛肉甜汤，不放盐不调味似乎真的有点甜",
+          "douyinUrl": "https://www.douyin.com/video/7714625741288146280",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 238000,
+          "publishedAt": "2026-12-02",
+          "durationText": "05:54",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "AI总结明确评价「南阳牛肉汤名不虚传」"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "不放盐牛骨原汤自带清甜肉香，肉质鲜嫩，油馍头与火烧优秀"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "4人加50元肥牛肉和20元牛杂、可免费添汤，总计201.5元（约50/人）"
+            },
+            "experience": {
+              "score": null,
+              "reason": "小巷早点环境，视频未重点评价环境"
+            }
+          },
+          "highlightQuote": "4碗30元牛肉汤（2肥2瘦）+ 油馍头 + 火烧 + 追加牛肉牛杂共201.5元，原味甜汤鲜香无比。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-lh-beiwudu",
+      "name": "北舞渡老街胡辣汤 & 羊肉水煎包",
+      "city": "漯河",
+      "district": "舞阳县",
+      "subArea": "北舞渡镇",
+      "address": "漯河市舞阳县北舞渡镇老街早市",
+      "lat": 33.6213,
+      "lng": 113.6925,
+      "category": "snack",
+      "avgPrice": 13,
+      "mustOrder": [
+        "6元牛肉胡辣汤",
+        "5毛羊肉水煎包",
+        "油馍头",
+        "菜盒子",
+        "酱香饼"
+      ],
+      "timeSlots": [
+        "breakfast"
+      ],
+      "openHours": "05:30 - 10:30（纯早市）",
+      "queueTip": "发源地早市物价感人，需早起赶早市；北舞渡口味鲜香适中，不如方中山那么重辣。",
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 3,
+      "videos": [
+        {
+          "id": "vid-7712773135350929256",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在北舞渡吃6块一碗的胡辣汤，配上5毛一个的羊肉水煎包直接香疯了",
+          "douyinUrl": "https://www.douyin.com/video/7712773135350929256",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 257000,
+          "publishedAt": "2026-11-27",
+          "durationText": "07:12",
+          "ratings": {
+            "overall": {
+              "score": 5,
+              "reason": "AI要点：作者强烈推荐喜欢喝胡辣汤的朋友来北舞渡品尝"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "牛肉胡辣汤配5毛一个羊肉水煎包、菜角、油馍头样样能打"
+            },
+            "value": {
+              "score": 5,
+              "reason": "4碗胡辣汤+10个水煎包+一堆饼总共才50元，性价比炸裂"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "6块一碗胡辣汤配5毛羊肉水煎包，一桌子碳水盛宴总共花50元，性价比极高。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-xc-jingxian",
+      "name": "泾县谢园西路烟火大排档",
+      "city": "宣城",
+      "district": "泾县",
+      "subArea": "谢园西路老城区",
+      "address": "宣城市泾县谢园西路（评论指认谢园新村斜对面、茶城水果至少年宫段）",
+      "lat": 30.6895,
+      "lng": 118.4151,
+      "category": "meal",
+      "avgPrice": 65,
+      "mustOrder": [
+        "红烧锅子（5款皖南土菜锅）"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "openHours": "17:00 - 00:00（参考）",
+      "queueTip": "评论区本地人提醒：来泾县吃小排档最地道；此视频含酒水品牌软广。",
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "none",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7712348413094339151",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在安徽泾县老城区吃烟火气大排档，简直夯爆了！5个红烧锅子一个比一个好吃",
+          "douyinUrl": "https://www.douyin.com/video/7712348413094339151",
+          "stance": "worth_try",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 273000,
+          "publishedAt": "2026-11-26",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "5个皖南红烧锅子大排档，烟火气十足"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "红烧锅仔下饭香浓"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "评论区提及单菜约60元上下"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "老城区路边大排档连吃 5 个红烧锅子，适合朋友夜宵小聚。",
+          "warningNote": "带品牌合作标签（#毛铺草本酒），暂无精确门牌，需沿谢园西路确认。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-26",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-lh-banji",
+      "name": "班记砂锅烩面(总店) & 老樊卤肉",
+      "city": "漯河",
+      "district": "源汇区",
+      "subArea": "五一路 · 东大街",
+      "address": "漯河市源汇区五一路与东大街交叉口豫新小区旁",
+      "lat": 33.57,
+      "lng": 114.01,
+      "category": "meal",
+      "avgPrice": 35,
+      "mustOrder": [
+        "砂锅羊肉烩面(咖喱底)",
+        "火烧夹卤肉(建议适量夹肉)",
+        "卤猪蹄"
+      ],
+      "avoidDishes": [
+        "整份超量肥卤肉（容易腻）"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "10:30 - 21:30",
+      "queueTip": "注意：老樊卤肉非清真、班记为清真老字号，切勿外带混吃！本地评论建议卤肉只夹10元份量否则偏腻。",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7712028503546271104",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在漯河老街道吃烧饼夹肉配砂锅羊肉烩面，热辣子一浇真的好吃到无法形容",
+          "douyinUrl": "https://www.douyin.com/video/7712028503546271104",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 220000,
+          "publishedAt": "2026-11-25",
+          "durationText": "05:46",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "本地老字号双拼探店，评论印证五一路两家都很出名"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "咖喱底砂锅羊肉烩面筋道且羊肉烂糊，火烧夹卤肉香浓但略油"
+            },
+            "value": {
+              "score": 4,
+              "reason": "正常吃烩面仅15元一碗；达哥加100元羊肉与大量卤肉合计285元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "砂锅羊肉烩面带咖喱底配重辣辣椒油，老樊卤肉炖得极为软烂配蒜吃绝配。",
+          "warningNote": "本地网友提醒：老樊卤肉偏肥腻、半个饼就易腻；且两家一个清真一个非清真注意忌口。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-zmd-xudapanzi",
+      "name": "徐家美食城(关王庙徐大盘子)",
+      "city": "驻马店",
+      "district": "驿城区",
+      "subArea": "关王庙乡",
+      "address": "驻马店市驿城区关王庙乡玉泉路附近",
+      "lat": 33.0652,
+      "lng": 114.0069,
+      "category": "meal",
+      "avgPrice": 75,
+      "mustOrder": [
+        "红烧牛大骨(98元)",
+        "干煸小公鸡(50元)",
+        "干炸里脊(40元)",
+        "干炸蘑菇(25元)",
+        "茄盒(25元)"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "11:00 - 21:00",
+      "queueTip": "本地俗称「徐大盘子」，分量极其夸张，千万别按常规人数点太多菜！",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 4,
+      "videos": [
+        {
+          "id": "vid-7710544602952115106",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在驻马店吃河南版的“中固大饭店”菜量炸裂到4个人吃不掉一道菜！太吓人了！",
+          "douyinUrl": "https://www.douyin.com/video/7710544602952115106",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 877000,
+          "publishedAt": "2026-11-21",
+          "durationText": "09:59",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "87.7万高赞爆款，以夸张大盆菜量和实在口味出圈"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "红烧牛大骨软烂酱香、干煸小公鸡与干炸系列火候不错"
+            },
+            "value": {
+              "score": 5,
+              "reason": "4道硬菜加茄盒+老板赠鱼仅付300元，4个人根本吃不完"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "乡村大排档风格，老板先吃后付、热心送菜"
+            }
+          },
+          "highlightQuote": "4个人点5个菜吃到打包都拿不完仅花300元，牛大骨和干煸鸡最抢眼。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-21",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-zmd-queshan",
+      "name": "确山山卡卡农家乐",
+      "city": "驻马店",
+      "district": "确山县",
+      "subArea": "确山县乡野片区",
+      "address": "驻马店市确山县（无公开连锁店名，属当地隐藏土菜院子）",
+      "lat": 32.8044,
+      "lng": 114.0235,
+      "category": "meal",
+      "avgPrice": 70,
+      "mustOrder": [
+        "红烧子鸡",
+        "清蒸鲤鱼",
+        "爆炒黑猪肉",
+        "槐花炒鸡蛋",
+        "野山菌",
+        "手擀面"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "11:00 - 20:30（参考）",
+      "queueTip": "全网公开信息极少的村野农家院，评论区湖北网友称赞手擀面与鲤鱼必尝。",
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "none",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7710171817168445800",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在驻马店确山县吃全网没有任何信息的山卡卡农家乐，没想到量大又好吃",
+          "douyinUrl": "https://www.douyin.com/video/7710171817168445800",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 643000,
+          "publishedAt": "2026-11-20",
+          "durationText": "07:16",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "AI总结评价量大美味、体验像回家吃饭"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "红烧子鸡、不腥的黄河周边清蒸鲤鱼与赠送手擀面广受好评"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "6大硬菜加馒头手擀面共消费280元"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "院里有古树，老板娘热情大方（点4个馒头主动多送1个）"
+            }
+          },
+          "highlightQuote": "280元吃一大桌现做豫南土菜，老板娘热情送手擀面，适合自驾农家乐体验。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-20",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-nd-laohu",
+      "name": "老胡饭店(霞浦海鲜大排档)",
+      "city": "宁德",
+      "district": "霞浦县",
+      "subArea": "龙首路老城区",
+      "address": "宁德市霞浦县龙首路258号",
+      "lat": 26.8821,
+      "lng": 120.0043,
+      "category": "meal",
+      "avgPrice": 90,
+      "mustOrder": [
+        "本地现捞小海鲜",
+        "白灼虾",
+        "清蒸黄花鱼",
+        "酸菜小杂鱼"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "openHours": "11:00 - 22:00（参考）",
+      "queueTip": "开了三十多年的老店，门脸不大但内有小院，点菜前可看海鲜池新鲜度。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7709381792402712227",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在福建霞浦老城区吃本地人私藏大排档，所有海鲜都鲜甜到爆炸！",
+          "douyinUrl": "https://www.douyin.com/video/7709381792402712227",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 259000,
+          "publishedAt": "2026-11-18",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "30年霞浦本地老店，评论区福建网友确认口碑极佳"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "主打海鲜鲜甜度，现杀现烧原汁原味"
+            },
+            "value": {
+              "score": null,
+              "reason": "视频无AI摘要，具体消费金额未显示"
+            },
+            "experience": {
+              "score": 4,
+              "reason": "老城区市井大排档氛围，阿姨热情有趣"
+            }
+          },
+          "highlightQuote": "霞浦三十年老牌海鲜大排档，主打一个食材鲜甜不玩虚的。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-18",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-nb-xiaoyuchang",
+      "name": "宁波小渔厂私厨(鄞州保利店)",
+      "city": "宁波",
+      "district": "鄞州区",
+      "subArea": "东部新城 · 舒波路",
+      "address": "宁波市鄞州区舒波路365弄保利悠悦汇2号楼二楼",
+      "lat": 29.8655,
+      "lng": 121.6165,
+      "category": "meal",
+      "avgPrice": 130,
+      "mustOrder": [
+        "十八斩生腌膏蟹",
+        "宁波小海鲜时令渔获"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "11:00 - 13:30, 17:00 - 20:00",
+      "queueTip": "海鲜按当日渔获供应且人气高，建议提前电话确认/预约；肠胃敏感者生腌适量。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "none",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7708678346935532736",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在宁波鄞州区吃“宁波小海鲜”十八斩生腌膏蟹，一口下去丝滑的像冰激凌",
+          "douyinUrl": "https://www.douyin.com/video/7708678346935532736",
+          "stance": "worth_try",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 258000,
+          "publishedAt": "2026-11-16",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "主打宁波特色红膏呛蟹/十八斩，但评论有网友认为菜量偏精致"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "生腌膏蟹冰激凌般绵密丝滑"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "评论「4个人这么点东西吃不饱」，人均偏精致小海鲜路线"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "招牌十八斩生腌膏蟹口感像冰激凌，但份量偏精致。",
+          "warningNote": "含饮品推广标签（#电解碱性水），网友提醒饭量大的人可能需要加菜。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-16",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-bj-yaerliji",
+      "name": "鸦儿李记(后海什刹海店)",
+      "city": "北京",
+      "district": "西城区",
+      "subArea": "后海 · 烟袋斜街",
+      "address": "北京市西城区前海东沿2号 / 鸦儿胡同甲2号",
+      "lat": 39.9377,
+      "lng": 116.3875,
+      "category": "meal",
+      "avgPrice": 135,
+      "mustOrder": [
+        "传统铜锅手切羊肉",
+        "秘制麻酱小料",
+        "老北京烧饼"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "openHours": "10:30 - 22:00",
+      "queueTip": "紧邻后海银锭桥与烟袋斜街，游客与本地人都爱去，饭点经常等位。",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 3,
+      "videos": [
+        {
+          "id": "vid-7706785949519155875",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在北京后海小胡同里吃一顿地道“铜锅涮肉”涮羊肉裹满麻酱，一口下去那叫一个地道",
+          "douyinUrl": "https://www.douyin.com/video/7706785949519155875",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 576000,
+          "publishedAt": "2026-11-13",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "北京本地评论盖章「吃火锅，鸦儿李记」，后海老字号稳妥之选"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "清汤铜锅涮羊肉裹满麻酱香浓地道"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "后海胡同里的老字号清真铜锅，麻酱与羊肉质地都获高赞。",
+          "warningNote": "视频带面食品牌植入标签（#华味坊）。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-13",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-aq-chaomian",
+      "name": "安庆大观区特色炒面 & 牛肉煎包街区",
+      "city": "安庆",
+      "district": "大观区",
+      "subArea": "倒扒狮 / 老城区街巷",
+      "address": "安庆市大观区老城区一带（多分布于墨子巷、倒扒狮周边）",
+      "lat": 30.515,
+      "lng": 117.059,
+      "category": "snack",
+      "avgPrice": 25,
+      "mustOrder": [
+        "青椒肉丝炒面+王中王+流心煎蛋",
+        "牛肉煎包",
+        "猪肝肉圆汤",
+        "小馄饨",
+        "安庆鸭子"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "latenight"
+      ],
+      "openHours": "07:00 - 21:00",
+      "queueTip": "安庆炒面普遍高水准不易踩雷，但评论提醒「安庆鸭子」水平参差不齐要挑老店斩。",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 2,
+      "videos": [
+        {
+          "id": "vid-7707203869110299321",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在安庆大观区吃本地帮会私藏【安庆炒面】青椒肉丝加王中王再加现煎流心蛋 直接香疯了",
+          "douyinUrl": "https://www.douyin.com/video/7707203869110299321",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 279000,
+          "publishedAt": "2026-11-12",
+          "durationText": "04:59",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "AI总结明确推荐，连吃安庆早午六件套"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "炒面锅气十足配流心蛋惊艳，薄皮豆腐牛肉煎包与猪肝肉圆汤鲜美"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "本地街头碳水价格实惠"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "青椒肉丝炒面加王中王火腿肠配流心蛋锅气炸裂，顺带一碗肉圆猪肝汤超满足。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-12",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-bj-quanjude",
+      "name": "全聚德烤鸭(前门总店参考)",
+      "city": "北京",
+      "district": "东城区",
+      "subArea": "前门大街",
+      "address": "北京市东城区前门大街30号（原视频未标注具体分店）",
+      "lat": 39.898,
+      "lng": 116.392,
+      "category": "meal",
+      "avgPrice": 220,
+      "mustOrder": [
+        "挂炉片皮烤鸭",
+        "盐水鸭肝",
+        "鸭架汤"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "11:00 - 21:00",
+      "queueTip": "评论区不少北京本地网友提示也可对比四季民福；全聚德前门总店更有百年老楼氛围但价格偏高。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "none",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7705628374325314447",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在北京吃全聚德烤鸭，烤鸭片皮裹满甜面酱配上盐水鸭肝，一口下去夯爆了",
+          "douyinUrl": "https://www.douyin.com/video/7705628374325314447",
+          "stance": "worth_try",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 585000,
+          "publishedAt": "2026-11-08",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "博主给烤鸭与盐水鸭肝高评价，但评论区对全聚德性价比看法两极"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "烤鸭片皮配甜面酱、盐水鸭肝表现经典"
+            },
+            "value": {
+              "score": 3,
+              "reason": "人均约200+元，评论有人更推荐四季民福"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "烤鸭配甜面酱与盐水鸭肝风味浓郁。",
+          "warningNote": "带电器品牌植入标签（#Leader洗衣机），分店位置未写明，默认标前门总店。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-08",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-xz-laoweicai",
+      "name": "徐州老味菜(火车站店)",
+      "city": "徐州",
+      "district": "云龙区 / 火车站",
+      "subArea": "徐州火车站旁",
+      "address": "徐州市徐州火车站周边临街（相机一条街C位网红门头）",
+      "lat": 34.2657,
+      "lng": 117.2079,
+      "category": "meal",
+      "avgPrice": 60,
+      "mustOrder": [
+        "徐州把子肉",
+        "蘸羊肉",
+        "蒜爆鱼",
+        "地锅鸡",
+        "烧饼辣馍包子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "10:30 - 21:30",
+      "queueTip": "因门头夹在各大相机品牌店中间被称为「第五大相机巨头」，实际主打高性价比徐州老菜。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 4,
+      "videos": [
+        {
+          "id": "vid-7704272991169374307",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在徐州一次性把本地人私藏美食一网打尽！把子肉、蘸羊肉、蒜爆鱼、地锅鸡、烧饼辣馍包子真的每一样都好吃",
+          "douyinUrl": "https://www.douyin.com/video/7704272991169374307",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 1177000,
+          "publishedAt": "2026-11-07",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "117.7万点赞！几乎全系列徐州招牌菜一次吃齐"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "把子肉、蘸羊肉、蒜爆鱼、地锅鸡均获得高好评"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "火车站附近老菜馆人均 50-70 元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "徐州把子肉+蒜爆鱼+地锅鸡一网打尽，外地人去徐州一站式吃爽。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-07",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-hz-xihuguobinguan",
+      "name": "杭州西湖国宾馆 · 紫薇厅",
+      "city": "杭州",
+      "district": "西湖区",
+      "subArea": "杨公堤 · 西湖景区",
+      "address": "杭州市西湖区杨公堤18号西湖国宾馆8号楼",
+      "lat": 30.2403,
+      "lng": 120.1292,
+      "category": "meal",
+      "avgPrice": 500,
+      "mustOrder": [
+        "西湖醋鱼(开化草鱼版)",
+        "龙井虾仁",
+        "浓油赤酱杭帮硬菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "11:00 - 14:00, 17:00 - 22:00",
+      "queueTip": "米其林/黑珍珠级别国宾馆餐厅，临湖位与包厢必须提前数天预订。",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 3,
+      "videos": [
+        {
+          "id": "vid-7703843105400962722",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在杭州西湖边吃地道【西湖醋鱼】别说！你还真别说！酸酸甜甜别有一番风味",
+          "douyinUrl": "https://www.douyin.com/video/7703843105400962722",
+          "stance": "must_go",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 323000,
+          "publishedAt": "2026-11-05",
+          "durationText": "06:19",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "成功替西湖醋鱼「正名」的一期，选用钱塘江源头开化草鱼毫无土腥"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "西湖醋鱼酸甜适口、龙井虾仁品质上乘"
+            },
+            "value": {
+              "score": 3,
+              "reason": "评论点明人均约500元，定位高端宴请而非日常快餐"
+            },
+            "experience": {
+              "score": 5,
+              "reason": "西湖国宾馆园林湖景环境与国字头服务水准顶级"
+            }
+          },
+          "highlightQuote": "用开化清水草鱼做的西湖醋鱼真能吃出惊喜，打破大众对西湖醋鱼的刻板印象。",
+          "warningNote": "价格门槛较高（约 ¥500/人），且不提前预订很难订到好位置。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-05",
+      "updatedAt": "2026-12-06"
+    },
+    {
+      "id": "dage-tj-jixiang",
+      "name": "吉祥餐厅(北辰佳园里店)",
+      "city": "天津",
+      "district": "北辰区",
+      "subArea": "佳园里社区",
+      "address": "天津市北辰区佳园里社区商业街与龙武道交叉口北150米",
+      "lat": 39.1896,
+      "lng": 117.1155,
+      "category": "meal",
+      "avgPrice": 45,
+      "mustOrder": [
+        "八珍豆腐",
+        "锅塌里脊",
+        "老爆三"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "10:30 - 21:30",
+      "queueTip": "藏在居民小区一楼的地道天津卫菜馆，本地人评论强烈推荐老爆三。",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 3,
+      "videos": [
+        {
+          "id": "vid-7703503188817345891",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在天津北辰区居民小区里吃地道黏糊天津菜，八珍豆腐锅塌里脊一绝！好吃到爆",
+          "douyinUrl": "https://www.douyin.com/video/7703503188817345891",
+          "stance": "must_go",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 562000,
+          "publishedAt": "2026-11-03",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "56.2万赞，居民楼下实打实的老味黏糊天津菜"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "八珍豆腐、锅塌里脊一绝，评论区天津网友集体点赞老爆三"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "社区小馆人均仅30-50元，分量实惠"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "天津北辰小区一楼宝藏菜馆，八珍豆腐和锅塌里脊黏糊浓郁巨下饭。"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-03",
+      "updatedAt": "2026-12-06"
+    }
+  ]
+}
