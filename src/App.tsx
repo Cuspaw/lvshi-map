@@ -705,6 +705,7 @@ export function App() {
       <SidebarPanel
         places={filteredPlaces}
         allPlacesCount={dataset.places.length}
+        bloggers={dataset.bloggers}
         availableCities={availableCities}
         cityCounts={cityCounts}
         availableDistricts={availableDistricts}

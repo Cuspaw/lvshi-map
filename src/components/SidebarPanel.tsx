@@ -12,6 +12,7 @@ import {
   BUSINESS_STATUS_META,
   CATEGORY_META,
   TIME_SLOT_LABELS,
+  type Blogger,
   type FilterState,
   type Place,
   type PlaceCategory,
@@ -25,6 +26,7 @@ import { AppleEmoji } from './AppleEmoji';
 interface SidebarPanelProps {
   places: Place[];
   allPlacesCount: number;
+  bloggers: Blogger[];
   availableCities: string[];
   cityCounts: Map<string, number>;
   availableDistricts: string[];
@@ -62,6 +64,7 @@ const PRICE_OPTIONS: { value: PriceTier; label: string }[] = [
 export function SidebarPanel({
   places,
   allPlacesCount,
+  bloggers,
   availableCities,
   cityCounts,
   availableDistricts,
@@ -118,6 +121,14 @@ export function SidebarPanel({
     if (!q) return list;
     return list.filter((c) => c.toLowerCase().includes(q));
   }, [availableCities, cityQuery]);
+
+  const selectedAttributedBloggers = useMemo(
+    () =>
+      bloggers.filter(
+        (b) => filters.selectedBloggerIds.includes(b.id) && b.contributor
+      ),
+    [bloggers, filters.selectedBloggerIds]
+  );
 
   const hasActiveFilters =
     filters.searchQuery !== '' ||
@@ -209,6 +220,50 @@ export function SidebarPanel({
             </button>
           </div>
         </div>
+
+        {/* Selected Blogger Contributor Attribution Banner (Scheme B) */}
+        {selectedAttributedBloggers.length > 0 && (
+          <div
+            data-testid="sidebar-contributor-banner"
+            className="rounded-xl border border-amber-400/30 bg-gradient-to-r from-amber-500/15 via-orange-500/10 to-transparent px-3 py-2 text-[11px] text-amber-100"
+          >
+            {selectedAttributedBloggers.length === 1 ? (
+              <div className="flex flex-wrap items-center gap-1.5">
+                <AppleEmoji
+                  emoji={selectedAttributedBloggers[0].avatarEmoji}
+                  size={13}
+                />
+                <span className="font-semibold text-white">
+                  {selectedAttributedBloggers[0].name}
+                </span>
+                <span className="text-zinc-400">·</span>
+                <AppleEmoji
+                  emoji={selectedAttributedBloggers[0].contributor!.emoji}
+                  size={12}
+                />
+                <span className="text-amber-200">
+                  由 {selectedAttributedBloggers[0].contributor!.name} 推荐贡献
+                </span>
+              </div>
+            ) : (
+              <div className="flex flex-wrap items-center gap-1.5">
+                {selectedAttributedBloggers.map((b) => (
+                  <span
+                    key={b.id}
+                    className="inline-flex items-center gap-1 rounded-full border border-amber-400/25 bg-black/25 px-2 py-0.5 text-[10px]"
+                  >
+                    <span>{b.name}</span>
+                    <span className="text-zinc-500">·</span>
+                    <AppleEmoji emoji={b.contributor!.emoji} size={10} />
+                    <span className="text-amber-200">
+                      {b.contributor!.name} 推荐
+                    </span>
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Search input */}
         <div className="relative">

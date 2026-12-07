@@ -400,6 +400,15 @@ export function TopBloggerBar({
                         </span>
                       )}
                     </div>
+                    {b.contributor && (
+                      <span
+                        data-testid={`grid-contributor-${b.id}`}
+                        className="mt-0.5 inline-flex max-w-full items-center gap-1 rounded-full border border-amber-400/35 bg-amber-500/15 px-2 py-0.5 text-[10px] font-medium text-amber-200"
+                      >
+                        <AppleEmoji emoji={b.contributor.emoji} size={11} />
+                        <span className="truncate">{b.contributor.name} 推荐</span>
+                      </span>
+                    )}
                   </button>
                 );
               })

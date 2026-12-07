@@ -548,6 +548,20 @@ export function PlaceDetailDrawer({
                           {video.publishedAt}
                           {sourceLabel ? ` · 来源: ${sourceLabel}` : ''}
                         </div>
+                        {blogger?.contributor && (
+                          <div
+                            data-testid={`drawer-contributor-${blogger.id}`}
+                            className="mt-1 inline-flex items-center gap-1 rounded-full border border-amber-400/30 bg-amber-500/12 px-2 py-0.5 text-[10px] font-medium text-amber-200"
+                          >
+                            <AppleEmoji
+                              emoji={blogger.contributor.emoji}
+                              size={11}
+                            />
+                            <span>
+                              由 {blogger.contributor.name} 推荐收录
+                            </span>
+                          </div>
+                        )}
                       </div>
                     </div>
 
