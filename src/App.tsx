@@ -3,9 +3,18 @@ import { AddPlaceModal, type AddModalInitialMode } from './components/AddPlaceMo
 import { DataStudioModal } from './components/DataStudioModal';
 import { MapCanvas } from './components/MapCanvas';
 import { PlaceDetailDrawer } from './components/PlaceDetailDrawer';
+import { RoutePlannerDrawer } from './components/RoutePlannerDrawer';
 import { SidebarPanel } from './components/SidebarPanel';
 import { TopBloggerBar } from './components/TopBloggerBar';
 import { CITY_PRESETS } from './data/seedData';
+import {
+  deleteCloudNote,
+  fetchCloudSnapshot,
+  getClientId,
+  isCloudSyncEnabled,
+  publishCloudNote,
+  toggleCloudVote,
+} from './services/cloudSync';
 import {
   loadDataset,
   loadNickname,
@@ -26,6 +35,14 @@ import type {
   VisitStatus,
 } from './types';
 import { computePlaceSummary } from './utils/ratings';
+import {
+  buildDayPlan,
+  generateCityRoutePlan,
+  type RouteDayPlan,
+  type RouteDaysOption,
+  type RoutePartyOption,
+  type RouteSourceMode,
+} from './utils/routePlanner';
 
 const INITIAL_FILTERS: FilterState = {
   searchQuery: '',
@@ -77,6 +94,16 @@ export function App() {
   const [topBarHeight, setTopBarHeight] = useState(38);
   const toastTimerRef = useRef<number | null>(null);
 
+  // Route planner state (A+B multi-day city itinerary)
+  const [isRoutePlannerOpen, setIsRoutePlannerOpen] = useState(false);
+  const [routeCity, setRouteCity] = useState('上海');
+  const [routeDays, setRouteDays] = useState<RouteDaysOption>(1);
+  const [routeParty, setRouteParty] = useState<RoutePartyOption>('any');
+  const [routeSourceMode, setRouteSourceMode] =
+    useState<RouteSourceMode>('city_top');
+  const [routeDayPlans, setRouteDayPlans] = useState<RouteDayPlan[]>([]);
+  const [activeRouteDayIndex, setActiveRouteDayIndex] = useState(1);
+
   const showToast = useCallback((msg: string) => {
     setToast(msg);
     if (toastTimerRef.current) {
@@ -98,6 +125,44 @@ export function App() {
   useEffect(() => {
     saveTileProvider(tileProvider);
   }, [tileProvider]);
+
+  // Pull shared cloud notes & votes when Supabase is configured
+  useEffect(() => {
+    if (!isCloudSyncEnabled()) return;
+    let cancelled = false;
+    fetchCloudSnapshot()
+      .then((snap) => {
+        if (cancelled) return;
+        setDataset((prev) => ({
+          ...prev,
+          places: prev.places.map((p) => {
+            const cloudNotes = snap.notesByPlace.get(p.id) ?? [];
+            const cloudVote = snap.votesByPlace.get(p.id);
+            const cloudIds = new Set(cloudNotes.map((n) => n.id));
+            const mergedNotes = [
+              ...cloudNotes,
+              ...p.notes.filter((n) => !cloudIds.has(n.id)),
+            ];
+            return {
+              ...p,
+              notes: mergedNotes,
+              ...(cloudVote
+                ? {
+                    friendVotes: Math.max(cloudVote.count, cloudVote.votedByMe ? 1 : 0),
+                    votedByMe: cloudVote.votedByMe,
+                  }
+                : {}),
+            };
+          }),
+        }));
+      })
+      .catch(() => {
+        // Keep cached local dataset silently if offline
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const bloggerMap = useMemo(
     () => new Map(dataset.bloggers.map((b) => [b.id, b])),
@@ -298,6 +363,7 @@ export function App() {
   const handleSelectPlace = useCallback(
     (placeId: string) => {
       setSelectedPlaceId(placeId);
+      setIsRoutePlannerOpen(false);
       if (typeof window !== 'undefined' && window.innerWidth < 768) {
         setIsSidebarOpen(false);
       }
@@ -308,6 +374,75 @@ export function App() {
     },
     [dataset.places, triggerFlyTo]
   );
+
+  const routeEligibleCities = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const p of dataset.places) {
+      if (!p.city || p.businessStatus === 'closed') continue;
+      if (computePlaceSummary(p).isAvoid) continue;
+      counts.set(p.city, (counts.get(p.city) ?? 0) + 1);
+    }
+    return availableCities.filter((c) => c !== '全部' && (counts.get(c) ?? 0) >= 2);
+  }, [dataset.places, availableCities]);
+
+  const rebuildRoutePlan = useCallback(
+    (
+      targetCity: string,
+      days: RouteDaysOption,
+      party: RoutePartyOption,
+      mode: RouteSourceMode
+    ) => {
+      const filteredIds = new Set(filteredPlaces.map((p) => p.id));
+      const plan = generateCityRoutePlan(dataset.places, {
+        city: targetCity,
+        days,
+        party,
+        sourceMode: mode,
+        filteredPlaceIds: filteredIds,
+      });
+      setRouteDayPlans(plan);
+      setActiveRouteDayIndex(1);
+    },
+    [dataset.places, filteredPlaces]
+  );
+
+  const handleOpenRoutePlanner = useCallback(() => {
+    const fallbackCity = routeEligibleCities[0] ?? '上海';
+    const nextCity =
+      filters.city !== '全部' && routeEligibleCities.includes(filters.city)
+        ? filters.city
+        : routeEligibleCities.includes(routeCity)
+          ? routeCity
+          : fallbackCity;
+    setRouteCity(nextCity);
+    rebuildRoutePlan(nextCity, routeDays, routeParty, routeSourceMode);
+    setSelectedPlaceId(null);
+    if (typeof window !== 'undefined' && window.innerWidth < 768) {
+      setIsSidebarOpen(false);
+    }
+    setIsRoutePlannerOpen(true);
+  }, [
+    filters.city,
+    routeCity,
+    routeDays,
+    routeEligibleCities,
+    routeParty,
+    routeSourceMode,
+    rebuildRoutePlan,
+  ]);
+
+  const activeRouteStops = useMemo(() => {
+    if (!isRoutePlannerOpen) return [];
+    const activeDay =
+      routeDayPlans.find((d) => d.dayIndex === activeRouteDayIndex) ??
+      routeDayPlans[0];
+    if (!activeDay) return [];
+    return activeDay.stops.map((s) => ({
+      place: s.place,
+      order: s.order,
+      color: activeDay.color,
+    }));
+  }, [isRoutePlannerOpen, routeDayPlans, activeRouteDayIndex]);
 
   const handleUpdateStatus = (placeId: string, status: VisitStatus) => {
     const today = new Date().toISOString().slice(0, 10);
@@ -327,6 +462,8 @@ export function App() {
   };
 
   const handleToggleVote = (placeId: string) => {
+    const target = dataset.places.find((p) => p.id === placeId);
+    const nextVoted = !(target?.votedByMe ?? false);
     setDataset((prev) => ({
       ...prev,
       places: prev.places.map((p) => {
@@ -339,6 +476,11 @@ export function App() {
         };
       }),
     }));
+    if (isCloudSyncEnabled()) {
+      toggleCloudVote(placeId, nextVoted).catch(() => {
+        showToast('投票云端同步失败，已暂存本机');
+      });
+    }
   };
 
   const handleUpdateVideoRatings = (
@@ -368,28 +510,35 @@ export function App() {
     payload: { authorName: string; content: string; tags: string[] }
   ) => {
     const today = new Date().toISOString().slice(0, 10);
+    const newNote = {
+      id: `note-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+      authorName: payload.authorName,
+      content: payload.content,
+      tags: payload.tags,
+      createdAt: today,
+      clientId: getClientId(),
+      isCloud: isCloudSyncEnabled(),
+    };
     setDataset((prev) => ({
       ...prev,
       places: prev.places.map((p) =>
         p.id === placeId
           ? {
               ...p,
-              notes: [
-                {
-                  id: `note-${Date.now()}`,
-                  authorName: payload.authorName,
-                  content: payload.content,
-                  tags: payload.tags,
-                  createdAt: today,
-                },
-                ...p.notes,
-              ],
+              notes: [newNote, ...p.notes],
               updatedAt: today,
             }
           : p
       ),
     }));
-    showToast('已发布旅伴记录');
+    if (isCloudSyncEnabled()) {
+      showToast('已发布并同步到云端 ☁️');
+      publishCloudNote(placeId, newNote).catch(() => {
+        showToast('云端发布失败，已保存在本机');
+      });
+    } else {
+      showToast('已发布旅伴记录（本机存储）');
+    }
   };
 
   const handleDeleteNote = (placeId: string, noteId: string) => {
@@ -401,6 +550,9 @@ export function App() {
           : p
       ),
     }));
+    if (isCloudSyncEnabled()) {
+      deleteCloudNote(noteId).catch(() => {});
+    }
   };
 
   const handleSaveNewPlace = (place: Place) => {
@@ -515,6 +667,8 @@ export function App() {
         }
         flyTarget={flyTarget}
         isPickingLocation={isPickingLocation}
+        activeRouteStops={activeRouteStops}
+        isRoutePlannerOpen={isRoutePlannerOpen}
         onSelectPlace={handleSelectPlace}
         onPickLocation={(lat, lng) => {
           setPickedCoords({ lat, lng });
@@ -533,6 +687,13 @@ export function App() {
             showAvoidOnMap: !prev.showAvoidOnMap,
           }))
         }
+        onOpenRoutePlanner={() => {
+          if (isRoutePlannerOpen) {
+            setIsRoutePlannerOpen(false);
+          } else {
+            handleOpenRoutePlanner();
+          }
+        }}
         onOpenAddModal={() => {
           setAddModalMode({ kind: 'new_place' });
           setIsAddModalOpen(true);
@@ -555,6 +716,7 @@ export function App() {
             const next = !prev;
             if (next && typeof window !== 'undefined' && window.innerWidth < 768) {
               setSelectedPlaceId(null);
+              setIsRoutePlannerOpen(false);
             }
             return next;
           })
@@ -568,8 +730,132 @@ export function App() {
           const allPreset = CITY_PRESETS[0];
           triggerFlyTo(allPreset.lat, allPreset.lng, allPreset.zoom);
         }}
+        onOpenRoutePlanner={handleOpenRoutePlanner}
         onSelectPlace={handleSelectPlace}
         onHoverPlace={setHoveredPlaceId}
+      />
+
+      <RoutePlannerDrawer
+        isOpen={isRoutePlannerOpen}
+        city={routeCity}
+        availableCities={routeEligibleCities}
+        allPlaces={dataset.places}
+        days={routeDays}
+        party={routeParty}
+        sourceMode={routeSourceMode}
+        dayPlans={routeDayPlans}
+        activeDayIndex={activeRouteDayIndex}
+        topOffset={topBarHeight + 24}
+        onChangeCity={(nextCity) => {
+          setRouteCity(nextCity);
+          rebuildRoutePlan(nextCity, routeDays, routeParty, routeSourceMode);
+        }}
+        onChangeDays={(nextDays) => {
+          setRouteDays(nextDays);
+          rebuildRoutePlan(routeCity, nextDays, routeParty, routeSourceMode);
+        }}
+        onChangeParty={(nextParty) => {
+          setRouteParty(nextParty);
+          rebuildRoutePlan(routeCity, routeDays, nextParty, routeSourceMode);
+        }}
+        onChangeSourceMode={(nextMode) => {
+          setRouteSourceMode(nextMode);
+          rebuildRoutePlan(routeCity, routeDays, routeParty, nextMode);
+        }}
+        onSelectDay={setActiveRouteDayIndex}
+        onRegenerate={() =>
+          rebuildRoutePlan(routeCity, routeDays, routeParty, routeSourceMode)
+        }
+        onReoptimizeActiveDay={() => {
+          setRouteDayPlans((prev) =>
+            prev.map((d) =>
+              d.dayIndex === activeRouteDayIndex
+                ? buildDayPlan(
+                    d.dayIndex,
+                    d.stops.map((s) => s.place),
+                    routeParty,
+                    routeDays,
+                    true
+                  )
+                : d
+            )
+          );
+          showToast('已按当前选中店铺重新排列最顺路顺序');
+        }}
+        onMoveStop={(dayIndex, stopIdx, dir) => {
+          setRouteDayPlans((prev) =>
+            prev.map((d) => {
+              if (d.dayIndex !== dayIndex) return d;
+              const arr = d.stops.map((s) => s.place);
+              const nextIdx = stopIdx + dir;
+              if (nextIdx < 0 || nextIdx >= arr.length) return d;
+              [arr[stopIdx], arr[nextIdx]] = [arr[nextIdx], arr[stopIdx]];
+              return buildDayPlan(d.dayIndex, arr, routeParty, routeDays, false);
+            })
+          );
+        }}
+        onRemoveStop={(dayIndex, placeId) => {
+          setRouteDayPlans((prev) =>
+            prev.map((d) => {
+              if (d.dayIndex !== dayIndex) return d;
+              const arr = d.stops
+                .map((s) => s.place)
+                .filter((p) => p.id !== placeId);
+              return buildDayPlan(d.dayIndex, arr, routeParty, routeDays, false);
+            })
+          );
+        }}
+        onSwapStop={(dayIndex, placeId) => {
+          const used = new Set<string>();
+          for (const d of routeDayPlans) {
+            for (const s of d.stops) used.add(s.place.id);
+          }
+          const replacement = dataset.places.find(
+            (p) =>
+              p.city === routeCity &&
+              !used.has(p.id) &&
+              p.businessStatus !== 'closed' &&
+              !computePlaceSummary(p).isAvoid
+          );
+          if (!replacement) {
+            showToast(`${routeCity} 暂无更多未排期店铺可替换`);
+            return;
+          }
+          setRouteDayPlans((prev) =>
+            prev.map((d) => {
+              if (d.dayIndex !== dayIndex) return d;
+              const arr = d.stops.map((s) =>
+                s.place.id === placeId ? replacement : s.place
+              );
+              return buildDayPlan(d.dayIndex, arr, routeParty, routeDays, false);
+            })
+          );
+          showToast(`已替换为「${replacement.name}」`);
+        }}
+        onAddPlaceToDay={(dayIndex, placeId) => {
+          const found = dataset.places.find((p) => p.id === placeId);
+          if (!found) return;
+          setRouteDayPlans((prev) => {
+            if (prev.length === 0) {
+              return [buildDayPlan(1, [found], routeParty, routeDays, true)];
+            }
+            return prev.map((d) =>
+              d.dayIndex === dayIndex
+                ? buildDayPlan(
+                    d.dayIndex,
+                    [...d.stops.map((s) => s.place), found],
+                    routeParty,
+                    routeDays,
+                    false
+                  )
+                : d
+            );
+          });
+          showToast(`已将「${found.name}」加入第 ${dayIndex} 天`);
+        }}
+        onSelectPlace={handleSelectPlace}
+        onCopyShareText={handleCopyAddress}
+        onClose={() => setIsRoutePlannerOpen(false)}
       />
 
       {selectedPlace && (

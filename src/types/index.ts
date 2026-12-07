@@ -87,6 +87,8 @@ export interface FriendNote {
   rating?: number;
   tags: string[];
   createdAt: string;
+  clientId?: string;
+  isCloud?: boolean;
 }
 
 export interface Place {

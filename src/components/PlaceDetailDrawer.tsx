@@ -32,6 +32,7 @@ import {
   type VisitStatus,
 } from '../types';
 import { getAmapNavUrl, getGoogleMapsNavUrl } from '../utils/coordTransform';
+import { isCloudSyncEnabled } from '../services/cloudSync';
 import { computePlaceSummary } from '../utils/ratings';
 import { AppleEmoji } from './AppleEmoji';
 import { StarRatingRow } from './StarRatingRow';
@@ -605,8 +606,19 @@ export function PlaceDetailDrawer({
 
         {/* Personal & Friend Notes */}
         <section className="space-y-3 pt-2 border-t border-white/8">
-          <div className="text-xs font-semibold text-zinc-200">
-            个人与旅伴笔记 ({place.notes.length})
+          <div className="flex items-center justify-between gap-2">
+            <div className="text-xs font-semibold text-zinc-200">
+              个人与旅伴笔记 ({place.notes.length})
+            </div>
+            <span
+              className={`rounded-full border px-2 py-0.5 text-[10px] ${
+                isCloudSyncEnabled()
+                  ? 'border-emerald-400/35 bg-emerald-500/12 text-emerald-300'
+                  : 'border-white/10 bg-white/5 text-zinc-400'
+              }`}
+            >
+              {isCloudSyncEnabled() ? '☁️ 云端全员共享' : '📱 仅本机（接云端后共享）'}
+            </span>
           </div>
 
           <form

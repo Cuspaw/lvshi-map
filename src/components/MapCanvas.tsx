@@ -11,6 +11,12 @@ import { fromMapCoords, toMapCoords } from '../utils/coordTransform';
 import { computePlaceSummary } from '../utils/ratings';
 import { AppleEmoji } from './AppleEmoji';
 
+export interface ActiveRouteStopPin {
+  place: Place;
+  order: number;
+  color: string;
+}
+
 interface MapCanvasProps {
   places: Place[];
   allPlacesCount: number;
@@ -23,11 +29,14 @@ interface MapCanvasProps {
   topLeftSlot?: ReactNode;
   flyTarget: { lat: number; lng: number; zoom: number; seq: number } | null;
   isPickingLocation: boolean;
+  activeRouteStops?: ActiveRouteStopPin[];
+  isRoutePlannerOpen?: boolean;
   onSelectPlace: (placeId: string) => void;
   onPickLocation: (wgsLat: number, wgsLng: number) => void;
   onCancelPickLocation: () => void;
   onChangeTileProvider: (provider: MapTileProvider) => void;
   onToggleShowAvoid: () => void;
+  onOpenRoutePlanner?: () => void;
   onOpenAddModal: () => void;
   onOpenDataModal: () => void;
   onTopBarHeightChange?: (height: number) => void;
@@ -185,11 +194,14 @@ export function MapCanvas({
   topLeftSlot,
   flyTarget,
   isPickingLocation,
+  activeRouteStops = [],
+  isRoutePlannerOpen = false,
   onSelectPlace,
   onPickLocation,
   onCancelPickLocation,
   onChangeTileProvider,
   onToggleShowAvoid,
+  onOpenRoutePlanner,
   onOpenAddModal,
   onOpenDataModal,
   onTopBarHeightChange,
@@ -199,6 +211,7 @@ export function MapCanvas({
   const mapRef = useRef<L.Map | null>(null);
   const tileLayerRef = useRef<L.TileLayer | null>(null);
   const clusterGroupRef = useRef<L.LayerGroup | null>(null);
+  const routeLayerRef = useRef<L.LayerGroup | null>(null);
   const markersMapRef = useRef<Map<string, L.Marker>>(new Map());
 
   const pickingRef = useRef(isPickingLocation);
@@ -278,14 +291,18 @@ export function MapCanvas({
       }
     });
 
+    const routeLayer = L.layerGroup().addTo(map);
+
     mapRef.current = map;
     clusterGroupRef.current = clusterGroup;
+    routeLayerRef.current = routeLayer;
 
     return () => {
       map.remove();
       mapRef.current = null;
       tileLayerRef.current = null;
       clusterGroupRef.current = null;
+      routeLayerRef.current = null;
     };
   }, []);
 
@@ -385,6 +402,58 @@ export function MapCanvas({
     });
   }, [flyTarget, tileProvider]);
 
+  // Render active route polyline & numbered stop pins
+  useEffect(() => {
+    const map = mapRef.current;
+    const routeLayer = routeLayerRef.current;
+    if (!map || !routeLayer) return;
+
+    routeLayer.clearLayers();
+    if (activeRouteStops.length === 0) return;
+
+    const coords = activeRouteStops.map((s) =>
+      toMapCoords(s.place.lat, s.place.lng, tileProvider)
+    );
+    const lineColor = activeRouteStops[0]?.color ?? '#FF9F0A';
+
+    if (coords.length >= 2) {
+      L.polyline(coords, {
+        color: lineColor,
+        weight: 3.5,
+        opacity: 0.9,
+        dashArray: '8, 7',
+      }).addTo(routeLayer);
+    }
+
+    activeRouteStops.forEach((s, idx) => {
+      const [lat, lng] = coords[idx];
+      const icon = L.divIcon({
+        className: 'doumap-div-icon',
+        html: `<div style="transform:translate(-50%,-155%);width:24px;height:24px;border-radius:9999px;background:${s.color};color:#141518;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #FFFFFF;box-shadow:0 4px 12px rgba(0,0,0,0.65);">${s.order}</div>`,
+        iconSize: [0, 0],
+        iconAnchor: [0, 0],
+      });
+      const badgeMarker = L.marker([lat, lng], {
+        icon,
+        zIndexOffset: 1200 + s.order,
+      });
+      badgeMarker.on('click', () => {
+        onSelectRef.current(s.place.id);
+      });
+      badgeMarker.addTo(routeLayer);
+    });
+
+    if (coords.length >= 2) {
+      map.fitBounds(L.latLngBounds(coords), {
+        paddingTopLeft: [isSidebarOpen && window.innerWidth >= 768 ? 390 : 40, 95],
+        paddingBottomRight: [window.innerWidth >= 768 ? 470 : 40, 95],
+        maxZoom: 14,
+      });
+    } else if (coords.length === 1) {
+      map.flyTo(coords[0], 14, { duration: 0.65 });
+    }
+  }, [activeRouteStops, tileProvider, isSidebarOpen]);
+
   return (
     <div className="relative h-full w-full select-none">
       <div ref={containerRef} className="h-full w-full z-0" />
@@ -454,6 +523,24 @@ export function MapCanvas({
               );
             })}
           </div>
+
+          {/* Route planner trigger */}
+          {onOpenRoutePlanner && (
+            <button
+              type="button"
+              data-testid="open-route-planner-btn"
+              onClick={onOpenRoutePlanner}
+              title="按城市规划多日旅食路线"
+              className={`apple-glass flex items-center gap-1 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+                isRoutePlannerOpen
+                  ? 'border-amber-400/55 bg-amber-500/20 text-amber-200'
+                  : 'border-transparent text-zinc-200 hover:bg-white/10'
+              }`}
+            >
+              <AppleEmoji emoji="🗺️" size={13} />
+              <span>路线</span>
+            </button>
+          )}
 
           {/* Import / Share */}
           <button

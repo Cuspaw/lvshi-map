@@ -20,6 +20,7 @@ function renderBloggerAvatar(
   b: Blogger,
   sizeClass: string,
   emojiSize: number,
+  badgeClass: string,
   badgeSize: number
 ) {
   return (
@@ -31,7 +32,7 @@ function renderBloggerAvatar(
       {b.contributor && (
         <span
           title={`由 ${b.contributor.name} 推荐贡献`}
-          className="absolute -bottom-0.5 -right-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border border-white/25 bg-zinc-950/90 shadow-sm"
+          className={`absolute -bottom-0.5 -right-0.5 flex items-center justify-center rounded-full border border-white/25 bg-zinc-950/90 shadow-sm ${badgeClass}`}
         >
           <AppleEmoji emoji={b.contributor.emoji} size={badgeSize} />
         </span>
@@ -96,7 +97,6 @@ export function TopBloggerBar({
     return map;
   }, [bloggers, allPlaces]);
 
-  // Promote active selected blogger(s) so selected blogger is always visible inline on desktop
   const inlineDesktopBloggers = useMemo(() => {
     const selectedSet = new Set(selectedBloggerIds);
     const ordered = [
@@ -106,12 +106,7 @@ export function TopBloggerBar({
     return ordered.slice(0, MAX_INLINE_DESKTOP);
   }, [bloggers, selectedBloggerIds]);
 
-  const activeSingleMobileBlogger =
-    selectedBloggerIds.length === 1 && visitStatus !== 'consensus'
-      ? bloggers.find((b) => b.id === selectedBloggerIds[0])
-      : undefined;
-
-  const filteredDropdownBloggers = useMemo(() => {
+  const filteredGridBloggers = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return bloggers;
     return bloggers.filter((b) =>
@@ -171,162 +166,143 @@ export function TopBloggerBar({
     }
   };
 
-  const dropdownButtonLabel =
-    selectedBloggerIds.length > 1
-      ? `已选 ${selectedBloggerIds.length} 位`
-      : `选博主 (${bloggers.length})`;
+  const renderInlinePill = (b: Blogger) => {
+    const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
+    const selected = selectedBloggerIds.includes(b.id);
+    const contribTip = b.contributor
+      ? ` · 贡献者：${b.contributor.name}`
+      : '';
+    return (
+      <button
+        key={b.id}
+        type="button"
+        onClick={() => handleClickBlogger(b.id)}
+        title={`${b.name} (${b.handle}) · 收录 ${stats.total} 家${stats.avoid > 0 ? ` · 避雷 ${stats.avoid}` : ''}${contribTip}`}
+        style={
+          selected
+            ? {
+                borderColor: `${b.avatarColor}88`,
+                backgroundColor: `${b.avatarColor}22`,
+              }
+            : undefined
+        }
+        className={`shrink-0 flex items-center gap-1 rounded-full border px-1.5 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+          selected
+            ? 'text-white shadow-sm'
+            : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
+        }`}
+      >
+        {renderBloggerAvatar(b, 'h-4 w-4', 12, 'h-3 w-3', 8)}
+        <span className="max-w-[64px] truncate">{b.name}</span>
+        <span
+          className={`tabular-nums text-[10px] ${
+            selected ? 'text-zinc-200' : 'text-zinc-500'
+          }`}
+        >
+          {stats.total}
+        </span>
+      </button>
+    );
+  };
 
   return (
     <div ref={barRef} className="pointer-events-auto relative max-w-full">
       <div
         data-testid="top-blogger-bar"
-        className="apple-glass no-scrollbar flex flex-nowrap items-center gap-0.5 overflow-x-auto md:overflow-visible max-w-full rounded-full px-1.5 py-1 shadow-xl"
+        className="apple-glass flex items-center gap-1 max-w-full rounded-full px-1.5 py-1 shadow-xl"
       >
-        {/* All Bloggers */}
-        <button
-          type="button"
-          onClick={handleSelectAll}
-          className={`shrink-0 flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-            isAllMode
-              ? 'bg-white text-zinc-950 shadow-sm font-semibold'
-              : 'text-zinc-300 hover:bg-white/10 hover:text-white'
-          }`}
-        >
-          <AppleEmoji emoji="🌍" size={14} />
-          <span>全部</span>
-          <span
-            className={`tabular-nums text-[10px] ${
-              isAllMode ? 'text-zinc-600' : 'text-zinc-500'
+        {/* Scrollable Quick Blogger Strip */}
+        <div className="no-scrollbar flex flex-nowrap items-center gap-0.5 overflow-x-auto min-w-0">
+          <button
+            type="button"
+            onClick={handleSelectAll}
+            className={`shrink-0 flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+              isAllMode
+                ? 'bg-white text-zinc-950 shadow-sm font-semibold'
+                : 'text-zinc-300 hover:bg-white/10 hover:text-white'
             }`}
           >
-            {allPlaces.length}
-          </span>
-        </button>
+            <AppleEmoji emoji="🌍" size={14} />
+            <span>全部</span>
+            <span
+              className={`tabular-nums text-[10px] ${
+                isAllMode ? 'text-zinc-600' : 'text-zinc-500'
+              }`}
+            >
+              {allPlaces.length}
+            </span>
+          </button>
 
-        {/* Desktop quick inline pills (top 3, promoting selected) */}
-        <div className="hidden md:flex items-center gap-0.5">
-          {inlineDesktopBloggers.map((b) => {
-            const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
-            const selected = selectedBloggerIds.includes(b.id);
-            const contribTip = b.contributor
-              ? ` · 贡献者：${b.contributor.name}`
-              : '';
-            return (
-              <button
-                key={b.id}
-                type="button"
-                onClick={() => handleClickBlogger(b.id)}
-                title={`${b.name} (${b.handle}) · 收录 ${stats.total} 家${stats.avoid > 0 ? ` · 避雷 ${stats.avoid}` : ''}${contribTip}`}
-                style={
-                  selected
-                    ? {
-                        borderColor: `${b.avatarColor}88`,
-                        backgroundColor: `${b.avatarColor}22`,
-                      }
-                    : undefined
-                }
-                className={`shrink-0 flex items-center gap-1 rounded-full border px-1.5 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-                  selected
-                    ? 'text-white shadow-sm'
-                    : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
-                }`}
-              >
-                {renderBloggerAvatar(b, 'h-4 w-4', 12, 9)}
-                <span className="max-w-[66px] truncate">{b.name}</span>
-                <span
-                  className={`tabular-nums text-[10px] ${
-                    selected ? 'text-zinc-200' : 'text-zinc-500'
-                  }`}
-                >
-                  {stats.total}
-                </span>
-              </button>
-            );
-          })}
+          {/* Desktop: top 4 quick inline pills */}
+          <div className="hidden md:flex items-center gap-0.5">
+            {inlineDesktopBloggers.map(renderInlinePill)}
+          </div>
+
+          {/* Mobile: all bloggers horizontally swipeable */}
+          <div className="flex md:hidden items-center gap-0.5">
+            {bloggers.map(renderInlinePill)}
+          </div>
         </div>
 
-        {/* Mobile active selected blogger pill when selected */}
-        {activeSingleMobileBlogger && (
+        {/* Pinned Triangle Expand + Consensus + Manager */}
+        <div className="shrink-0 flex items-center gap-1 pl-0.5">
           <button
             type="button"
-            onClick={() => handleClickBlogger(activeSingleMobileBlogger.id)}
-            title={`${activeSingleMobileBlogger.name}${activeSingleMobileBlogger.contributor ? ` · 贡献者：${activeSingleMobileBlogger.contributor.name}` : ''}`}
-            style={{
-              borderColor: `${activeSingleMobileBlogger.avatarColor}88`,
-              backgroundColor: `${activeSingleMobileBlogger.avatarColor}22`,
-            }}
-            className="md:hidden shrink-0 flex items-center gap-1 rounded-full border px-1.5 py-1 text-[11px] font-medium text-white shadow-sm transition cursor-pointer whitespace-nowrap"
-          >
-            {renderBloggerAvatar(activeSingleMobileBlogger, 'h-4 w-4', 12, 9)}
-            <span className="max-w-[68px] truncate">
-              {activeSingleMobileBlogger.name}
-            </span>
-            <span className="tabular-nums text-[10px] text-zinc-200">
-              {bloggerStats.get(activeSingleMobileBlogger.id)?.total ?? 0}
-            </span>
-          </button>
-        )}
-
-        {/* Expandable Blogger Dropdown Trigger */}
-        <button
-          type="button"
-          data-testid="blogger-dropdown-trigger"
-          onClick={() => setDropdownOpen((v) => !v)}
-          title="展开查看全部已收录博主或切换多选"
-          className={`shrink-0 flex items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-            dropdownOpen || selectedBloggerIds.length > 1
-              ? 'border-amber-400/50 bg-amber-500/20 text-amber-200'
-              : 'border-white/10 bg-white/8 text-zinc-200 hover:bg-white/14'
-          }`}
-        >
-          <span>{dropdownButtonLabel}</span>
-          <ChevronDown
-            className={`h-3 w-3 transition-transform ${
-              dropdownOpen ? 'rotate-180' : ''
+            data-testid="blogger-dropdown-trigger"
+            onClick={() => setDropdownOpen((v) => !v)}
+            aria-label="展开全部博主网格"
+            title={`展开全部 ${bloggers.length} 位博主网格（支持搜索 / 多选）`}
+            className={`flex h-6 w-6 items-center justify-center rounded-full border transition cursor-pointer ${
+              dropdownOpen || selectedBloggerIds.length > 1
+                ? 'border-amber-400/50 bg-amber-500/20 text-amber-200'
+                : 'border-white/10 bg-white/10 text-zinc-200 hover:bg-white/18'
             }`}
-          />
-        </button>
+          >
+            <ChevronDown
+              className={`h-3.5 w-3.5 transition-transform ${
+                dropdownOpen ? 'rotate-180' : ''
+              }`}
+            />
+          </button>
 
-        {/* Divider */}
-        <span className="shrink-0 h-3.5 w-px bg-white/12 hidden sm:inline-block" />
+          <span className="h-3.5 w-px bg-white/12" />
 
-        {/* Cross-blogger merged overlap shortcut */}
-        {mergedCount > 0 && (
+          {mergedCount > 0 && (
+            <button
+              type="button"
+              onClick={handleToggleConsensus}
+              title="查看被多位博主共同探访或存在评价碰撞的门店"
+              className={`shrink-0 flex items-center gap-1 rounded-full border px-1.5 sm:px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+                visitStatus === 'consensus'
+                  ? 'border-amber-400/50 bg-amber-500/22 text-amber-200 shadow-sm'
+                  : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
+              }`}
+            >
+              <AppleEmoji emoji="🏆" size={13} />
+              <span className="hidden sm:inline">重合</span>
+              <span className="tabular-nums text-[10px] opacity-80">
+                {mergedCount}
+              </span>
+            </button>
+          )}
+
           <button
             type="button"
-            onClick={handleToggleConsensus}
-            title="查看被多位博主共同探访或存在评价碰撞的门店"
-            className={`shrink-0 flex items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-              visitStatus === 'consensus'
-                ? 'border-amber-400/50 bg-amber-500/22 text-amber-200 shadow-sm'
-                : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
-            }`}
+            onClick={onOpenBloggerManager}
+            title="管理博主或编辑贡献者小角标"
+            className="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-white/6 hover:bg-white/14 transition cursor-pointer"
+            aria-label="管理博主或编辑贡献者小角标"
           >
-            <AppleEmoji emoji="🏆" size={13} />
-            <span>重合</span>
-            <span className="tabular-nums text-[10px] opacity-80">
-              {mergedCount}
-            </span>
+            <AppleEmoji emoji="⚙️" size={13} />
           </button>
-        )}
-
-        {/* Blogger manager trigger */}
-        <button
-          type="button"
-          onClick={onOpenBloggerManager}
-          title="管理博主或编辑贡献者小角标"
-          className="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-white/6 hover:bg-white/14 transition cursor-pointer"
-          aria-label="管理博主或编辑贡献者小角标"
-        >
-          <AppleEmoji emoji="⚙️" size={13} />
-        </button>
+        </div>
       </div>
 
-      {/* Expandable All-Bloggers Dropdown Panel */}
+      {/* Expandable Responsive Grid Panel (2-col mobile / 3-col desktop) */}
       {dropdownOpen && (
         <div
           data-testid="blogger-dropdown-panel"
-          className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-[min(92vw,420px)] rounded-2xl p-3 shadow-2xl space-y-2.5"
+          className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-[min(calc(100vw-24px),480px)] rounded-2xl p-3 shadow-2xl space-y-2.5"
         >
           <div className="flex items-center gap-2">
             <div className="relative flex-1">
@@ -375,13 +351,13 @@ export function TopBloggerBar({
             </button>
           </div>
 
-          <div className="thin-scroll max-h-[55vh] overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-1.5 pr-0.5">
-            {filteredDropdownBloggers.length === 0 ? (
-              <div className="sm:col-span-2 py-5 text-center text-xs text-zinc-500">
+          <div className="thin-scroll max-h-[58vh] overflow-y-auto grid grid-cols-2 sm:grid-cols-3 gap-2 pr-0.5">
+            {filteredGridBloggers.length === 0 ? (
+              <div className="col-span-2 sm:col-span-3 py-6 text-center text-xs text-zinc-500">
                 未找到匹配的博主
               </div>
             ) : (
-              filteredDropdownBloggers.map((b) => {
+              filteredGridBloggers.map((b) => {
                 const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
                 const selected = selectedBloggerIds.includes(b.id);
                 const contribTip = b.contributor
@@ -396,42 +372,32 @@ export function TopBloggerBar({
                     style={
                       selected
                         ? {
-                            borderColor: `${b.avatarColor}88`,
+                            borderColor: `${b.avatarColor}99`,
                             backgroundColor: `${b.avatarColor}22`,
                           }
                         : undefined
                     }
-                    className={`flex items-center justify-between gap-2 rounded-xl border px-2.5 py-2 text-left transition cursor-pointer ${
+                    className={`relative flex flex-col items-center justify-center gap-1.5 rounded-2xl border p-3 text-center transition cursor-pointer ${
                       selected
                         ? 'text-white shadow-sm'
                         : 'border-white/8 bg-white/[0.04] text-zinc-200 hover:bg-white/10'
                     }`}
                   >
-                    <div className="flex items-center gap-2 min-w-0">
-                      {renderBloggerAvatar(b, 'h-7 w-7', 15, 10)}
-                      <div className="min-w-0">
-                        <div className="flex items-center gap-1">
-                          <span className="text-xs font-medium truncate">
-                            {b.name}
-                          </span>
-                          {selected && (
-                            <Check className="h-3 w-3 shrink-0 text-amber-400" />
-                          )}
-                        </div>
-                        <div className="text-[10px] text-zinc-400 truncate">
-                          {b.specialty}
-                        </div>
-                      </div>
+                    {selected && (
+                      <Check className="absolute top-2 right-2 h-3.5 w-3.5 text-amber-400" />
+                    )}
+                    {renderBloggerAvatar(b, 'h-10 w-10', 20, 'h-4 w-4', 10)}
+                    <div className="w-full truncate text-xs font-semibold">
+                      {b.name}
                     </div>
-
-                    <div className="shrink-0 text-right">
-                      <div className="text-[11px] font-medium tabular-nums text-zinc-200">
+                    <div className="flex items-center justify-center gap-1.5 text-[10px]">
+                      <span className="tabular-nums text-zinc-300">
                         {stats.total} 家
-                      </div>
+                      </span>
                       {stats.avoid > 0 && (
-                        <div className="text-[10px] tabular-nums text-red-300/90">
+                        <span className="rounded-full bg-red-500/15 px-1.5 py-0.5 text-red-300 tabular-nums">
                           避雷 {stats.avoid}
-                        </div>
+                        </span>
                       )}
                     </div>
                   </button>

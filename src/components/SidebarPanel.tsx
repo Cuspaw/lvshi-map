@@ -35,6 +35,7 @@ interface SidebarPanelProps {
   onChangeFilters: (patch: Partial<FilterState>) => void;
   onSelectCity: (city: string) => void;
   onResetFilters: () => void;
+  onOpenRoutePlanner?: () => void;
   onSelectPlace: (placeId: string) => void;
   onHoverPlace: (placeId: string | null) => void;
 }
@@ -71,6 +72,7 @@ export function SidebarPanel({
   onChangeFilters,
   onSelectCity,
   onResetFilters,
+  onOpenRoutePlanner,
   onSelectPlace,
   onHoverPlace,
 }: SidebarPanelProps) {
@@ -277,6 +279,21 @@ export function SidebarPanel({
                 }`}
               />
             </button>
+
+            {onOpenRoutePlanner && (
+              <button
+                type="button"
+                onClick={() => {
+                  setCityPickerOpen(false);
+                  onOpenRoutePlanner();
+                }}
+                title="规划当前城市的旅食打卡路线"
+                className="shrink-0 inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-amber-500/12 px-2.5 py-1 text-[11px] font-medium text-amber-200 hover:bg-amber-500/22 transition cursor-pointer"
+              >
+                <AppleEmoji emoji="🧭" size={11} />
+                <span>排路线</span>
+              </button>
+            )}
 
             {cityPickerOpen && (
               <div className="apple-glass absolute top-full left-0 right-0 mt-2 z-[1250] rounded-2xl border border-white/12 p-2.5 shadow-2xl">
