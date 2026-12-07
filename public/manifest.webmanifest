@@ -1,0 +1,25 @@
+{
+  "name": "Travel Food",
+  "short_name": "Travel Food",
+  "description": "跟着关注博主吃遍城中好店与避雷",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141518",
+  "theme_color": "#141518",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
