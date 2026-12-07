@@ -46,6 +46,11 @@ export interface BloggerRatings {
   experience: DimensionRating;
 }
 
+export interface BloggerContributor {
+  name: string;
+  emoji: string;
+}
+
 export interface Blogger {
   id: string;
   name: string;
@@ -55,6 +60,7 @@ export interface Blogger {
   specialty: string;
   bio?: string;
   profileUrl?: string;
+  contributor?: BloggerContributor;
 }
 
 export interface VideoRecommendation {
@@ -350,4 +356,15 @@ export const BLOGGER_EMOJI_PRESETS = [
   '🧁',
   '🧭',
   '📸',
+];
+
+export const CONTRIBUTOR_EMOJI_PRESETS = [
+  '✨',
+  '🎁',
+  '🫶',
+  '💎',
+  '🌟',
+  '🎀',
+  '🦊',
+  '🐱',
 ];

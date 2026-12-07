@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, ChevronDown } from 'lucide-react';
+import { Check, ChevronDown, Search, X } from 'lucide-react';
 import type { Blogger, FilterState, Place } from '../types';
 import { computePlaceSummary } from '../utils/ratings';
 import { AppleEmoji } from './AppleEmoji';
@@ -14,7 +14,31 @@ interface TopBloggerBarProps {
   onOpenBloggerManager: () => void;
 }
 
-const MAX_INLINE_BLOGGERS = 6;
+const MAX_INLINE_DESKTOP = 3;
+
+function renderBloggerAvatar(
+  b: Blogger,
+  sizeClass: string,
+  emojiSize: number,
+  badgeSize: number
+) {
+  return (
+    <span
+      className={`relative flex shrink-0 items-center justify-center rounded-full ${sizeClass}`}
+      style={{ backgroundColor: `${b.avatarColor}30` }}
+    >
+      <AppleEmoji emoji={b.avatarEmoji} size={emojiSize} />
+      {b.contributor && (
+        <span
+          title={`由 ${b.contributor.name} 推荐贡献`}
+          className="absolute -bottom-0.5 -right-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border border-white/25 bg-zinc-950/90 shadow-sm"
+        >
+          <AppleEmoji emoji={b.contributor.emoji} size={badgeSize} />
+        </span>
+      )}
+    </span>
+  );
+}
 
 export function TopBloggerBar({
   bloggers,
@@ -26,26 +50,30 @@ export function TopBloggerBar({
   onOpenBloggerManager,
 }: TopBloggerBarProps) {
   const [multiSelect, setMultiSelect] = useState(false);
-  const [overflowOpen, setOverflowOpen] = useState(false);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
   const barRef = useRef<HTMLDivElement>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    if (!overflowOpen) return;
+    if (!dropdownOpen) return;
     const handlePointer = (e: MouseEvent) => {
       if (barRef.current && !barRef.current.contains(e.target as Node)) {
-        setOverflowOpen(false);
+        setDropdownOpen(false);
       }
     };
     const handleKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOverflowOpen(false);
+      if (e.key === 'Escape') setDropdownOpen(false);
     };
     document.addEventListener('mousedown', handlePointer);
     document.addEventListener('keydown', handleKey);
+    const timer = window.setTimeout(() => searchInputRef.current?.focus(), 60);
     return () => {
       document.removeEventListener('mousedown', handlePointer);
       document.removeEventListener('keydown', handleKey);
+      window.clearTimeout(timer);
     };
-  }, [overflowOpen]);
+  }, [dropdownOpen]);
 
   const bloggerStats = useMemo(() => {
     const map = new Map<string, { total: number; avoid: number }>();
@@ -68,8 +96,31 @@ export function TopBloggerBar({
     return map;
   }, [bloggers, allPlaces]);
 
-  const inlineBloggers = bloggers.slice(0, MAX_INLINE_BLOGGERS);
-  const overflowBloggers = bloggers.slice(MAX_INLINE_BLOGGERS);
+  // Promote active selected blogger(s) so selected blogger is always visible inline on desktop
+  const inlineDesktopBloggers = useMemo(() => {
+    const selectedSet = new Set(selectedBloggerIds);
+    const ordered = [
+      ...bloggers.filter((b) => selectedSet.has(b.id)),
+      ...bloggers.filter((b) => !selectedSet.has(b.id)),
+    ];
+    return ordered.slice(0, MAX_INLINE_DESKTOP);
+  }, [bloggers, selectedBloggerIds]);
+
+  const activeSingleMobileBlogger =
+    selectedBloggerIds.length === 1 && visitStatus !== 'consensus'
+      ? bloggers.find((b) => b.id === selectedBloggerIds[0])
+      : undefined;
+
+  const filteredDropdownBloggers = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return bloggers;
+    return bloggers.filter((b) =>
+      `${b.name} ${b.handle} ${b.specialty} ${b.contributor?.name ?? ''}`
+        .toLowerCase()
+        .includes(q)
+    );
+  }, [bloggers, searchQuery]);
+
   const isAllMode =
     selectedBloggerIds.length === 0 && visitStatus !== 'consensus';
 
@@ -80,7 +131,7 @@ export function TopBloggerBar({
     });
   };
 
-  const handleClickBlogger = (bloggerId: string) => {
+  const handleClickBlogger = (bloggerId: string, closeOnSingle = false) => {
     if (!multiSelect) {
       const alreadyOnlySelected =
         selectedBloggerIds.length === 1 &&
@@ -90,6 +141,7 @@ export function TopBloggerBar({
         selectedBloggerIds: alreadyOnlySelected ? [] : [bloggerId],
         ...(visitStatus === 'consensus' ? { visitStatus: 'all' } : {}),
       });
+      if (closeOnSingle) setDropdownOpen(false);
       return;
     }
 
@@ -119,168 +171,276 @@ export function TopBloggerBar({
     }
   };
 
+  const dropdownButtonLabel =
+    selectedBloggerIds.length > 1
+      ? `已选 ${selectedBloggerIds.length} 位`
+      : `选博主 (${bloggers.length})`;
+
   return (
-    <div
-      ref={barRef}
-      data-testid="top-blogger-bar"
-      className="pointer-events-auto relative apple-glass no-scrollbar flex flex-nowrap md:flex-wrap items-center gap-0.5 overflow-x-auto md:overflow-visible max-w-full rounded-full px-1.5 py-1 shadow-xl"
-    >
-      {/* All Bloggers */}
-      <button
-        type="button"
-        onClick={handleSelectAll}
-        className={`shrink-0 flex items-center gap-1 rounded-full px-1.5 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-          isAllMode
-            ? 'bg-white text-zinc-950 shadow-sm font-semibold'
-            : 'text-zinc-300 hover:bg-white/10 hover:text-white'
-        }`}
+    <div ref={barRef} className="pointer-events-auto relative max-w-full">
+      <div
+        data-testid="top-blogger-bar"
+        className="apple-glass no-scrollbar flex flex-nowrap items-center gap-0.5 overflow-x-auto md:overflow-visible max-w-full rounded-full px-1.5 py-1 shadow-xl"
       >
-        <AppleEmoji emoji="🌍" size={14} />
-        <span>全部</span>
-        <span
-          className={`tabular-nums text-[10px] ${
-            isAllMode ? 'text-zinc-600' : 'text-zinc-500'
+        {/* All Bloggers */}
+        <button
+          type="button"
+          onClick={handleSelectAll}
+          className={`shrink-0 flex items-center gap-1 rounded-full px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+            isAllMode
+              ? 'bg-white text-zinc-950 shadow-sm font-semibold'
+              : 'text-zinc-300 hover:bg-white/10 hover:text-white'
           }`}
         >
-          {allPlaces.length}
-        </span>
-      </button>
+          <AppleEmoji emoji="🌍" size={14} />
+          <span>全部</span>
+          <span
+            className={`tabular-nums text-[10px] ${
+              isAllMode ? 'text-zinc-600' : 'text-zinc-500'
+            }`}
+          >
+            {allPlaces.length}
+          </span>
+        </button>
 
-      {/* Individual Blogger Pills */}
-      {inlineBloggers.map((b) => {
-        const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
-        const selected = selectedBloggerIds.includes(b.id);
-        return (
+        {/* Desktop quick inline pills (top 3, promoting selected) */}
+        <div className="hidden md:flex items-center gap-0.5">
+          {inlineDesktopBloggers.map((b) => {
+            const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
+            const selected = selectedBloggerIds.includes(b.id);
+            const contribTip = b.contributor
+              ? ` · 贡献者：${b.contributor.name}`
+              : '';
+            return (
+              <button
+                key={b.id}
+                type="button"
+                onClick={() => handleClickBlogger(b.id)}
+                title={`${b.name} (${b.handle}) · 收录 ${stats.total} 家${stats.avoid > 0 ? ` · 避雷 ${stats.avoid}` : ''}${contribTip}`}
+                style={
+                  selected
+                    ? {
+                        borderColor: `${b.avatarColor}88`,
+                        backgroundColor: `${b.avatarColor}22`,
+                      }
+                    : undefined
+                }
+                className={`shrink-0 flex items-center gap-1 rounded-full border px-1.5 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+                  selected
+                    ? 'text-white shadow-sm'
+                    : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
+                }`}
+              >
+                {renderBloggerAvatar(b, 'h-4 w-4', 12, 9)}
+                <span className="max-w-[66px] truncate">{b.name}</span>
+                <span
+                  className={`tabular-nums text-[10px] ${
+                    selected ? 'text-zinc-200' : 'text-zinc-500'
+                  }`}
+                >
+                  {stats.total}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Mobile active selected blogger pill when selected */}
+        {activeSingleMobileBlogger && (
           <button
-            key={b.id}
             type="button"
-            onClick={() => handleClickBlogger(b.id)}
-            title={`${b.name} (${b.handle}) · 收录 ${stats.total} 家${stats.avoid > 0 ? ` · 避雷 ${stats.avoid}` : ''}`}
-            style={
-              selected
-                ? {
-                    borderColor: `${b.avatarColor}88`,
-                    backgroundColor: `${b.avatarColor}22`,
-                  }
-                : undefined
-            }
-            className={`shrink-0 flex items-center gap-1 rounded-full border px-1.5 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-              selected
-                ? 'text-white shadow-sm'
+            onClick={() => handleClickBlogger(activeSingleMobileBlogger.id)}
+            title={`${activeSingleMobileBlogger.name}${activeSingleMobileBlogger.contributor ? ` · 贡献者：${activeSingleMobileBlogger.contributor.name}` : ''}`}
+            style={{
+              borderColor: `${activeSingleMobileBlogger.avatarColor}88`,
+              backgroundColor: `${activeSingleMobileBlogger.avatarColor}22`,
+            }}
+            className="md:hidden shrink-0 flex items-center gap-1 rounded-full border px-1.5 py-1 text-[11px] font-medium text-white shadow-sm transition cursor-pointer whitespace-nowrap"
+          >
+            {renderBloggerAvatar(activeSingleMobileBlogger, 'h-4 w-4', 12, 9)}
+            <span className="max-w-[68px] truncate">
+              {activeSingleMobileBlogger.name}
+            </span>
+            <span className="tabular-nums text-[10px] text-zinc-200">
+              {bloggerStats.get(activeSingleMobileBlogger.id)?.total ?? 0}
+            </span>
+          </button>
+        )}
+
+        {/* Expandable Blogger Dropdown Trigger */}
+        <button
+          type="button"
+          data-testid="blogger-dropdown-trigger"
+          onClick={() => setDropdownOpen((v) => !v)}
+          title="展开查看全部已收录博主或切换多选"
+          className={`shrink-0 flex items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+            dropdownOpen || selectedBloggerIds.length > 1
+              ? 'border-amber-400/50 bg-amber-500/20 text-amber-200'
+              : 'border-white/10 bg-white/8 text-zinc-200 hover:bg-white/14'
+          }`}
+        >
+          <span>{dropdownButtonLabel}</span>
+          <ChevronDown
+            className={`h-3 w-3 transition-transform ${
+              dropdownOpen ? 'rotate-180' : ''
+            }`}
+          />
+        </button>
+
+        {/* Divider */}
+        <span className="shrink-0 h-3.5 w-px bg-white/12 hidden sm:inline-block" />
+
+        {/* Cross-blogger merged overlap shortcut */}
+        {mergedCount > 0 && (
+          <button
+            type="button"
+            onClick={handleToggleConsensus}
+            title="查看被多位博主共同探访或存在评价碰撞的门店"
+            className={`shrink-0 flex items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
+              visitStatus === 'consensus'
+                ? 'border-amber-400/50 bg-amber-500/22 text-amber-200 shadow-sm'
                 : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
             }`}
           >
-            <span
-              className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full"
-              style={{ backgroundColor: `${b.avatarColor}30` }}
-            >
-              <AppleEmoji emoji={b.avatarEmoji} size={12} />
+            <AppleEmoji emoji="🏆" size={13} />
+            <span>重合</span>
+            <span className="tabular-nums text-[10px] opacity-80">
+              {mergedCount}
             </span>
-            <span className="max-w-[62px] truncate">{b.name}</span>
-            <span
-              className={`tabular-nums text-[10px] ${
-                selected ? 'text-zinc-200' : 'text-zinc-500'
+          </button>
+        )}
+
+        {/* Blogger manager trigger */}
+        <button
+          type="button"
+          onClick={onOpenBloggerManager}
+          title="管理博主或编辑贡献者小角标"
+          className="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-white/6 hover:bg-white/14 transition cursor-pointer"
+          aria-label="管理博主或编辑贡献者小角标"
+        >
+          <AppleEmoji emoji="⚙️" size={13} />
+        </button>
+      </div>
+
+      {/* Expandable All-Bloggers Dropdown Panel */}
+      {dropdownOpen && (
+        <div
+          data-testid="blogger-dropdown-panel"
+          className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-[min(92vw,420px)] rounded-2xl p-3 shadow-2xl space-y-2.5"
+        >
+          <div className="flex items-center gap-2">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-zinc-500" />
+              <input
+                ref={searchInputRef}
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="搜博主昵称、方向或贡献者..."
+                className="w-full rounded-xl border border-white/10 bg-black/35 py-1.5 pl-8 pr-7 text-xs text-zinc-100 placeholder:text-zinc-500 focus:border-amber-400/50 focus:outline-none"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  className="absolute right-2 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-white cursor-pointer"
+                >
+                  <X className="h-3 w-3" />
+                </button>
+              )}
+            </div>
+
+            <button
+              type="button"
+              onClick={handleToggleMultiMode}
+              title={multiSelect ? '点击切回单选博主' : '开启后可多选对比多位博主'}
+              className={`shrink-0 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition cursor-pointer ${
+                multiSelect
+                  ? 'border-sky-400/50 bg-sky-500/20 text-sky-200'
+                  : 'border-white/10 bg-white/5 text-zinc-300 hover:bg-white/12'
               }`}
             >
-              {stats.total}
-            </span>
-          </button>
-        );
-      })}
+              {multiSelect ? '多选中' : '单选/多选'}
+            </button>
 
-      {/* Overflow Menu when > 6 bloggers */}
-      {overflowBloggers.length > 0 && (
-        <div className="relative shrink-0">
-          <button
-            type="button"
-            onClick={() => setOverflowOpen((v) => !v)}
-            className="flex items-center gap-1 rounded-full bg-white/8 px-2.5 py-1.5 text-xs font-medium text-zinc-200 hover:bg-white/15 transition cursor-pointer"
-          >
-            <span>更多 +{overflowBloggers.length}</span>
-            <ChevronDown className="h-3 w-3" />
-          </button>
-          {overflowOpen && (
-            <div className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-56 rounded-2xl p-1.5 shadow-2xl space-y-1">
-              {overflowBloggers.map((b) => {
+            <button
+              type="button"
+              onClick={() => {
+                setDropdownOpen(false);
+                onOpenBloggerManager();
+              }}
+              className="shrink-0 rounded-full border border-white/10 bg-white/5 px-2.5 py-1.5 text-[11px] text-zinc-300 hover:bg-white/12 hover:text-white transition cursor-pointer"
+            >
+              管理
+            </button>
+          </div>
+
+          <div className="thin-scroll max-h-[55vh] overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-1.5 pr-0.5">
+            {filteredDropdownBloggers.length === 0 ? (
+              <div className="sm:col-span-2 py-5 text-center text-xs text-zinc-500">
+                未找到匹配的博主
+              </div>
+            ) : (
+              filteredDropdownBloggers.map((b) => {
                 const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
                 const selected = selectedBloggerIds.includes(b.id);
+                const contribTip = b.contributor
+                  ? ` · 由 ${b.contributor.name} 推荐贡献`
+                  : '';
                 return (
                   <button
                     key={b.id}
                     type="button"
-                    onClick={() => {
-                      handleClickBlogger(b.id);
-                      if (!multiSelect) setOverflowOpen(false);
-                    }}
-                    className={`w-full flex items-center justify-between gap-2 rounded-xl px-2.5 py-1.5 text-xs transition cursor-pointer ${
+                    onClick={() => handleClickBlogger(b.id, true)}
+                    title={`${b.name} (${b.handle}) · ${b.specialty}${contribTip}`}
+                    style={
                       selected
-                        ? 'bg-white/15 text-white'
-                        : 'text-zinc-300 hover:bg-white/10'
+                        ? {
+                            borderColor: `${b.avatarColor}88`,
+                            backgroundColor: `${b.avatarColor}22`,
+                          }
+                        : undefined
+                    }
+                    className={`flex items-center justify-between gap-2 rounded-xl border px-2.5 py-2 text-left transition cursor-pointer ${
+                      selected
+                        ? 'text-white shadow-sm'
+                        : 'border-white/8 bg-white/[0.04] text-zinc-200 hover:bg-white/10'
                     }`}
                   >
-                    <span className="flex items-center gap-2 min-w-0">
-                      <AppleEmoji emoji={b.avatarEmoji} size={15} />
-                      <span className="truncate">{b.name}</span>
-                    </span>
-                    <span className="flex items-center gap-1 text-[11px] tabular-nums text-zinc-400">
-                      {stats.total}
-                      {selected && <Check className="h-3 w-3 text-amber-400" />}
-                    </span>
+                    <div className="flex items-center gap-2 min-w-0">
+                      {renderBloggerAvatar(b, 'h-7 w-7', 15, 10)}
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1">
+                          <span className="text-xs font-medium truncate">
+                            {b.name}
+                          </span>
+                          {selected && (
+                            <Check className="h-3 w-3 shrink-0 text-amber-400" />
+                          )}
+                        </div>
+                        <div className="text-[10px] text-zinc-400 truncate">
+                          {b.specialty}
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="shrink-0 text-right">
+                      <div className="text-[11px] font-medium tabular-nums text-zinc-200">
+                        {stats.total} 家
+                      </div>
+                      {stats.avoid > 0 && (
+                        <div className="text-[10px] tabular-nums text-red-300/90">
+                          避雷 {stats.avoid}
+                        </div>
+                      )}
+                    </div>
                   </button>
                 );
-              })}
-            </div>
-          )}
+              })
+            )}
+          </div>
         </div>
       )}
-
-      {/* Divider */}
-      <span className="shrink-0 h-3.5 w-px bg-white/12 hidden sm:inline-block" />
-
-      {/* Cross-blogger merged overlap shortcut */}
-      {mergedCount > 0 && (
-        <button
-          type="button"
-          onClick={handleToggleConsensus}
-          title="查看被多位博主共同探访或存在评价碰撞的门店"
-          className={`shrink-0 flex items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-            visitStatus === 'consensus'
-              ? 'border-amber-400/50 bg-amber-500/22 text-amber-200 shadow-sm'
-              : 'border-transparent text-zinc-300 hover:bg-white/10 hover:text-white'
-          }`}
-        >
-          <AppleEmoji emoji="🏆" size={13} />
-          <span>重合</span>
-          <span className="tabular-nums text-[10px] opacity-80">
-            {mergedCount}
-          </span>
-        </button>
-      )}
-
-      {/* Multi-select mode toggle */}
-      <button
-        type="button"
-        onClick={handleToggleMultiMode}
-        title={multiSelect ? '点击切回单选博主' : '开启后可多选对比多位博主'}
-        className={`shrink-0 rounded-full border px-2 py-1 text-[11px] font-medium transition cursor-pointer whitespace-nowrap ${
-          multiSelect
-            ? 'border-sky-400/50 bg-sky-500/20 text-sky-200'
-            : 'border-white/10 bg-white/5 text-zinc-400 hover:bg-white/10 hover:text-zinc-200'
-        }`}
-      >
-        {multiSelect ? '多选中' : '多选'}
-      </button>
-
-      {/* Blogger manager trigger */}
-      <button
-        type="button"
-        onClick={onOpenBloggerManager}
-        title="管理或添加关注的博主"
-        className="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-white/6 hover:bg-white/14 transition cursor-pointer"
-        aria-label="管理或添加关注的博主"
-      >
-        <AppleEmoji emoji="⚙️" size={13} />
-      </button>
     </div>
   );
 }

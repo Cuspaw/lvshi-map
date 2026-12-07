@@ -1,18 +1,14 @@
 {
-  "version": 2,
-  "seedRevision": "pangshi-1yr-20261207",
-  "bloggers": [
-    {
-      "id": "blogger-pangshi",
-      "name": "庞师不是师",
-      "handle": "@Steven_99",
-      "avatarEmoji": "🌶️",
-      "avatarColor": "#FF6B35",
-      "specialty": "全国碳水与市井烟火探店 · 美食战地记者",
-      "bio": "409.4万粉丝，美食战地记者｜碳寻风味人间；已完整录入近一年（2025-12-07 至 2026-12-07）70条国内探店视频及评论区避雷实测。",
-      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAWv-wh5s0ED6JVP5Jn18W2i21I5gzgKnHDFF5930k3_Q"
-    }
-  ],
+  "blogger": {
+    "id": "blogger-pangshi",
+    "name": "庞师不是师",
+    "handle": "@Steven_99",
+    "avatarEmoji": "🌶️",
+    "avatarColor": "#FF6B35",
+    "specialty": "全国碳水与市井烟火探店 · 美食战地记者",
+    "bio": "409.4万粉丝，美食战地记者｜碳寻风味人间；已完整录入近一年（2025-12-07 至 2026-12-07）70条国内探店视频及评论区避雷实测。",
+    "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAWv-wh5s0ED6JVP5Jn18W2i21I5gzgKnHDFF5930k3_Q"
+  },
   "places": [
     {
       "id": "pangshi-qy-yangshan-ji",
@@ -58,7 +54,7 @@
               "reason": "标题称「清远鸡就是我的白月光」，从四川专程赴粤连吃三家"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "白切、葱油鸡、椰奶鸡及农庄炒鸡均获高评价，本地评论认证阳山鸡一绝"
             },
             "value": {
@@ -241,7 +237,7 @@
           "durationText": "09:17",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "遵义隐藏美食探店首站，少见的炒羊肉粉风味"
             },
             "dishes": {
@@ -363,7 +359,7 @@
               "reason": "AI章节标注「青菜牛肉｜断食也值了」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "牛肉鲜嫩配青菜清甜解腻，西南重油重盐风味代表"
             },
             "value": {
@@ -418,7 +414,7 @@
           "durationText": "09:17",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "AI章节标注「没吃过的贵州风味」"
             },
             "dishes": {
@@ -480,11 +476,11 @@
           "durationText": "07:32",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "章节要点直呼「诏安牛肉我的白月光！」，高赞评论对比庞师消费约150元"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "本地及外地食客均高度认可诏安现宰牛肉品质"
             },
             "value": {
@@ -608,15 +604,15 @@
           "durationText": "08:34",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "53.9万高赞爆款，「福建小吃帝国绝非浪得虚名」，尤爱锅边糊"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "连刷麻糍、卤面、马蹄酥、三角粿、蚵仔煎、锅边糊、粉丝豆花，本地人全票认证"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "地道市井菜市场小吃，平价实惠"
             },
             "experience": {
@@ -674,7 +670,7 @@
           "durationText": "05:41",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "AI要点：蟹肉蟹黄含量丰富，但退机票损失1400元才吃上，厚皮大蟹包略偏腥需蘸醋"
             },
             "dishes": {
@@ -799,7 +795,7 @@
           "durationText": "10:48",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 3.5,
               "reason": "AI章节标注「金陵爆汁锅贴」，外酥里嫩汤汁丰盈"
             },
             "dishes": {
@@ -926,7 +922,7 @@
               "reason": "本地土著楼下现烤烤鸭与鸭血馄饨组合"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "当地居民评论实锤「卤子里真有松子，现场烤」"
             },
             "value": {
@@ -990,7 +986,7 @@
               "reason": "碳水油香扎实，学生党高性价比小吃"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "街头小吃单价亲民"
             },
             "experience": {
@@ -1047,7 +1043,7 @@
           "durationText": "06:35",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "与@JASON吴同探北京胡同深巷烤鸭，赤手抱啃仪式感拉满"
             },
             "dishes": {
@@ -1111,7 +1107,7 @@
           "durationText": "07:00",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "AI要点：味道合格、分量足、价格合理，五道菜大到能凑团建"
             },
             "dishes": {
@@ -1173,7 +1169,7 @@
           "durationText": "08:39",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "金秋大连海胆包进饺子惊艳感足，宝藏小馆吃嗨"
             },
             "dishes": {
@@ -1237,7 +1233,7 @@
           "durationText": "07:04",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "川北小城连吃旺苍酸辣粉、剑阁麻辣串、广元凉面与面鱼子"
             },
             "dishes": {
@@ -1301,7 +1297,7 @@
           "durationText": "06:36",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3,
               "reason": "AI总结庞师满分10分给7.5-8分，味道经典家常"
             },
             "dishes": {
@@ -1366,7 +1362,7 @@
           "durationText": "06:41",
           "ratings": {
             "overall": {
-              "score": 3,
+              "score": 2.5,
               "reason": "AI摘要客观测评「虽然味道谈不上惊艳，但承载童年回忆」"
             },
             "dishes": {
@@ -1428,7 +1424,7 @@
           "durationText": "06:42",
           "ratings": {
             "overall": {
-              "score": 3.5,
+              "score": 4,
               "reason": "粤圈本地朋友从小吃到大的“中式西餐厅”，家常聚脚饭堂"
             },
             "dishes": {
@@ -1552,7 +1548,7 @@
           "durationText": "05:41",
           "ratings": {
             "overall": {
-              "score": 3.5,
+              "score": 3,
               "reason": "朋友招待体验香港米其林三星血统粤菜名店，出品稳健"
             },
             "dishes": {
@@ -1798,11 +1794,11 @@
           "durationText": "04:21",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "华阳30年老店，高赞评论841赞认证「这本菜单太熟悉了」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "蹄花一抿脱骨，鱼香蹄花、盐煎肉等猛火爆炒皆获好评"
             },
             "value": {
@@ -1861,11 +1857,11 @@
           "durationText": "09:08",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "23.7万高赞！「在云南小县城竟然吃到顶级和牛！夯爆了！」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "顶级雪花本地云牛惊艳全网，同集还打卡炭火小锅米线与见手青菌子"
             },
             "value": {
@@ -1981,11 +1977,11 @@
           "durationText": "08:29",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "评论区疯狂求地址的“佛山肯德基”芝麻鸡，皮脆肉香"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "芝麻鸡与深夜拉肠组合令博主直呼「已晕碳」"
             },
             "value": {
@@ -2047,11 +2043,11 @@
               "reason": "二刷毕节解锁顶级珍馐，「贵州在美食这块还是太权威了」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "金沙羊肉粉细油辣椒香而不膻，大方28元肉菜自助震撼，毕节烙锅接地气"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "大方县28元肉菜不限量自助极具性价比"
             },
             "experience": {
@@ -2104,7 +2100,7 @@
           "durationText": "04:44",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 3.5,
               "reason": "土著带路超大分量托盘大排档，本地评论实锤工作日都等位"
             },
             "dishes": {
@@ -2165,7 +2161,7 @@
           "durationText": "05:20",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "黔牛之首关岭小黄牛，黄焖牛肉拌饭香气十足"
             },
             "dishes": {
@@ -2228,7 +2224,7 @@
           "durationText": "08:41",
           "ratings": {
             "overall": {
-              "score": 3.5,
+              "score": 3,
               "reason": "980元/位高端Omakase放题自助体验，扶墙出"
             },
             "dishes": {
@@ -2350,11 +2346,11 @@
           "durationText": "08:19",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "当地评论齐声认证「老四号拌面夯得很」「乌鲁木齐拌面前三」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "托克逊拌面筋道过油肉香浓"
             },
             "value": {
@@ -2415,7 +2411,7 @@
               "reason": "乌鲁木齐本地人认证「这才是新疆炒米粉的原始味道，未被外地改良」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "爆辣过瘾，酱香浓郁"
             },
             "value": {
@@ -2472,11 +2468,11 @@
           "durationText": "05:00",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "新疆当地网友高赞评论「庞师太会吃了，这个店巨好吃」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "缸子肉配恰玛古鲜甜无膻，羊肉串仅约3元/串肉质极佳"
             },
             "value": {
@@ -2533,7 +2529,7 @@
           "durationText": "05:05",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "15元自选几十种菜瓦煲饭，「结果有被惊到」引发外地网友求地址热潮"
             },
             "dishes": {
@@ -2541,7 +2537,7 @@
               "reason": "锅巴香脆、自选肉菜丰富"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "15元/份极致性价比"
             },
             "experience": {
@@ -2594,11 +2590,11 @@
           "durationText": "05:05",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "AI章节赞叹「博白的白切好吃到惊掉下巴」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "本地网友一眼认出高佬生家白切「我也经常去吃，味道很正」"
             },
             "value": {
@@ -2658,7 +2654,7 @@
           "durationText": "06:52",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "19.2万高赞！连探30年老字号粉店、大肉云吞与特色炒牛料"
             },
             "dishes": {
@@ -2721,11 +2717,11 @@
           "durationText": "07:26",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4,
               "reason": "30.3万高赞爆款！「去过6次山东后悔才来聊城」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "本地多名食客强推洪兴肉饼及临清清真菜、鸡肉面"
             },
             "value": {
@@ -2851,7 +2847,7 @@
               "reason": "摇滚炒鸡配面极香，4元自助馍夹菜、6元现炒菜夹馍及68元绛州铜锅皆扎实"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "4元自助馍夹菜、68元铜火锅性价比极高"
             },
             "experience": {
@@ -2903,7 +2899,7 @@
           "durationText": "08:07",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "当地网友点名识别的运城传统羊肉胡卜与泡馍老字号"
             },
             "dishes": {
@@ -3083,7 +3079,7 @@
           "durationText": "07:30",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "20.9万点赞！评论区1300+赞刷屏「没有一个西安人能体面吃完」"
             },
             "dishes": {
@@ -3091,7 +3087,7 @@
               "reason": "土豆片爽脆裹满辣酱，夹馍比脸还大"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "评论实锤仅7块钱一个，量大管饱"
             },
             "experience": {
@@ -3142,11 +3138,11 @@
           "durationText": "07:14",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "乡镇上的肥肠血旺老店，本地住民692赞力挺「夯到爆炸」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "血旺嫩滑入味，肥肠软糯无异味"
             },
             "value": {
@@ -3202,7 +3198,7 @@
           "durationText": "07:14",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "AI章节标注「偏僻的民间米其林川菜」，杨队等博主同款认证"
             },
             "dishes": {
@@ -3263,11 +3259,11 @@
           "durationText": "07:14",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "AI章节称「市区的传奇冒菜」，评论区疯狂求地址"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "成都传统红油冒菜风味极正"
             },
             "value": {
@@ -3327,7 +3323,7 @@
           "durationText": "05:40",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "博主本人6671赞置顶评论坦言「价格虽然贵一点...但真好吃！」"
             },
             "dishes": {
@@ -3395,11 +3391,11 @@
           "durationText": "03:26",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "43.3万点赞爆款！「全上海最好的猪脚饭」获674赞上海网友认同"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "四点金皮厚筋多胶质足、炖后黏糯，配免费续饭加卤汁解馋满分"
             },
             "value": {
@@ -3513,7 +3509,7 @@
           "durationText": "07:10",
           "ratings": {
             "overall": {
-              "score": 3.5,
+              "score": 3,
               "reason": "罗浮山脚著名地炉窑鸡，但评论区本地老饕对改名后的满记窑鸡口碑分化"
             },
             "dishes": {
@@ -3643,7 +3639,7 @@
               "reason": "点亮黔南美食版图！本地食客1697赞热评强烈推荐牛背筋配酸甜酸菜"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "雪花牛肉惊艳、孙记干锅牛背筋配酸菜三碗饭打底，虾酸独特香臭"
             },
             "value": {
@@ -3762,7 +3758,7 @@
           "durationText": "04:42",
           "ratings": {
             "overall": {
-              "score": 3.5,
+              "score": 3,
               "reason": "AI要点详赞嫩气烈火牛肉与万能蘸水，但高赞832赞本地评论泼冷水"
             },
             "dishes": {
@@ -3824,11 +3820,11 @@
           "durationText": "07:22",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "48.1万点赞爆款，贵阳本地食客力挺前两家「无脑冲」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "铁板板筋配糍粑辣椒香浓惊艳"
             },
             "value": {
@@ -3944,7 +3940,7 @@
           "durationText": "07:22",
           "ratings": {
             "overall": {
-              "score": 3,
+              "score": 2.5,
               "reason": "同集前两家获无脑冲评价，但唯独李老三烤鱼评价两极分化"
             },
             "dishes": {
@@ -4007,7 +4003,7 @@
           "durationText": "03:45",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "25.9万高赞！为吃一碗30元「肉山凉皮」专程改签机票飞烟台"
             },
             "dishes": {
@@ -4015,7 +4011,7 @@
               "reason": "AI要点：一斤多软烂卤肉丝盖满厚麻酱凉皮，20元超大肉饼酥脆多汁"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "双人点齐3大份仅花69元吃到剩菜，分量极为扎实"
             },
             "experience": {
@@ -4070,7 +4066,7 @@
           "durationText": "07:30",
           "ratings": {
             "overall": {
-              "score": 3,
+              "score": 2.5,
               "reason": "五一烟台海鲜灌浆包、牟平烧烤与海鲜火锅探店，但评论区避雷声明显"
             },
             "dishes": {
@@ -4194,11 +4190,11 @@
           "durationText": "07:27",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "「二赴东莞只为烧鹅」，标题称东莞烧鹅只有零次和无数次"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "本地评论认可广式烧鹅无脑夯"
             },
             "value": {
@@ -4259,7 +4255,7 @@
               "reason": "让川粤人同时震惊的辣卤肠粉，本地人狂赞「钟记真的好吃」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "辣卤汁赋予肠粉全新灵魂，评论区全网求地址"
             },
             "value": {
@@ -4315,7 +4311,7 @@
           "durationText": "07:27",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "本地食客认出「桥头禾坑榕树头大排档」，村里烟火老字号"
             },
             "dishes": {
@@ -4377,7 +4373,7 @@
           "durationText": "04:51",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "自购东莞辣肠粉混搭四川火锅原汤创意吃法，体验有趣"
             },
             "dishes": {
@@ -4440,7 +4436,7 @@
           "durationText": "07:28",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 3.5,
               "reason": "本地人推荐江西小炒苍蝇馆子，「有种好吃叫两碗米饭打底」"
             },
             "dishes": {
@@ -4506,7 +4502,7 @@
               "reason": "雅安本地网友50赞认可「这三家都很权威」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "四川少见手拉面、烧烤届传奇火上飘、乡村红汤羊肉均出彩"
             },
             "value": {
@@ -4683,7 +4679,7 @@
           "durationText": "08:24",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "1817赞课代表认出华哥饭店与兄弟饭店，「正宗湘潭小炒」"
             },
             "dishes": {
@@ -4744,11 +4740,11 @@
           "durationText": "09:10",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "庞师本人3005赞置顶「刚走就已经馋铁锅焖面了，太好吃了！」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "纯肉无糯米烧麦震撼南方人、王老大铁锅焖面直接封顶、焖羊排软烂"
             },
             "value": {
@@ -4864,15 +4860,15 @@
           "durationText": "09:22",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "21.1万高赞！「桂林米粉配享太庙！」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "1337赞本地课代表精准认出糯香驿站与老东江米粉，卤水浓郁粉滑爽"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "市井平价米粉与糯米饭"
             },
             "experience": {
@@ -5050,7 +5046,7 @@
           "durationText": "17:14",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "17分钟加长版深游瑞丽，融合缅甸美食、本土美食与边陲夜生活"
             },
             "dishes": {
@@ -5062,7 +5058,7 @@
               "reason": "未报价格"
             },
             "experience": {
-              "score": 5,
+              "score": 4.5,
               "reason": "2025赞及当地居民齐赞为瑞丽边境安全与淳朴烟火正名"
             }
           },
@@ -5111,7 +5107,7 @@
           "durationText": "07:00",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "95.9万超高赞爆款！东北菜巨大量感震撼全网"
             },
             "dishes": {
@@ -5119,7 +5115,7 @@
               "reason": "整根肘子软烂配大肉串性价比极高（辽宁网友称在大连二百下不来）"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "3元超大一串野摊烧烤，极致购买力"
             },
             "experience": {
@@ -5237,7 +5233,7 @@
               "reason": "传统粤式早茶点心价格不到十元一碟"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "9元早茶极致性价比"
             },
             "experience": {
@@ -5290,7 +5286,7 @@
           "durationText": "08:42",
           "ratings": {
             "overall": {
-              "score": 3,
+              "score": 2.5,
               "reason": "视频尝鲜脆肉鲩，但本地人评论区强烈劝退裕民八队"
             },
             "dishes": {
@@ -5350,7 +5346,7 @@
           "durationText": "06:09",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "不足月四斤小乳猪皮脆肉嫩，同集亦探访文昌白切阉鸡"
             },
             "dishes": {
@@ -5410,7 +5406,7 @@
           "durationText": "04:59",
           "ratings": {
             "overall": {
-              "score": 3.5,
+              "score": 3,
               "reason": "「六个汉堡花了小一千」，定位成都高价汉堡打卡"
             },
             "dishes": {
@@ -5537,7 +5533,7 @@
           "durationText": "05:59",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "时隔半年二战姚克辣黑鸭煲，庞师嘴硬「依旧甜品局」"
             },
             "dishes": {
@@ -5600,11 +5596,11 @@
           "durationText": "09:09",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "24.7万高赞！「淡季的南宁含金量谁懂？怎么之前没人说这么好吃」"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "550赞米粉达人认证本地纯米老友粉无法复制外传，配夜市炒生料与烤鸡绝佳"
             },
             "value": {
@@ -5660,7 +5656,7 @@
           "durationText": "04:21",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "安徽土菜配小酒烟火气十足，评论认可很有食欲"
             },
             "dishes": {
@@ -5730,7 +5726,7 @@
               "reason": "沈阳本地人认证全市不多见的高性价比大盘炒菜馆"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "100块在沈阳早市+下馆子俩壮汉吃撑，极致购买力"
             },
             "experience": {
@@ -5783,15 +5779,15 @@
           "durationText": "07:40",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "在南充吃到了「人生锅盔」！本地老饕力赞选对了方锅盔而非过度营销店"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "本地人认证从小吃到大，红油辣子香醇，酥脆锅盔夹凉粉绝配"
             },
             "value": {
-              "score": 5,
+              "score": 4.5,
               "reason": "传统街头小吃价格亲民"
             },
             "experience": {
@@ -5906,7 +5902,7 @@
           "durationText": "04:06",
           "ratings": {
             "overall": {
-              "score": 3,
+              "score": 2.5,
               "reason": "重口味泰餐香料足，但评论区对全网密集推流反感明显"
             },
             "dishes": {
@@ -5969,11 +5965,11 @@
           "durationText": "07:58",
           "ratings": {
             "overall": {
-              "score": 5,
+              "score": 4.5,
               "reason": "「想了一年的对夹终于吃上了」，从西南专程飞东北赤峰打卡"
             },
             "dishes": {
-              "score": 5,
+              "score": 4.5,
               "reason": "本地网友认证对夹需排队但真好吃，咸口锅包肉更是无敌惊艳"
             },
             "value": {
@@ -6033,7 +6029,7 @@
           "durationText": "05:50",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "天津本地人96赞认证「从小吃到大」「最推荐狗食馆」"
             },
             "dishes": {
@@ -6096,7 +6092,7 @@
           "durationText": "09:10",
           "ratings": {
             "overall": {
-              "score": 4.5,
+              "score": 4,
               "reason": "20.0万点赞！二刷天津一天狂炫碳水高热量的市井美食"
             },
             "dishes": {
@@ -6157,7 +6153,7 @@
           "durationText": "03:31",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "156赞本地网友一眼认出二七长江路老店，口碑「好吃不贵」"
             },
             "dishes": {
@@ -6222,7 +6218,7 @@
           "durationText": "09:08",
           "ratings": {
             "overall": {
-              "score": 4,
+              "score": 3.5,
               "reason": "从揭阳吃到潮州探索潮汕肠粉、生腌与沙茶牛肉粿"
             },
             "dishes": {

@@ -42,6 +42,14 @@ const APPLE_EMOJI_MAP: Record<string, string> = {
   '💰': '1f4b0.png',
   '🕒': '1f552.png',
   '🍓': '1f353.png',
+  '✨': '2728.png',
+  '🎁': '1f381.png',
+  '🫶': '1faf6.png',
+  '💎': '1f48e.png',
+  '🌟': '1f31f.png',
+  '🎀': '1f380.png',
+  '🦊': '1f98a.png',
+  '🐱': '1f431.png',
 };
 
 function normalizeEmojiKey(emoji: string): string {

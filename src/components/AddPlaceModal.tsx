@@ -14,6 +14,7 @@ import {
   BLOGGER_EMOJI_PRESETS,
   BUSINESS_STATUS_META,
   CATEGORY_META,
+  CONTRIBUTOR_EMOJI_PRESETS,
   PARTY_SIZE_META,
   RATING_DIM_META,
   REVIEW_NATURE_META,
@@ -31,6 +32,7 @@ import {
   type VideoStance,
 } from '../types';
 import { createEmptyRatings } from '../utils/ratings';
+import { AppleEmoji } from './AppleEmoji';
 import { StarRatingRow } from './StarRatingRow';
 
 export type AddModalInitialMode =
@@ -122,6 +124,17 @@ export function AddPlaceModal({
   const [newBloggerEmoji, setNewBloggerEmoji] = useState('🥢');
   const [newBloggerColor, setNewBloggerColor] = useState(
     BLOGGER_COLOR_PRESETS[0]
+  );
+  const [newBloggerContributorName, setNewBloggerContributorName] = useState('');
+  const [newBloggerContributorEmoji, setNewBloggerContributorEmoji] = useState(
+    CONTRIBUTOR_EMOJI_PRESETS[0]
+  );
+
+  // Existing blogger contributor editor
+  const [editingContributorId, setEditingContributorId] = useState<string | null>(null);
+  const [contribNameDraft, setContribNameDraft] = useState('');
+  const [contribEmojiDraft, setContribEmojiDraft] = useState(
+    CONTRIBUTOR_EMOJI_PRESETS[0]
   );
 
   const [formError, setFormError] = useState('');
@@ -412,6 +425,7 @@ export function AddPlaceModal({
     if (!newBloggerName.trim()) return;
     const handle =
       newBloggerHandle.trim() || `@${newBloggerName.trim().replace(/\s+/g, '')}`;
+    const contributorName = newBloggerContributorName.trim();
     const blogger: Blogger = {
       id: `blogger-${Date.now()}`,
       name: newBloggerName.trim(),
@@ -422,12 +436,21 @@ export function AddPlaceModal({
       profileUrl: `https://www.douyin.com/search/${encodeURIComponent(
         newBloggerName.trim()
       )}?type=user`,
+      ...(contributorName
+        ? {
+            contributor: {
+              name: contributorName,
+              emoji: newBloggerContributorEmoji,
+            },
+          }
+        : {}),
     };
     onSaveBlogger(blogger);
     setBloggerId(blogger.id);
     setNewBloggerName('');
     setNewBloggerHandle('');
     setNewBloggerSpecialty('');
+    setNewBloggerContributorName('');
     setShowQuickBlogger(false);
   };
 
@@ -1134,6 +1157,33 @@ export function AddPlaceModal({
                   />
                 </div>
 
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <input
+                    type="text"
+                    value={newBloggerContributorName}
+                    onChange={(e) => setNewBloggerContributorName(e.target.value)}
+                    placeholder="贡献者昵称（选填，悬停小角标可见）"
+                    className="rounded-xl border border-white/10 bg-black/35 px-3 py-2 text-xs text-zinc-100"
+                  />
+                  <div className="flex items-center gap-1 flex-wrap">
+                    <span className="text-[11px] text-zinc-400 mr-1">角标:</span>
+                    {CONTRIBUTOR_EMOJI_PRESETS.map((em) => (
+                      <button
+                        key={em}
+                        type="button"
+                        onClick={() => setNewBloggerContributorEmoji(em)}
+                        className={`flex h-7 w-7 items-center justify-center rounded-lg cursor-pointer transition ${
+                          newBloggerContributorEmoji === em
+                            ? 'bg-amber-500 ring-1 ring-white/50'
+                            : 'bg-white/6 hover:bg-white/12'
+                        }`}
+                      >
+                        <AppleEmoji emoji={em} size={14} />
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <div className="flex items-center gap-1">
@@ -1142,13 +1192,13 @@ export function AddPlaceModal({
                           key={em}
                           type="button"
                           onClick={() => setNewBloggerEmoji(em)}
-                          className={`h-7 w-7 rounded-lg text-sm cursor-pointer transition ${
+                          className={`flex h-7 w-7 items-center justify-center rounded-lg cursor-pointer transition ${
                             newBloggerEmoji === em
                               ? 'bg-amber-500 text-zinc-950'
                               : 'bg-white/6 hover:bg-white/12'
                           }`}
                         >
-                          {em}
+                          <AppleEmoji emoji={em} size={15} />
                         </button>
                       ))}
                     </div>
@@ -1180,6 +1230,10 @@ export function AddPlaceModal({
                 </div>
               </form>
 
+              <div className="rounded-xl border border-white/8 bg-white/[0.03] px-3 py-2 text-[11px] text-zinc-400">
+                可点右侧「编辑贡献者」在本机实时预览小角标；确认后告诉我即可写入集中配置并发布让全网好友看见。
+              </div>
+
               <div className="space-y-2">
                 {bloggers.map((b) => {
                   const videoCount = places.reduce(
@@ -1187,46 +1241,146 @@ export function AddPlaceModal({
                       acc + p.videos.filter((v) => v.bloggerId === b.id).length,
                     0
                   );
+                  const isEditingContrib = editingContributorId === b.id;
                   return (
                     <div
                       key={b.id}
-                      className="flex items-center justify-between rounded-2xl border border-white/8 bg-white/4 p-3"
+                      className="rounded-2xl border border-white/8 bg-white/4 p-3 space-y-2.5"
                     >
-                      <div className="flex items-center gap-3 min-w-0">
-                        <span
-                          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-base text-zinc-950 font-bold"
-                          style={{ backgroundColor: b.avatarColor }}
-                        >
-                          {b.avatarEmoji}
-                        </span>
-                        <div className="min-w-0">
-                          <div className="flex items-center gap-2">
-                            <span className="text-xs font-semibold text-white">
-                              {b.name}
-                            </span>
-                            <span className="text-[11px] text-zinc-500">
-                              {b.handle}
-                            </span>
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-3 min-w-0">
+                          <span
+                            className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
+                            style={{ backgroundColor: `${b.avatarColor}38` }}
+                          >
+                            <AppleEmoji emoji={b.avatarEmoji} size={18} />
+                            {b.contributor && (
+                              <span
+                                title={`由 ${b.contributor.name} 推荐贡献`}
+                                className="absolute -bottom-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full border border-white/25 bg-zinc-950/90 shadow-sm"
+                              >
+                                <AppleEmoji emoji={b.contributor.emoji} size={10} />
+                              </span>
+                            )}
+                          </span>
+                          <div className="min-w-0">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span className="text-xs font-semibold text-white">
+                                {b.name}
+                              </span>
+                              <span className="text-[11px] text-zinc-500">
+                                {b.handle}
+                              </span>
+                              {b.contributor && (
+                                <span className="inline-flex items-center gap-1 rounded-full bg-white/8 px-2 py-0.5 text-[10px] text-zinc-300">
+                                  <AppleEmoji emoji={b.contributor.emoji} size={10} />
+                                  <span>{b.contributor.name} 贡献</span>
+                                </span>
+                              )}
+                            </div>
+                            <div className="mt-0.5 text-[11px] text-zinc-400 truncate">
+                              {b.specialty} · 已收录 {videoCount} 条视频
+                            </div>
                           </div>
-                          <div className="mt-0.5 text-[11px] text-zinc-400 truncate">
-                            {b.specialty} · 已收录 {videoCount} 条视频
-                          </div>
+                        </div>
+
+                        <div className="flex items-center gap-1 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              if (isEditingContrib) {
+                                setEditingContributorId(null);
+                              } else {
+                                setEditingContributorId(b.id);
+                                setContribNameDraft(b.contributor?.name ?? '');
+                                setContribEmojiDraft(
+                                  b.contributor?.emoji ?? CONTRIBUTOR_EMOJI_PRESETS[0]
+                                );
+                              }
+                            }}
+                            className="rounded-full border border-white/12 bg-white/5 px-2.5 py-1 text-[11px] text-zinc-300 hover:bg-white/12 hover:text-white transition cursor-pointer"
+                          >
+                            {isEditingContrib ? '收起' : '编辑贡献者'}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => onDeleteBlogger(b.id)}
+                            disabled={bloggers.length <= 1}
+                            title={
+                              bloggers.length <= 1
+                                ? '至少保留一位博主'
+                                : '移除'
+                            }
+                            className="rounded-lg p-1.5 text-zinc-500 hover:bg-red-500/15 hover:text-red-300 disabled:opacity-25 cursor-pointer"
+                          >
+                            <Trash2 className="h-4 w-4" />
+                          </button>
                         </div>
                       </div>
 
-                      <button
-                        type="button"
-                        onClick={() => onDeleteBlogger(b.id)}
-                        disabled={bloggers.length <= 1}
-                        title={
-                          bloggers.length <= 1
-                            ? '至少保留一位博主'
-                            : '移除'
-                        }
-                        className="rounded-lg p-1.5 text-zinc-500 hover:bg-red-500/15 hover:text-red-300 disabled:opacity-25 cursor-pointer"
-                      >
-                        <Trash2 className="h-4 w-4" />
-                      </button>
+                      {isEditingContrib && (
+                        <div className="rounded-xl border border-white/10 bg-black/30 p-2.5 space-y-2">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <input
+                              type="text"
+                              value={contribNameDraft}
+                              onChange={(e) => setContribNameDraft(e.target.value)}
+                              placeholder="输入贡献者名字（留空即清除角标）"
+                              className="flex-1 min-w-[160px] rounded-lg border border-white/10 bg-black/40 px-2.5 py-1.5 text-xs text-zinc-100"
+                            />
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const trimmed = contribNameDraft.trim();
+                                onSaveBlogger({
+                                  ...b,
+                                  contributor: trimmed
+                                    ? { name: trimmed, emoji: contribEmojiDraft }
+                                    : undefined,
+                                });
+                                setEditingContributorId(null);
+                              }}
+                              className="rounded-full bg-amber-500 px-3 py-1.5 text-[11px] font-semibold text-zinc-950 hover:bg-amber-400 cursor-pointer"
+                            >
+                              保存角标
+                            </button>
+                            {b.contributor && (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  onSaveBlogger({
+                                    ...b,
+                                    contributor: undefined,
+                                  });
+                                  setEditingContributorId(null);
+                                }}
+                                className="rounded-full border border-white/12 px-2.5 py-1.5 text-[11px] text-zinc-400 hover:text-red-300 cursor-pointer"
+                              >
+                                清除
+                              </button>
+                            )}
+                          </div>
+                          <div className="flex items-center gap-1 flex-wrap">
+                            <span className="text-[11px] text-zinc-400 mr-1">
+                              选择小图标:
+                            </span>
+                            {CONTRIBUTOR_EMOJI_PRESETS.map((em) => (
+                              <button
+                                key={em}
+                                type="button"
+                                onClick={() => setContribEmojiDraft(em)}
+                                className={`flex h-7 w-7 items-center justify-center rounded-lg cursor-pointer transition ${
+                                  contribEmojiDraft === em
+                                    ? 'bg-amber-500 ring-1 ring-white/50'
+                                    : 'bg-white/6 hover:bg-white/12'
+                                }`}
+                              >
+                                <AppleEmoji emoji={em} size={14} />
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      )}
                     </div>
                   );
                 })}

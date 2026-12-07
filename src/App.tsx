@@ -453,11 +453,14 @@ export function App() {
   };
 
   const handleSaveBlogger = (blogger: Blogger) => {
+    const exists = dataset.bloggers.some((b) => b.id === blogger.id);
     setDataset((prev) => ({
       ...prev,
-      bloggers: [...prev.bloggers, blogger],
+      bloggers: exists
+        ? prev.bloggers.map((b) => (b.id === blogger.id ? blogger : b))
+        : [...prev.bloggers, blogger],
     }));
-    showToast(`已关注「${blogger.name}」`);
+    showToast(exists ? `已更新「${blogger.name}」` : `已关注「${blogger.name}」`);
   };
 
   const handleDeleteBlogger = (bloggerId: string) => {

@@ -1,4 +1,12 @@
-import type { AppDataset, Blogger, BloggerFeedFile, CityPreset, Place } from '../types';
+import type {
+  AppDataset,
+  Blogger,
+  BloggerContributor,
+  BloggerFeedFile,
+  CityPreset,
+  Place,
+} from '../types';
+import contributorsMap from './contributors.json';
 import dageFeed from './bloggers/dage.json';
 import pangshiFeed from './bloggers/pangshi.json';
 import wulalaFeed from './bloggers/wulala.json';
@@ -40,15 +48,24 @@ export const CITY_PRESETS: CityPreset[] = [
   { name: '长春', lat: 43.866, lng: 125.320, zoom: 12 },
 ];
 
+const CONTRIBUTORS = contributorsMap as Record<string, BloggerContributor>;
+
+const RAW_FEEDS: BloggerFeedFile[] = [
+  dageFeed as BloggerFeedFile,
+  pangshiFeed as BloggerFeedFile,
+  xiaozhenFeed as BloggerFeedFile,
+  wulalaFeed as BloggerFeedFile,
+  caomeixiongFeed as BloggerFeedFile,
+];
+
 export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
-  [
-    dageFeed as BloggerFeedFile,
-    pangshiFeed as BloggerFeedFile,
-    xiaozhenFeed as BloggerFeedFile,
-    wulalaFeed as BloggerFeedFile,
-    caomeixiongFeed as BloggerFeedFile,
-  ],
-  'multi-5bloggers-20261207b'
+  RAW_FEEDS.map((feed) => {
+    const contributor = CONTRIBUTORS[feed.blogger.id];
+    return contributor
+      ? { ...feed, blogger: { ...feed.blogger, contributor } }
+      : feed;
+  }),
+  'multi-5bloggers-20261207-strict'
 );
 
 export const SEED_BLOGGERS: Blogger[] = SEED_DATASET.bloggers;
