@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
+import { LocateFixed } from 'lucide-react';
 import L from '../utils/leafletSetup';
 import 'leaflet.markercluster';
 import {
@@ -28,17 +29,23 @@ interface MapCanvasProps {
   hoveredPlaceId: string | null;
   tileProvider: MapTileProvider;
   showAvoidOnMap: boolean;
+  highlightAvoidPins?: boolean;
   isSidebarOpen: boolean;
   topLeftSlot?: ReactNode;
   flyTarget: { lat: number; lng: number; zoom: number; seq: number } | null;
+  fitBoundsTarget?: { points: [number, number][]; seq: number } | null;
+  userLocation?: { lat: number; lng: number } | null;
+  isLocating?: boolean;
   isPickingLocation: boolean;
   activeRouteStops?: ActiveRouteStopPin[];
   isRoutePlannerOpen?: boolean;
+  routeSheetMode?: 'peek' | 'expanded' | 'collapsed';
   onSelectPlace: (placeId: string) => void;
   onPickLocation: (wgsLat: number, wgsLng: number) => void;
   onCancelPickLocation: () => void;
   onChangeTileProvider: (provider: MapTileProvider) => void;
   onToggleShowAvoid: () => void;
+  onRequestLocation?: () => void;
   onOpenRoutePlanner?: () => void;
   onOpenAddModal: () => void;
   onOpenDataModal: () => void;
@@ -110,11 +117,16 @@ function createPlaceIcon(
   isSelected: boolean,
   isHovered: boolean,
   bloggers: Blogger[] = [],
-  selectedBloggerIds: string[] = []
+  selectedBloggerIds: string[] = [],
+  highlightAvoidPins = false
 ): L.DivIcon {
   const cat = CATEGORY_META[place.category];
   const summary = computePlaceSummary(place);
   const active = isSelected || isHovered;
+  const isWeakened =
+    (summary.isAvoid || place.businessStatus === 'closed') &&
+    !active &&
+    !highlightAvoidPins;
   const shortName =
     place.name.length > 11 ? `${place.name.slice(0, 10)}…` : place.name;
 
@@ -147,8 +159,8 @@ function createPlaceIcon(
         ? '#FF9F0A'
         : 'rgba(255,255,255,0.88)';
 
-  const pinSize = active ? 38 : 32;
-  const glyphSize = active ? 21 : 17;
+  const pinSize = isWeakened ? 22 : active ? 38 : 32;
+  const glyphSize = isWeakened ? 12 : active ? 21 : 17;
   const glyph = hasBloggerMatch
     ? renderAppleEmojiHtml(
         matchingBloggers[0].avatarEmoji,
@@ -156,22 +168,24 @@ function createPlaceIcon(
         'filter:drop-shadow(0 1px 2px rgba(0,0,0,0.55));'
       )
     : summary.isAvoid
-      ? renderAppleEmojiHtml('💣', active ? 19 : 16)
+      ? renderAppleEmojiHtml('💣', isWeakened ? 12 : active ? 19 : 16)
       : renderAppleEmojiHtml(cat.emoji, glyphSize);
 
   const consensusBadgeCount = isMultiBloggerConsensus
     ? matchingBloggers.length
     : summary.uniqueBloggerCount;
 
-  const topRightBadge = summary.isAvoid
-    ? `<span style="position:absolute;top:-5px;right:-8px;padding:0 4px;height:15px;border-radius:9999px;background:#FF453A;color:#fff;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">避雷</span>`
-    : isMultiBloggerConsensus
-      ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${consensusBadgeCount}</span></span>`
-      : summary.isControversial
-        ? `<span style="position:absolute;top:-6px;right:-7px;width:16px;height:16px;border-radius:9999px;background:#F59E0B;display:flex;align-items:center;justify-content:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('⚡', 10)}</span>`
-        : summary.isConsensus
-          ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${summary.uniqueBloggerCount}</span></span>`
-          : '';
+  const topRightBadge = isWeakened
+    ? ''
+    : summary.isAvoid
+      ? `<span style="position:absolute;top:-5px;right:-8px;padding:0 4px;height:15px;border-radius:9999px;background:#FF453A;color:#fff;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">避雷</span>`
+      : isMultiBloggerConsensus
+        ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${consensusBadgeCount}</span></span>`
+        : summary.isControversial
+          ? `<span style="position:absolute;top:-6px;right:-7px;width:16px;height:16px;border-radius:9999px;background:#F59E0B;display:flex;align-items:center;justify-content:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('⚡', 10)}</span>`
+          : summary.isConsensus
+            ? `<span style="position:absolute;top:-6px;right:-9px;padding:0 4px;height:16px;gap:2px;border-radius:9999px;background:#FF9F0A;color:#141518;font-size:9px;font-weight:800;display:flex;align-items:center;border:1.5px solid #141518;">${renderAppleEmojiHtml('🏆', 10)}<span>×${summary.uniqueBloggerCount}</span></span>`
+            : '';
 
   const statusDot =
     place.visitStatus === 'wishlist'
@@ -181,7 +195,9 @@ function createPlaceIcon(
         : '';
 
   const glowClass =
-    summary.hasMustGo && !summary.isAvoid && !isSelected ? 'must-go-glow' : '';
+    summary.hasMustGo && !summary.isAvoid && !isSelected && !isWeakened
+      ? 'must-go-glow'
+      : '';
 
   const labelBg = isSelected
     ? '#F5F5F7'
@@ -204,16 +220,18 @@ function createPlaceIcon(
       ? `<span style="margin-left:4px;color:${isSelected ? '#B45309' : '#FBBF24'};font-weight:700;">${summary.avgRatings.overall.toFixed(1)}</span>`
       : '';
 
+  const labelHtml = isWeakened
+    ? ''
+    : `<div style="margin-top:4px;padding:2px 8px;border-radius:9999px;background:${labelBg};backdrop-filter:blur(10px);color:${labelText};font-size:11px;font-weight:500;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,0.42);border:1px solid ${labelBorder};font-variant-numeric:tabular-nums;">${escapeHtml(shortName)}${scoreBadge}</div>`;
+
   const html = `
-    <div style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);pointer-events:auto;">
-      <div class="${glowClass}" style="position:relative;width:${pinSize}px;height:${pinSize}px;border-radius:9999px;background:${pinBg};border:2px solid ${ringColor};box-shadow:0 ${active ? '12px 28px rgba(0,0,0,0.65)' : '5px 14px rgba(0,0,0,0.48)'};display:flex;align-items:center;justify-content:center;transition:all 0.16s ease;transform:${active ? 'scale(1.12)' : 'scale(1)'};">
+    <div data-pin-weakened="${isWeakened ? '1' : '0'}" style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);pointer-events:auto;opacity:${isWeakened ? 0.56 : 1};">
+      <div data-pin-circle="1" class="${glowClass}" style="position:relative;width:${pinSize}px;height:${pinSize}px;border-radius:9999px;background:${pinBg};border:${isWeakened ? '1.5px' : '2px'} solid ${ringColor};box-shadow:0 ${active ? '12px 28px rgba(0,0,0,0.65)' : isWeakened ? '2px 6px rgba(0,0,0,0.35)' : '5px 14px rgba(0,0,0,0.48)'};display:flex;align-items:center;justify-content:center;transition:all 0.16s ease;transform:${active ? 'scale(1.12)' : 'scale(1)'};">
         ${glyph}
         ${statusDot}
         ${topRightBadge}
       </div>
-      <div style="margin-top:4px;padding:2px 8px;border-radius:9999px;background:${labelBg};backdrop-filter:blur(10px);color:${labelText};font-size:11px;font-weight:500;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,0.42);border:1px solid ${labelBorder};font-variant-numeric:tabular-nums;">
-        ${escapeHtml(shortName)}${scoreBadge}
-      </div>
+      ${labelHtml}
     </div>
   `;
 
@@ -235,17 +253,23 @@ export function MapCanvas({
   hoveredPlaceId,
   tileProvider,
   showAvoidOnMap,
+  highlightAvoidPins = false,
   isSidebarOpen,
   topLeftSlot,
   flyTarget,
+  fitBoundsTarget = null,
+  userLocation = null,
+  isLocating = false,
   isPickingLocation,
   activeRouteStops = [],
   isRoutePlannerOpen = false,
+  routeSheetMode = 'collapsed',
   onSelectPlace,
   onPickLocation,
   onCancelPickLocation,
   onChangeTileProvider,
   onToggleShowAvoid,
+  onRequestLocation,
   onOpenRoutePlanner,
   onOpenAddModal,
   onOpenDataModal,
@@ -257,6 +281,7 @@ export function MapCanvas({
   const tileLayerRef = useRef<L.TileLayer | null>(null);
   const clusterGroupRef = useRef<L.LayerGroup | null>(null);
   const routeLayerRef = useRef<L.LayerGroup | null>(null);
+  const userLocationLayerRef = useRef<L.LayerGroup | null>(null);
   const markersMapRef = useRef<Map<string, L.Marker>>(new Map());
 
   const pickingRef = useRef(isPickingLocation);
@@ -289,8 +314,8 @@ export function MapCanvas({
     if (!containerRef.current || mapRef.current) return;
 
     const map = L.map(containerRef.current, {
-      center: [31.224, 121.462],
-      zoom: 12,
+      center: [31.8, 115.5],
+      zoom: 5,
       minZoom: 2,
       maxZoom: 18,
       zoomControl: false,
@@ -337,10 +362,12 @@ export function MapCanvas({
     });
 
     const routeLayer = L.layerGroup().addTo(map);
+    const userLocationLayer = L.layerGroup().addTo(map);
 
     mapRef.current = map;
     clusterGroupRef.current = clusterGroup;
     routeLayerRef.current = routeLayer;
+    userLocationLayerRef.current = userLocationLayer;
 
     const handleResize = () => {
       map.invalidateSize({ animate: false });
@@ -366,6 +393,7 @@ export function MapCanvas({
       tileLayerRef.current = null;
       clusterGroupRef.current = null;
       routeLayerRef.current = null;
+      userLocationLayerRef.current = null;
     };
   }, []);
 
@@ -426,14 +454,18 @@ export function MapCanvas({
           place.id === selectedPlaceId,
           place.id === hoveredPlaceId,
           bloggers,
-          selectedBloggerIds
+          selectedBloggerIds,
+          highlightAvoidPins
         ),
         zIndexOffset:
           place.id === selectedPlaceId
             ? 1000
-            : summary.hasMustGo
-              ? 300
-              : 0,
+            : (summary.isAvoid || place.businessStatus === 'closed') &&
+                !highlightAvoidPins
+              ? -100
+              : summary.hasMustGo
+                ? 300
+                : 0,
       });
 
       marker.on('click', () => {
@@ -448,7 +480,7 @@ export function MapCanvas({
 
     markersMapRef.current = nextMap;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [places, tileProvider, bloggers, selectedBloggerIds]);
+  }, [places, tileProvider, bloggers, selectedBloggerIds, highlightAvoidPins]);
 
   // Fast icon refresh when selection/hover/bloggers change
   useEffect(() => {
@@ -458,20 +490,41 @@ export function MapCanvas({
       const isSelected = place.id === selectedPlaceId;
       const isHovered = place.id === hoveredPlaceId;
       const summary = computePlaceSummary(place);
+      const isWeakened =
+        (summary.isAvoid || place.businessStatus === 'closed') &&
+        !isSelected &&
+        !isHovered &&
+        !highlightAvoidPins;
       marker.setIcon(
         createPlaceIcon(
           place,
           isSelected,
           isHovered,
           bloggers,
-          selectedBloggerIds
+          selectedBloggerIds,
+          highlightAvoidPins
         )
       );
       marker.setZIndexOffset(
-        isSelected ? 1000 : isHovered ? 800 : summary.hasMustGo ? 300 : 0
+        isSelected
+          ? 1000
+          : isHovered
+            ? 800
+            : isWeakened
+              ? -100
+              : summary.hasMustGo
+                ? 300
+                : 0
       );
     }
-  }, [places, selectedPlaceId, hoveredPlaceId, bloggers, selectedBloggerIds]);
+  }, [
+    places,
+    selectedPlaceId,
+    hoveredPlaceId,
+    bloggers,
+    selectedBloggerIds,
+    highlightAvoidPins,
+  ]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -482,6 +535,42 @@ export function MapCanvas({
       easeLinearity: 0.25,
     });
   }, [flyTarget, tileProvider]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !fitBoundsTarget || fitBoundsTarget.points.length === 0) return;
+    const mapped = fitBoundsTarget.points.map(([lat, lng]) =>
+      toMapCoords(lat, lng, tileProvider)
+    );
+    if (mapped.length === 1) {
+      map.flyTo(mapped[0], 14, { duration: 0.7, easeLinearity: 0.25 });
+      return;
+    }
+    const bounds = map.getBounds();
+    const anyVisible = mapped.some((pt) => bounds.contains(pt));
+    if (!anyVisible) {
+      map.fitBounds(L.latLngBounds(mapped), {
+        paddingTopLeft: [isSidebarOpen && window.innerWidth >= 768 ? 380 : 32, 90],
+        paddingBottomRight: [40, 80],
+        maxZoom: 13,
+      });
+    }
+  }, [fitBoundsTarget, tileProvider, isSidebarOpen]);
+
+  useEffect(() => {
+    const layer = userLocationLayerRef.current;
+    if (!layer) return;
+    layer.clearLayers();
+    if (!userLocation) return;
+    const [lat, lng] = toMapCoords(userLocation.lat, userLocation.lng, tileProvider);
+    const icon = L.divIcon({
+      className: 'doumap-div-icon',
+      html: `<div style="position:relative;width:18px;height:18px;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;"><span style="position:absolute;inset:-6px;border-radius:9999px;background:rgba(10,132,255,0.28);animation:ping 1.8s cubic-bezier(0,0,0.2,1) infinite;"></span><span style="width:14px;height:14px;border-radius:9999px;background:#0A84FF;border:2.5px solid #FFFFFF;box-shadow:0 2px 8px rgba(0,0,0,0.5);"></span></div>`,
+      iconSize: [0, 0],
+      iconAnchor: [0, 0],
+    });
+    L.marker([lat, lng], { icon, interactive: false, zIndexOffset: 900 }).addTo(layer);
+  }, [userLocation, tileProvider]);
 
   // Render active route polyline & numbered stop pins
   useEffect(() => {
@@ -525,15 +614,21 @@ export function MapCanvas({
     });
 
     if (coords.length >= 2) {
+      const isMobile = window.innerWidth < 768;
       map.fitBounds(L.latLngBounds(coords), {
-        paddingTopLeft: [isSidebarOpen && window.innerWidth >= 768 ? 390 : 40, 95],
-        paddingBottomRight: [window.innerWidth >= 768 ? 470 : 40, 95],
+        paddingTopLeft: [isSidebarOpen && !isMobile ? 390 : 36, 95],
+        paddingBottomRight: [
+          !isMobile ? 470 : 36,
+          isMobile && routeSheetMode === 'peek'
+            ? Math.round(window.innerHeight * 0.52)
+            : 95,
+        ],
         maxZoom: 14,
       });
     } else if (coords.length === 1) {
       map.flyTo(coords[0], 14, { duration: 0.65 });
     }
-  }, [activeRouteStops, tileProvider, isSidebarOpen]);
+  }, [activeRouteStops, tileProvider, isSidebarOpen, routeSheetMode]);
 
   return (
     <div className="relative h-full w-full select-none">
@@ -689,6 +784,25 @@ export function MapCanvas({
             </span>
           ))}
         </div>
+      )}
+
+      {/* On-demand locate button above Leaflet zoom controls */}
+      {onRequestLocation && (
+        <button
+          type="button"
+          data-testid="locate-me-btn"
+          onClick={onRequestLocation}
+          disabled={isLocating}
+          title="定位到我附近（仅按需本机计算，不上传位置）"
+          aria-label="定位到我附近"
+          className={`pointer-events-auto apple-glass absolute bottom-[calc(var(--sab)+96px)] md:bottom-[96px] right-2.5 z-[900] flex h-8 w-8 items-center justify-center rounded-xl transition cursor-pointer shadow-lg ${
+            userLocation
+              ? 'text-sky-400 border border-sky-400/40'
+              : 'text-zinc-200 hover:bg-white/15 hover:text-white'
+          } ${isLocating ? 'animate-pulse opacity-75' : ''}`}
+        >
+          <LocateFixed className="h-4 w-4" />
+        </button>
       )}
 
       {/* Bottom-left subtle Apple dark legend */}

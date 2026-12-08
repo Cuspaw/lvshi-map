@@ -8,7 +8,10 @@ import {
 import { DataStudioModal } from './components/DataStudioModal';
 import { MapCanvas } from './components/MapCanvas';
 import { PlaceDetailDrawer } from './components/PlaceDetailDrawer';
-import { RoutePlannerDrawer } from './components/RoutePlannerDrawer';
+import {
+  RoutePlannerDrawer,
+  type RouteSheetMode,
+} from './components/RoutePlannerDrawer';
 import { SidebarPanel } from './components/SidebarPanel';
 import { TopBloggerBar } from './components/TopBloggerBar';
 import { CITY_PRESETS } from './data/seedData';
@@ -43,6 +46,7 @@ import { computePlaceSummary } from './utils/ratings';
 import {
   buildDayPlan,
   generateCityRoutePlan,
+  haversineKm,
   type RouteDayPlan,
   type RouteDaysOption,
   type RoutePartyOption,
@@ -83,6 +87,17 @@ export function App() {
     seq: number;
   } | null>(null);
   const flySeqRef = useRef(0);
+  const [fitBoundsTarget, setFitBoundsTarget] = useState<{
+    points: [number, number][];
+    seq: number;
+  } | null>(null);
+  const fitBoundsSeqRef = useRef(0);
+
+  const [userLocation, setUserLocation] = useState<{
+    lat: number;
+    lng: number;
+  } | null>(null);
+  const [isLocating, setIsLocating] = useState(false);
 
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [addModalMode, setAddModalMode] = useState<AddModalInitialMode>({
@@ -99,8 +114,10 @@ export function App() {
   const [topBarHeight, setTopBarHeight] = useState(38);
   const toastTimerRef = useRef<number | null>(null);
 
-  // Route planner state (A+B multi-day city itinerary)
-  const [isRoutePlannerOpen, setIsRoutePlannerOpen] = useState(false);
+  // Route planner state (A+B multi-day city itinerary, decoupled from sheet open state)
+  const [hasActiveRoute, setHasActiveRoute] = useState(false);
+  const [routeSheetMode, setRouteSheetMode] =
+    useState<RouteSheetMode>('collapsed');
   const [routeCity, setRouteCity] = useState('上海');
   const [routeDays, setRouteDays] = useState<RouteDaysOption>(1);
   const a2hs = useAddToHomeScreen();
@@ -325,6 +342,12 @@ export function App() {
           (sb.avgRatings.experience ?? -1) - (sa.avgRatings.experience ?? -1)
         );
       }
+      if (filters.sortBy === 'distance' && userLocation) {
+        return (
+          haversineKm(userLocation.lat, userLocation.lng, a.lat, a.lng) -
+          haversineKm(userLocation.lat, userLocation.lng, b.lat, b.lng)
+        );
+      }
       if (filters.sortBy === 'price_asc') {
         return a.avgPrice - b.avgPrice;
       }
@@ -334,21 +357,88 @@ export function App() {
     });
 
     return list;
-  }, [dataset.places, filters, bloggerMap]);
+  }, [dataset.places, filters, bloggerMap, userLocation]);
+
+  const filteredPlacesRef = useRef(filteredPlaces);
+  filteredPlacesRef.current = filteredPlaces;
 
   const selectedPlace = useMemo(
     () => dataset.places.find((p) => p.id === selectedPlaceId) ?? null,
     [dataset.places, selectedPlaceId]
   );
 
+  // Close stale detail drawer whenever filters exclude the currently open place
+  useEffect(() => {
+    if (selectedPlaceId && !filteredPlaces.some((p) => p.id === selectedPlaceId)) {
+      setSelectedPlaceId(null);
+    }
+  }, [filteredPlaces, selectedPlaceId]);
+
+  // Debounced auto-fit map when search query narrows down results outside viewport
+  useEffect(() => {
+    const q = filters.searchQuery.trim();
+    if (!q) return;
+    const timer = window.setTimeout(() => {
+      const current = filteredPlacesRef.current;
+      if (current.length === 0) return;
+      fitBoundsSeqRef.current += 1;
+      setFitBoundsTarget({
+        points: current.slice(0, 40).map((p) => [p.lat, p.lng]),
+        seq: fitBoundsSeqRef.current,
+      });
+    }, 350);
+    return () => window.clearTimeout(timer);
+  }, [filters.searchQuery]);
+
   const triggerFlyTo = useCallback((lat: number, lng: number, zoom: number) => {
     flySeqRef.current += 1;
     setFlyTarget({ lat, lng, zoom, seq: flySeqRef.current });
   }, []);
 
+  const requestUserLocation = useCallback(
+    (switchToDistance = true) => {
+      if (typeof navigator === 'undefined' || !('geolocation' in navigator)) {
+        showToast('当前浏览器不支持定位，可手动选城市查看');
+        return;
+      }
+      setIsLocating(true);
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const coords = {
+            lat: pos.coords.latitude,
+            lng: pos.coords.longitude,
+          };
+          setUserLocation(coords);
+          setIsLocating(false);
+          if (switchToDistance) {
+            setFilters((prev) => ({
+              ...prev,
+              city: '全部',
+              district: '全部',
+              sortBy: 'distance',
+            }));
+          }
+          triggerFlyTo(coords.lat, coords.lng, 13);
+          showToast('已定位，按离你最近排序（位置仅在本机计算）');
+        },
+        () => {
+          setIsLocating(false);
+          showToast('未获取定位权限，可手动选城市或拖动地图查看');
+        },
+        { enableHighAccuracy: false, timeout: 8000, maximumAge: 60000 }
+      );
+    },
+    [showToast, triggerFlyTo]
+  );
+
   const handleSelectCity = useCallback(
     (city: string) => {
-      setFilters((prev) => ({ ...prev, city, district: '全部' }));
+      setFilters((prev) => ({
+        ...prev,
+        city,
+        district: '全部',
+        searchQuery: '',
+      }));
       const preset = CITY_PRESETS.find((c) => c.name === city);
       if (preset) {
         triggerFlyTo(preset.lat, preset.lng, preset.zoom);
@@ -369,7 +459,9 @@ export function App() {
   const handleSelectPlace = useCallback(
     (placeId: string) => {
       setSelectedPlaceId(placeId);
-      setIsRoutePlannerOpen(false);
+      if (hasActiveRoute) {
+        setRouteSheetMode('collapsed');
+      }
       if (typeof window !== 'undefined' && window.innerWidth < 768) {
         setIsSidebarOpen(false);
       }
@@ -378,7 +470,7 @@ export function App() {
         triggerFlyTo(place.lat, place.lng, 15);
       }
     },
-    [dataset.places, triggerFlyTo]
+    [dataset.places, hasActiveRoute, triggerFlyTo]
   );
 
   const routeEligibleCities = useMemo(() => {
@@ -425,8 +517,11 @@ export function App() {
     setSelectedPlaceId(null);
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
       setIsSidebarOpen(false);
+      setRouteSheetMode('peek');
+    } else {
+      setRouteSheetMode('expanded');
     }
-    setIsRoutePlannerOpen(true);
+    setHasActiveRoute(true);
   }, [
     filters.city,
     routeCity,
@@ -438,7 +533,7 @@ export function App() {
   ]);
 
   const activeRouteStops = useMemo(() => {
-    if (!isRoutePlannerOpen) return [];
+    if (!hasActiveRoute) return [];
     const activeDay =
       routeDayPlans.find((d) => d.dayIndex === activeRouteDayIndex) ??
       routeDayPlans[0];
@@ -448,7 +543,7 @@ export function App() {
       order: s.order,
       color: activeDay.color,
     }));
-  }, [isRoutePlannerOpen, routeDayPlans, activeRouteDayIndex]);
+  }, [hasActiveRoute, routeDayPlans, activeRouteDayIndex]);
 
   const handleUpdateStatus = (placeId: string, status: VisitStatus) => {
     const today = new Date().toISOString().slice(0, 10);
@@ -458,11 +553,22 @@ export function App() {
         p.id === placeId ? { ...p, visitStatus: status, updatedAt: today } : p
       ),
     }));
+    let firstBackupTip = '';
+    if (status === 'wishlist' || status === 'visited') {
+      try {
+        if (!localStorage.getItem('lvshi_local_backup_tip_v1')) {
+          localStorage.setItem('lvshi_local_backup_tip_v1', '1');
+          firstBackupTip = '（保存在本机浏览器，可在「数据」导出备份）';
+        }
+      } catch {
+        // ignore storage errors
+      }
+    }
     const label =
       status === 'wishlist'
-        ? '已加入「想去」❤️'
+        ? `已加入「想去」❤️${firstBackupTip}`
         : status === 'visited'
-          ? '已标记「已拔草」✅'
+          ? `已标记「已拔草」✅${firstBackupTip}`
           : '已取消标记';
     showToast(label);
   };
@@ -656,6 +762,7 @@ export function App() {
         hoveredPlaceId={hoveredPlaceId}
         tileProvider={tileProvider}
         showAvoidOnMap={filters.showAvoidOnMap}
+        highlightAvoidPins={filters.visitStatus === 'avoid'}
         isSidebarOpen={isSidebarOpen}
         topLeftSlot={
           <TopBloggerBar
@@ -674,9 +781,13 @@ export function App() {
           />
         }
         flyTarget={flyTarget}
+        fitBoundsTarget={fitBoundsTarget}
+        userLocation={userLocation}
+        isLocating={isLocating}
         isPickingLocation={isPickingLocation}
         activeRouteStops={activeRouteStops}
-        isRoutePlannerOpen={isRoutePlannerOpen}
+        isRoutePlannerOpen={hasActiveRoute}
+        routeSheetMode={routeSheetMode}
         onSelectPlace={handleSelectPlace}
         onPickLocation={(lat, lng) => {
           setPickedCoords({ lat, lng });
@@ -695,11 +806,20 @@ export function App() {
             showAvoidOnMap: !prev.showAvoidOnMap,
           }))
         }
+        onRequestLocation={() => requestUserLocation(true)}
         onOpenRoutePlanner={() => {
-          if (isRoutePlannerOpen) {
-            setIsRoutePlannerOpen(false);
-          } else {
+          if (!hasActiveRoute) {
             handleOpenRoutePlanner();
+          } else if (routeSheetMode === 'collapsed') {
+            setSelectedPlaceId(null);
+            if (typeof window !== 'undefined' && window.innerWidth < 768) {
+              setIsSidebarOpen(false);
+              setRouteSheetMode('peek');
+            } else {
+              setRouteSheetMode('expanded');
+            }
+          } else {
+            setRouteSheetMode('collapsed');
           }
         }}
         onOpenAddModal={() => {
@@ -713,27 +833,41 @@ export function App() {
       <SidebarPanel
         places={filteredPlaces}
         allPlacesCount={dataset.places.length}
+        cityTotalCount={
+          filters.city === '全部'
+            ? dataset.places.length
+            : (cityCounts.get(filters.city) ?? 0)
+        }
         bloggers={dataset.bloggers}
         availableCities={availableCities}
         cityCounts={cityCounts}
         availableDistricts={availableDistricts}
         filters={filters}
         selectedPlaceId={selectedPlaceId}
+        userLocation={userLocation}
+        isLocating={isLocating}
         isOpen={isSidebarOpen}
         onToggleOpen={() =>
           setIsSidebarOpen((prev) => {
             const next = !prev;
             if (next && typeof window !== 'undefined' && window.innerWidth < 768) {
               setSelectedPlaceId(null);
-              setIsRoutePlannerOpen(false);
+              if (hasActiveRoute) {
+                setRouteSheetMode('collapsed');
+              }
             }
             return next;
           })
         }
-        onChangeFilters={(patch) =>
-          setFilters((prev) => ({ ...prev, ...patch }))
-        }
+        onChangeFilters={(patch) => {
+          if (patch.sortBy === 'distance' && !userLocation) {
+            requestUserLocation(true);
+            return;
+          }
+          setFilters((prev) => ({ ...prev, ...patch }));
+        }}
         onSelectCity={handleSelectCity}
+        onRequestLocation={() => requestUserLocation(true)}
         onResetFilters={() => {
           setFilters(INITIAL_FILTERS);
           const allPreset = CITY_PRESETS[0];
@@ -747,7 +881,8 @@ export function App() {
       />
 
       <RoutePlannerDrawer
-        isOpen={isRoutePlannerOpen}
+        hasActiveRoute={hasActiveRoute}
+        sheetMode={routeSheetMode}
         city={routeCity}
         availableCities={routeEligibleCities}
         allPlaces={dataset.places}
@@ -866,7 +1001,12 @@ export function App() {
         }}
         onSelectPlace={handleSelectPlace}
         onCopyShareText={handleCopyAddress}
-        onClose={() => setIsRoutePlannerOpen(false)}
+        onChangeSheetMode={setRouteSheetMode}
+        onEndRoute={() => {
+          setHasActiveRoute(false);
+          setRouteSheetMode('collapsed');
+          showToast('已结束当前路线');
+        }}
       />
 
       <PlaceDetailDrawer
@@ -934,7 +1074,7 @@ export function App() {
           a2hs.showBanner &&
           !isSidebarOpen &&
           !selectedPlace &&
-          !isRoutePlannerOpen
+          !hasActiveRoute
         }
         canNativeInstall={a2hs.canNativeInstall}
         onAction={() => {

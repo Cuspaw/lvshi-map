@@ -101,6 +101,7 @@ function PlaceDetailDrawerContent({
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [editingRatings, setEditingRatings] = useState(false);
+  const [expandedNatureIds, setExpandedNatureIds] = useState<Record<string, boolean>>({});
 
   const isMobile = useIsMobile(768);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -118,6 +119,14 @@ function PlaceDetailDrawerContent({
   const summary = computePlaceSummary(place);
 
   const primaryVideo = place.videos[0];
+  const ratingBloggers = Array.from(
+    new Map(
+      place.videos
+        .map((v) => bloggerMap.get(v.bloggerId))
+        .filter((b): b is Blogger => Boolean(b))
+        .map((b) => [b.id, b])
+    ).values()
+  );
   const knownFriendNames = Array.from(
     new Set(['我', '旅伴A', ...place.notes.map((n) => n.authorName)])
   );
@@ -376,13 +385,41 @@ function PlaceDetailDrawerContent({
 
         {/* 4-Dimension Independent Star Ratings */}
         <section className="rounded-2xl border border-white/8 bg-white/5 p-4 space-y-3">
-          <div className="flex items-center justify-between">
-            <div>
+          <div className="flex items-start justify-between gap-2">
+            <div className="min-w-0 space-y-1">
               <div className="text-xs font-semibold text-white">
                 博主 4 维评价（五星制）
               </div>
-              <div className="text-[11px] text-zinc-500">
-                视频未提及的维度标为「未提及」，不强行打分
+              {ratingBloggers.length > 0 && (
+                <div
+                  data-testid="ratings-blogger-attribution"
+                  className="flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-300"
+                >
+                  {ratingBloggers.length === 1 ? (
+                    <>
+                      <span className="inline-flex items-center gap-1 rounded-full bg-white/8 px-2 py-0.5 text-zinc-100">
+                        <AppleEmoji emoji={ratingBloggers[0].avatarEmoji} size={12} />
+                        <span className="font-medium">{ratingBloggers[0].name}</span>
+                      </span>
+                      {primaryVideo && (
+                        <span
+                          title={REVIEW_NATURE_META[primaryVideo.reviewNature ?? 'unknown'].hint}
+                          className={`rounded-full border px-2 py-0.5 text-[10px] ${REVIEW_NATURE_META[primaryVideo.reviewNature ?? 'unknown'].badgeClass}`}
+                        >
+                          {REVIEW_NATURE_META[primaryVideo.reviewNature ?? 'unknown'].label}
+                        </span>
+                      )}
+                    </>
+                  ) : (
+                    <span className="text-zinc-300">
+                      由 {ratingBloggers.map((b) => b.name).join('、')} 等{' '}
+                      {ratingBloggers.length} 位博主综合评分
+                    </span>
+                  )}
+                </div>
+              )}
+              <div className="text-[11px] text-zinc-400">
+                视频未提及的维度标为「视频未提及」，不强行打分
               </div>
             </div>
 
@@ -390,7 +427,7 @@ function PlaceDetailDrawerContent({
               <button
                 type="button"
                 onClick={() => setEditingRatings((v) => !v)}
-                className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/6 px-2.5 py-1 text-[11px] text-zinc-300 hover:bg-white/12 transition cursor-pointer"
+                className="shrink-0 inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/6 px-2.5 py-1 text-[11px] text-zinc-300 hover:bg-white/12 transition cursor-pointer"
               >
                 <Sliders className="h-3 w-3" />
                 <span>{editingRatings ? '完成微调' : '微调星级'}</span>
@@ -454,7 +491,7 @@ function PlaceDetailDrawerContent({
                     </div>
                   </div>
                   {firstReason && (
-                    <div className="mt-1 text-[11px] text-zinc-400 leading-snug">
+                    <div className="mt-1.5 text-xs text-zinc-300 leading-relaxed">
                       {firstReason}
                     </div>
                   )}
@@ -531,7 +568,7 @@ function PlaceDetailDrawerContent({
           )}
 
           {place.queueTip && (
-            <div className="rounded-xl border border-amber-400/20 bg-amber-500/8 p-2.5 text-xs text-amber-200/90 leading-relaxed">
+            <div className="rounded-xl border border-amber-400/20 bg-amber-500/8 p-3 text-[13px] text-amber-100/95 leading-relaxed">
               <span className="font-semibold text-amber-300">贴士：</span>
               {place.queueTip}
             </div>
@@ -584,9 +621,13 @@ function PlaceDetailDrawerContent({
                         <div className="text-xs font-semibold text-white truncate">
                           {blogger?.name || '关注博主'}
                         </div>
-                        <div className="text-[10px] text-zinc-500 truncate">
-                          {video.publishedAt}
-                          {sourceLabel ? ` · 来源: ${sourceLabel}` : ''}
+                        <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-400">
+                          <span>{video.publishedAt}</span>
+                          {sourceLabel && (
+                            <span className="rounded-md bg-white/8 px-1.5 py-0.5 text-[10px] text-zinc-300">
+                              来源：{sourceLabel}
+                            </span>
+                          )}
                         </div>
                         {blogger?.contributor && (
                           <div
@@ -606,18 +647,35 @@ function PlaceDetailDrawerContent({
                     </div>
 
                     <div className="flex items-center gap-1.5 shrink-0">
-                      <span
-                        className={`rounded-full border px-2 py-0.5 text-[10px] ${nature.badgeClass}`}
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setExpandedNatureIds((prev) => ({
+                            ...prev,
+                            [video.id]: !prev[video.id],
+                          }))
+                        }
+                        title={nature.hint}
+                        className={`rounded-full border px-2 py-0.5 text-[11px] cursor-pointer transition hover:brightness-110 ${nature.badgeClass}`}
                       >
                         {nature.label}
-                      </span>
+                      </button>
                       <span
-                        className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${stance.badgeClass}`}
+                        className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${stance.badgeClass}`}
                       >
                         {stance.label}
                       </span>
                     </div>
                   </div>
+
+                  {expandedNatureIds[video.id] && (
+                    <div className="rounded-xl border border-amber-400/25 bg-amber-500/10 px-3 py-2 text-xs text-amber-100/90 leading-relaxed">
+                      <span className="font-semibold text-amber-300">
+                        「{nature.label}」说明：
+                      </span>
+                      {nature.hint}
+                    </div>
+                  )}
 
                   <a
                     href={video.douyinUrl}
@@ -639,13 +697,13 @@ function PlaceDetailDrawerContent({
                     </div>
                   </a>
 
-                  <div className="rounded-xl bg-black/25 p-2.5 text-xs text-zinc-300 leading-relaxed">
+                  <div className="rounded-xl bg-black/25 p-3 text-[13px] text-zinc-200 leading-relaxed">
                     <span className="font-semibold text-white">核心评价：</span>
                     {video.highlightQuote}
                   </div>
 
                   {video.warningNote && (
-                    <div className="rounded-xl border border-red-500/20 bg-red-500/10 px-2.5 py-2 text-xs text-red-200 leading-relaxed">
+                    <div className="rounded-xl border border-red-500/20 bg-red-500/10 px-3 py-2.5 text-[13px] text-red-100 leading-relaxed">
                       <span className="font-semibold text-red-300">
                         避坑 / 缺点：
                       </span>

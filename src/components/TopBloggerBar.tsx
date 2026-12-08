@@ -52,7 +52,6 @@ export function TopBloggerBar({
   onChangeFilters,
   onOpenBloggerManager,
 }: TopBloggerBarProps) {
-  const [multiSelect, setMultiSelect] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const barRef = useRef<HTMLDivElement>(null);
@@ -128,20 +127,7 @@ export function TopBloggerBar({
     });
   };
 
-  const handleClickBlogger = (bloggerId: string, closeOnSingle = false) => {
-    if (!multiSelect) {
-      const alreadyOnlySelected =
-        selectedBloggerIds.length === 1 &&
-        selectedBloggerIds[0] === bloggerId &&
-        visitStatus !== 'consensus';
-      onChangeFilters({
-        selectedBloggerIds: alreadyOnlySelected ? [] : [bloggerId],
-        ...(visitStatus === 'consensus' ? { visitStatus: 'all' } : {}),
-      });
-      if (closeOnSingle) setDropdownOpen(false);
-      return;
-    }
-
+  const handleClickBlogger = (bloggerId: string) => {
     const exists = selectedBloggerIds.includes(bloggerId);
     const next = exists
       ? selectedBloggerIds.filter((id) => id !== bloggerId)
@@ -152,6 +138,15 @@ export function TopBloggerBar({
     });
   };
 
+  const handleSoloBlogger = (bloggerId: string, e: React.MouseEvent) => {
+    e.stopPropagation();
+    onChangeFilters({
+      selectedBloggerIds: [bloggerId],
+      ...(visitStatus === 'consensus' ? { visitStatus: 'all' } : {}),
+    });
+    setDropdownOpen(false);
+  };
+
   const handleToggleConsensus = () => {
     const nextStatus = visitStatus === 'consensus' ? 'all' : 'consensus';
     onChangeFilters({
@@ -160,13 +155,10 @@ export function TopBloggerBar({
     });
   };
 
-  const handleToggleMultiMode = () => {
-    const nextMulti = !multiSelect;
-    setMultiSelect(nextMulti);
-    if (!nextMulti && selectedBloggerIds.length > 1) {
-      onChangeFilters({ selectedBloggerIds: [selectedBloggerIds[0]] });
-    }
-  };
+  const hiddenDesktopCount = Math.max(
+    0,
+    bloggers.length - inlineDesktopBloggers.length
+  );
 
   const renderInlinePill = (b: Blogger) => {
     const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
@@ -253,13 +245,18 @@ export function TopBloggerBar({
             data-testid="blogger-dropdown-trigger"
             onClick={() => setDropdownOpen((v) => !v)}
             aria-label="展开全部博主网格"
-            title={`展开全部 ${bloggers.length} 位博主网格（支持搜索 / 多选）`}
-            className={`flex h-6 w-6 items-center justify-center rounded-full border transition cursor-pointer ${
+            title={`展开全部 ${bloggers.length} 位博主（自由点选一位或多位）`}
+            className={`flex h-6 items-center justify-center gap-0.5 rounded-full border px-1.5 transition cursor-pointer ${
               dropdownOpen || selectedBloggerIds.length > 1
                 ? 'border-amber-400/50 bg-amber-500/20 text-amber-200'
                 : 'border-white/10 bg-white/10 text-zinc-200 hover:bg-white/18'
             }`}
           >
+            {hiddenDesktopCount > 0 && (
+              <span className="hidden md:inline text-[10px] font-semibold tabular-nums">
+                +{hiddenDesktopCount}
+              </span>
+            )}
             <ChevronDown
               className={`h-3.5 w-3.5 transition-transform ${
                 dropdownOpen ? 'rotate-180' : ''
@@ -291,9 +288,9 @@ export function TopBloggerBar({
           <button
             type="button"
             onClick={onOpenBloggerManager}
-            title="管理博主或编辑贡献者小角标"
+            title="管理关注博主"
             className="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-white/6 hover:bg-white/14 transition cursor-pointer"
-            aria-label="管理博主或编辑贡献者小角标"
+            aria-label="管理关注博主"
           >
             <AppleEmoji emoji="⚙️" size={13} />
           </button>
@@ -312,8 +309,8 @@ export function TopBloggerBar({
             style={{ transformOrigin: 'top left' }}
             className="apple-glass absolute top-full left-0 mt-2 z-[1200] w-[min(calc(100vw-24px),480px)] rounded-2xl p-3 shadow-2xl space-y-2.5"
           >
-          <div className="flex items-center gap-2">
-            <div className="relative flex-1">
+          <div className="flex items-center gap-1.5">
+            <div className="relative flex-1 min-w-0">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-zinc-500" />
               <input
                 ref={searchInputRef}
@@ -334,18 +331,17 @@ export function TopBloggerBar({
               )}
             </div>
 
-            <button
-              type="button"
-              onClick={handleToggleMultiMode}
-              title={multiSelect ? '点击切回单选博主' : '开启后可多选对比多位博主'}
-              className={`shrink-0 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition cursor-pointer ${
-                multiSelect
-                  ? 'border-sky-400/50 bg-sky-500/20 text-sky-200'
-                  : 'border-white/10 bg-white/5 text-zinc-300 hover:bg-white/12'
-              }`}
-            >
-              {multiSelect ? '多选中' : '单选/多选'}
-            </button>
+            {selectedBloggerIds.length > 0 && (
+              <button
+                type="button"
+                data-testid="blogger-clear-selection-btn"
+                onClick={handleSelectAll}
+                title="清空已选博主，查看全部"
+                className="shrink-0 rounded-full border border-sky-400/35 bg-sky-500/15 px-2.5 py-1.5 text-[11px] font-medium text-sky-200 hover:bg-sky-500/25 transition cursor-pointer whitespace-nowrap"
+              >
+                已选 {selectedBloggerIds.length} · 清空
+              </button>
+            )}
 
             <button
               type="button"
@@ -356,6 +352,15 @@ export function TopBloggerBar({
               className="shrink-0 rounded-full border border-white/10 bg-white/5 px-2.5 py-1.5 text-[11px] text-zinc-300 hover:bg-white/12 hover:text-white transition cursor-pointer"
             >
               管理
+            </button>
+
+            <button
+              type="button"
+              data-testid="blogger-dropdown-done-btn"
+              onClick={() => setDropdownOpen(false)}
+              className="shrink-0 rounded-full bg-white px-2.5 py-1.5 text-[11px] font-semibold text-zinc-950 hover:bg-zinc-200 transition cursor-pointer"
+            >
+              完成
             </button>
           </div>
 
@@ -368,14 +373,23 @@ export function TopBloggerBar({
               filteredGridBloggers.map((b) => {
                 const stats = bloggerStats.get(b.id) ?? { total: 0, avoid: 0 };
                 const selected = selectedBloggerIds.includes(b.id);
+                const isSoleSelected =
+                  selected && selectedBloggerIds.length === 1;
                 const contribTip = b.contributor
                   ? ` · 由 ${b.contributor.name} 推荐贡献`
                   : '';
                 return (
-                  <button
+                  <div
                     key={b.id}
-                    type="button"
-                    onClick={() => handleClickBlogger(b.id, true)}
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => handleClickBlogger(b.id)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        handleClickBlogger(b.id);
+                      }
+                    }}
                     title={`${b.name} (${b.handle}) · ${b.specialty}${contribTip}`}
                     style={
                       selected
@@ -391,6 +405,16 @@ export function TopBloggerBar({
                         : 'border-white/8 bg-white/[0.04] text-zinc-200 hover:bg-white/10'
                     }`}
                   >
+                    {selectedBloggerIds.length >= 1 && !isSoleSelected && (
+                      <button
+                        type="button"
+                        onClick={(e) => handleSoloBlogger(b.id, e)}
+                        title={`仅看 ${b.name}`}
+                        className="absolute top-2 left-2 rounded-full border border-white/15 bg-black/45 px-1.5 py-0.5 text-[9px] font-medium text-zinc-300 hover:border-amber-400/50 hover:text-amber-200 transition cursor-pointer"
+                      >
+                        只看
+                      </button>
+                    )}
                     {selected && (
                       <Check className="absolute top-2 right-2 h-3.5 w-3.5 text-amber-400" />
                     )}
@@ -417,7 +441,7 @@ export function TopBloggerBar({
                         <span className="truncate">{b.contributor.name} 推荐</span>
                       </span>
                     )}
-                  </button>
+                  </div>
                 );
               })
             )}

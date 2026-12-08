@@ -14,7 +14,8 @@ export type SortOption =
   | 'value'
   | 'experience'
   | 'price_asc'
-  | 'newest';
+  | 'newest'
+  | 'distance';
 
 export type MapTileProvider = 'amap_dark' | 'dark_matter' | 'amap_light';
 
@@ -300,23 +301,27 @@ export const PARTY_SIZE_META: Record<
 
 export const REVIEW_NATURE_META: Record<
   ReviewNature,
-  { label: string; badgeClass: string }
+  { label: string; badgeClass: string; hint: string }
 > = {
   self_paid: {
     label: '自费实测',
     badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/25',
+    hint: '博主自费探店实测，内容参考度较高',
   },
   revisit: {
     label: '二刷复测',
     badgeClass: 'bg-purple-500/15 text-purple-300 border-purple-500/25',
+    hint: '博主二次及以上复访验证',
   },
   suspected_ad: {
     label: '疑似推广',
     badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/25',
+    hint: '视频存在团购挂载、商业合作或软广特征，评分与推荐仅供参考',
   },
   unknown: {
     label: '探店实录',
     badgeClass: 'bg-white/8 text-zinc-400 border-white/12',
+    hint: '探店视频实录提炼',
   },
 };
 

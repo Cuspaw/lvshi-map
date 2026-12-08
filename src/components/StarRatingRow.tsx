@@ -17,7 +17,12 @@ export function StarRatingRow({
 
   if (score === null && !interactive) {
     return (
-      <span className="text-[11px] font-medium text-zinc-500">未提及</span>
+      <span
+        title="原视频未提及该维度，不强行打分"
+        className="text-xs font-medium text-zinc-400"
+      >
+        视频未提及
+      </span>
     );
   }
 

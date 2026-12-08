@@ -1222,7 +1222,7 @@ export function AddPlaceModal({
                                 {b.name}
                               </span>
                               <span className="text-[11px] text-zinc-500">
-                                {b.handle}
+                                抖音号 {b.handle}
                               </span>
                               {b.contributor && (
                                 <span className="inline-flex items-center gap-1 rounded-full bg-white/8 px-2 py-0.5 text-[10px] text-zinc-300">

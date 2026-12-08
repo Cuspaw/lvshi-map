@@ -1,7 +1,6 @@
 import { useRef, useState } from 'react';
 import {
   Check,
-  Code2,
   Copy,
   Download,
   FileSpreadsheet,
@@ -319,25 +318,13 @@ export function DataStudioModal({
             </div>
           </section>
 
-          <section className="rounded-2xl border border-dashed border-white/15 bg-white/3 p-4 space-y-1.5">
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-zinc-200">
-              <Code2 className="h-4 w-4 text-amber-400" />
-              <span>3. 抖音数据扩展接口</span>
-            </div>
-            <p className="text-[11px] text-zinc-400 leading-relaxed">
-              已在 <code className="rounded bg-white/10 px-1 py-0.5 text-zinc-200">src/services/douyinParser.ts</code>{' '}
-              预留 <code className="rounded bg-white/10 px-1 py-0.5 text-zinc-200">registerDouyinParser()</code>{' '}
-              接入位，后续新增博主或批量同步可无缝叠加。
-            </p>
-          </section>
-
-          <section className="flex items-center justify-between rounded-2xl border border-white/8 bg-white/4 px-4 py-3">
+          <section className="flex items-center justify-between gap-3 rounded-2xl border border-white/8 bg-white/4 px-4 py-3">
             <div>
               <div className="text-xs font-semibold text-zinc-200">
                 重置为初始博主轨迹数据
               </div>
               <div className="text-[11px] text-zinc-500">
-                恢复为内置的「达哥在上海」实测数据
+                恢复内置 {dataset.bloggers.length} 位博主初始数据，将清空本机「想去 / 已拔草」与未同步笔记
               </div>
             </div>
 

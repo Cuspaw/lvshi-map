@@ -3,6 +3,7 @@ import {
   ChevronDown,
   ChevronLeft,
   ChevronRight,
+  LocateFixed,
   RotateCcw,
   Search,
   SlidersHorizontal,
@@ -23,22 +24,27 @@ import {
   type TimeSlot,
 } from '../types';
 import { computePlaceSummary } from '../utils/ratings';
+import { haversineKm } from '../utils/routePlanner';
 import { AppleEmoji } from './AppleEmoji';
 import { APPLE_SPRING, useIsMobile, useSwipeToDismiss } from './MotionSheet';
 
 interface SidebarPanelProps {
   places: Place[];
   allPlacesCount: number;
+  cityTotalCount: number;
   bloggers: Blogger[];
   availableCities: string[];
   cityCounts: Map<string, number>;
   availableDistricts: string[];
   filters: FilterState;
   selectedPlaceId: string | null;
+  userLocation?: { lat: number; lng: number } | null;
+  isLocating?: boolean;
   isOpen: boolean;
   onToggleOpen: () => void;
   onChangeFilters: (patch: Partial<FilterState>) => void;
   onSelectCity: (city: string) => void;
+  onRequestLocation?: () => void;
   onResetFilters: () => void;
   onOpenRoutePlanner?: () => void;
   onSelectPlace: (placeId: string) => void;
@@ -69,16 +75,20 @@ const PRICE_OPTIONS: { value: PriceTier; label: string }[] = [
 export function SidebarPanel({
   places,
   allPlacesCount,
+  cityTotalCount,
   bloggers,
   availableCities,
   cityCounts,
   availableDistricts,
   filters,
   selectedPlaceId,
+  userLocation = null,
+  isLocating = false,
   isOpen,
   onToggleOpen,
   onChangeFilters,
   onSelectCity,
+  onRequestLocation,
   onResetFilters,
   onOpenRoutePlanner,
   onSelectPlace,
@@ -405,6 +415,27 @@ export function SidebarPanel({
               </button>
             )}
 
+            {onRequestLocation && (
+              <button
+                type="button"
+                data-testid="sidebar-nearby-btn"
+                onClick={() => {
+                  setCityPickerOpen(false);
+                  onRequestLocation();
+                }}
+                disabled={isLocating}
+                title="点击后向浏览器请求定位，按离我最近排序"
+                className={`shrink-0 inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${
+                  userLocation
+                    ? 'border-sky-400/45 bg-sky-500/18 text-sky-200'
+                    : 'border-white/12 bg-white/6 text-zinc-200 hover:bg-white/12'
+                }`}
+              >
+                <LocateFixed className={`h-3 w-3 ${isLocating ? 'animate-pulse text-sky-300' : 'text-sky-400'}`} />
+                <span>{isLocating ? '定位中' : '附近'}</span>
+              </button>
+            )}
+
             {showInstallEntry && onOpenInstallGuide && (
               <button
                 type="button"
@@ -584,6 +615,7 @@ export function SidebarPanel({
               className="rounded-lg border border-white/10 bg-zinc-900/90 px-2 py-1 text-[11px] font-medium text-zinc-200 focus:outline-none focus:border-amber-400/50 cursor-pointer"
             >
               <option value="overall">整体评分最高</option>
+              <option value="distance">离我最近</option>
               <option value="dishes">推荐菜品最高</option>
               <option value="value">性价比最高</option>
               <option value="experience">环境体验最高</option>
@@ -677,20 +709,35 @@ export function SidebarPanel({
           <div className="flex flex-col items-center justify-center py-14 px-4 text-center">
             <AppleEmoji emoji="🔎" size={28} className="mb-2 opacity-75" />
             <div className="text-xs font-semibold text-zinc-300">
-              当前筛选下暂无店铺
+              {filters.city === '全部' ? '全国' : filters.city}共 {cityTotalCount}{' '}
+              家店，{filters.searchQuery.trim() ? `关键词「${filters.searchQuery.trim()}」` : '当前筛选条件'}下暂无匹配
             </div>
             <p className="mt-1 text-[11px] text-zinc-500">
-              试试切换城市、清空搜索词或重置筛选条件
+              {filters.searchQuery.trim()
+                ? '可以单独清空搜索词，或重置全部筛选条件看看全城好店'
+                : '试试切换城市或重置筛选条件'}
             </p>
-            {hasActiveFilters && (
-              <button
-                type="button"
-                onClick={onResetFilters}
-                className="mt-3 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-zinc-200 transition cursor-pointer"
-              >
-                重置全部筛选
-              </button>
-            )}
+            <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+              {filters.searchQuery.trim() && (
+                <button
+                  type="button"
+                  data-testid="empty-clear-search-btn"
+                  onClick={() => onChangeFilters({ searchQuery: '' })}
+                  className="rounded-full border border-amber-400/40 bg-amber-500/15 px-3.5 py-1.5 text-xs font-medium text-amber-200 hover:bg-amber-500/25 transition cursor-pointer"
+                >
+                  仅清空搜索词
+                </button>
+              )}
+              {hasActiveFilters && (
+                <button
+                  type="button"
+                  onClick={onResetFilters}
+                  className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-zinc-200 transition cursor-pointer"
+                >
+                  重置全部筛选
+                </button>
+              )}
+            </div>
           </div>
         ) : (
           places.map((place) => {
@@ -698,6 +745,9 @@ export function SidebarPanel({
             const summary = computePlaceSummary(place);
             const selected = place.id === selectedPlaceId;
             const biz = BUSINESS_STATUS_META[place.businessStatus];
+            const distKm = userLocation
+              ? haversineKm(userLocation.lat, userLocation.lng, place.lat, place.lng)
+              : null;
 
             return (
               <div
@@ -763,6 +813,14 @@ export function SidebarPanel({
                       <span className="tabular-nums text-zinc-300">
                         ¥{place.avgPrice}/人
                       </span>
+                      {distKm !== null && (
+                        <span className="tabular-nums text-sky-300">
+                          · 距你{' '}
+                          {distKm < 1
+                            ? `${Math.round(distKm * 1000)}m`
+                            : `${distKm.toFixed(1)}km`}
+                        </span>
+                      )}
                     </div>
                   </div>
 

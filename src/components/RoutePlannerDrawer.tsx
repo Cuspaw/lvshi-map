@@ -3,7 +3,10 @@ import {
   ArrowDown,
   ArrowUp,
   Check,
+  ChevronDown,
+  ChevronUp,
   Copy,
+  Map as MapIcon,
   Navigation,
   Plus,
   RefreshCw,
@@ -31,8 +34,11 @@ import {
 import { AppleEmoji } from './AppleEmoji';
 import { APPLE_SPRING, useIsMobile, useSwipeToDismiss } from './MotionSheet';
 
+export type RouteSheetMode = 'peek' | 'expanded' | 'collapsed';
+
 interface RoutePlannerDrawerProps {
-  isOpen: boolean;
+  hasActiveRoute: boolean;
+  sheetMode: RouteSheetMode;
   city: string;
   availableCities: string[];
   allPlaces: Place[];
@@ -55,7 +61,8 @@ interface RoutePlannerDrawerProps {
   onAddPlaceToDay: (dayIndex: number, placeId: string) => void;
   onSelectPlace: (placeId: string) => void;
   onCopyShareText: (text: string) => void;
-  onClose: () => void;
+  onChangeSheetMode: (mode: RouteSheetMode) => void;
+  onEndRoute: () => void;
 }
 
 const DAYS_OPTIONS: { value: RouteDaysOption; label: string }[] = [
@@ -79,15 +86,62 @@ const SOURCE_OPTIONS: { value: RouteSourceMode; label: string }[] = [
 ];
 
 export function RoutePlannerDrawer(props: RoutePlannerDrawerProps) {
+  const isMobile = useIsMobile(768);
+  const activeDay =
+    props.dayPlans.find((d) => d.dayIndex === props.activeDayIndex) ??
+    props.dayPlans[0];
+
+  if (!props.hasActiveRoute) return null;
+
   return (
-    <AnimatePresence>
-      {props.isOpen && <RoutePlannerDrawerContent key="route-planner" {...props} />}
+    <AnimatePresence mode="wait">
+      {props.sheetMode === 'collapsed' ? (
+        activeDay && activeDay.stops.length > 0 ? (
+          <motion.div
+            key="route-floating-pill"
+            data-testid="route-floating-pill"
+            initial={{ opacity: 0, y: 18, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 16, scale: 0.96 }}
+            transition={APPLE_SPRING}
+            className="pointer-events-none fixed inset-x-3 bottom-[calc(var(--sab)+68px)] md:inset-x-auto md:bottom-5 md:left-1/2 md:-translate-x-1/2 z-[1015] flex justify-center"
+          >
+            <div className="pointer-events-auto apple-glass flex items-center gap-2 rounded-full border border-amber-400/35 px-3.5 py-2 text-xs text-zinc-100 shadow-2xl max-w-full">
+              <AppleEmoji emoji="🗺️" size={14} />
+              <span className="truncate font-medium">
+                {props.city} {activeDay.label} · {activeDay.stops.length}站 · 约{' '}
+                {activeDay.totalDistanceKm} km
+              </span>
+              <button
+                type="button"
+                data-testid="route-pill-expand-btn"
+                onClick={() =>
+                  props.onChangeSheetMode(isMobile ? 'peek' : 'expanded')
+                }
+                className="shrink-0 rounded-full bg-amber-500 px-2.5 py-1 text-[11px] font-semibold text-zinc-950 hover:bg-amber-400 transition cursor-pointer"
+              >
+                展开行程
+              </button>
+              <button
+                type="button"
+                data-testid="route-pill-end-btn"
+                onClick={props.onEndRoute}
+                className="shrink-0 rounded-full border border-white/15 bg-white/8 px-2 py-1 text-[11px] text-zinc-300 hover:bg-red-500/20 hover:text-red-200 transition cursor-pointer"
+              >
+                结束
+              </button>
+            </div>
+          </motion.div>
+        ) : null
+      ) : (
+        <RoutePlannerDrawerContent key="route-planner" {...props} />
+      )}
     </AnimatePresence>
   );
 }
 
 function RoutePlannerDrawerContent({
-  isOpen,
+  sheetMode,
   city,
   availableCities,
   allPlaces,
@@ -110,7 +164,8 @@ function RoutePlannerDrawerContent({
   onAddPlaceToDay,
   onSelectPlace,
   onCopyShareText,
-  onClose,
+  onChangeSheetMode,
+  onEndRoute,
 }: RoutePlannerDrawerProps) {
   const [addPickerOpen, setAddPickerOpen] = useState(false);
   const [addQuery, setAddQuery] = useState('');
@@ -120,8 +175,14 @@ function RoutePlannerDrawerContent({
   const scrollRef = useRef<HTMLDivElement>(null);
   const { y: dragY, handleHeaderPointerDown } = useSwipeToDismiss({
     enabled: isMobile,
-    isOpen,
-    onDismiss: onClose,
+    isOpen: sheetMode !== 'collapsed',
+    onDismiss: () => {
+      if (isMobile && sheetMode === 'expanded') {
+        onChangeSheetMode('peek');
+      } else {
+        onChangeSheetMode('collapsed');
+      }
+    },
     scrollRef,
   });
 
@@ -163,6 +224,11 @@ function RoutePlannerDrawerContent({
     window.setTimeout(() => setCopiedItinerary(false), 1800);
   };
 
+  const mobileHeightCls =
+    sheetMode === 'peek'
+      ? 'h-[48dvh] max-h-[52dvh]'
+      : 'h-[82dvh] max-h-[calc(100%-var(--sat)-var(--sab)-68px)]';
+
   return (
     <motion.div
       initial={
@@ -174,10 +240,11 @@ function RoutePlannerDrawerContent({
       }
       transition={APPLE_SPRING}
       style={{ '--drawer-top': `${topOffset}px` } as CSSProperties}
-      className="pointer-events-none absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto max-h-[calc(100%-var(--sat)-var(--sab)-68px)] md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1025] flex md:w-[430px] lg:w-[450px]"
+      className={`pointer-events-none absolute left-2.5 right-2.5 bottom-[calc(var(--sab)+10px)] top-auto ${mobileHeightCls} md:h-auto md:max-h-none md:top-[var(--drawer-top)] md:left-auto md:right-3.5 md:bottom-3.5 z-[1025] flex md:w-[430px] lg:w-[450px] transition-[height,max-height] duration-200`}
     >
       <motion.aside
         data-testid="route-planner-drawer"
+        data-sheet-mode={sheetMode}
         style={isMobile ? { y: dragY } : undefined}
         className="pointer-events-auto apple-glass flex w-full max-h-full flex-col rounded-[24px] md:rounded-[26px] overflow-hidden shadow-2xl"
       >
@@ -188,7 +255,7 @@ function RoutePlannerDrawerContent({
           <div className="md:hidden mx-auto mt-2 mb-0.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />
 
           {/* Header */}
-          <div className="border-b border-white/8 px-4 sm:px-5 pt-3 pb-3 space-y-2.5 bg-gradient-to-b from-amber-500/[0.06] to-transparent">
+          <div className="border-b border-white/8 px-4 sm:px-5 pt-2.5 pb-3 space-y-2.5 bg-gradient-to-b from-amber-500/[0.06] to-transparent">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
             <AppleEmoji emoji="🗺️" size={18} />
@@ -197,26 +264,60 @@ function RoutePlannerDrawerContent({
                 同城旅食路线规划
               </h2>
               <p className="text-[11px] text-zinc-400 truncate">
-                自动避开避雷店，结合餐段与距离编排
+                按市区核心与早午晚顺序编排，避开避雷店
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-1 shrink-0">
+            {isMobile && (
+              <button
+                type="button"
+                data-testid="route-sheet-toggle-height"
+                onClick={() =>
+                  onChangeSheetMode(sheetMode === 'peek' ? 'expanded' : 'peek')
+                }
+                title={sheetMode === 'peek' ? '展开看完整行程' : '收半屏露出地图'}
+                className="flex items-center gap-0.5 rounded-full border border-white/12 bg-white/6 px-2 py-1 text-[11px] font-medium text-zinc-200 hover:bg-white/14 transition cursor-pointer"
+              >
+                {sheetMode === 'peek' ? (
+                  <>
+                    <ChevronUp className="h-3 w-3" />
+                    <span>展开</span>
+                  </>
+                ) : (
+                  <>
+                    <ChevronDown className="h-3 w-3" />
+                    <span>半屏</span>
+                  </>
+                )}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => onChangeSheetMode('collapsed')}
+              title="收起面板，保留路线看地图"
+              className="flex items-center gap-1 rounded-full border border-white/12 bg-white/6 px-2 py-1 text-[11px] font-medium text-zinc-200 hover:bg-white/14 transition cursor-pointer"
+            >
+              <MapIcon className="h-3 w-3" />
+              <span className="hidden sm:inline">看地图</span>
+            </button>
             <button
               type="button"
               onClick={onRegenerate}
               title="按当前条件重新推荐路线"
-              className="flex items-center gap-1 rounded-full border border-white/12 bg-white/6 px-2.5 py-1 text-[11px] font-medium text-zinc-200 hover:bg-white/14 transition cursor-pointer"
+              className="flex items-center gap-1 rounded-full border border-white/12 bg-white/6 px-2 py-1 text-[11px] font-medium text-zinc-200 hover:bg-white/14 transition cursor-pointer"
             >
               <RefreshCw className="h-3 w-3" />
-              <span>重排推荐</span>
+              <span className="hidden sm:inline">重排推荐</span>
             </button>
             <button
               type="button"
-              onClick={onClose}
-              aria-label="关闭路线规划"
-              className="rounded-full bg-white/8 p-1.5 text-zinc-400 hover:bg-white/15 hover:text-white transition cursor-pointer"
+              data-testid="route-drawer-end-btn"
+              onClick={onEndRoute}
+              title="清除并结束路线"
+              className="rounded-full bg-white/8 p-1.5 text-zinc-400 hover:bg-red-500/20 hover:text-red-200 transition cursor-pointer"
+              aria-label="结束路线"
             >
               <X className="h-4 w-4" />
             </button>
@@ -374,7 +475,7 @@ function RoutePlannerDrawerContent({
                     type="button"
                     onClick={onReoptimizeActiveDay}
                     title="按当前保留门店重新计算不走回头路的最顺路顺序"
-                    className="rounded-full border border-white/12 bg-white/6 px-2.5 py-0.5 text-[10px] text-zinc-300 hover:bg-white/14 hover:text-white transition cursor-pointer"
+                    className="rounded-full border border-amber-400/40 bg-amber-500/15 px-3 py-1 text-[11px] font-medium text-amber-200 hover:bg-amber-500/25 transition cursor-pointer"
                   >
                     按最顺路重排
                   </button>
@@ -436,8 +537,11 @@ function RoutePlannerDrawerContent({
                               {TIME_SLOT_LABELS[stop.assignedSlot]}
                             </span>
                             {stop.distanceFromPrevKm !== null && (
-                              <span className="text-[10px] text-zinc-400 tabular-nums">
+                              <span className="text-[11px] text-zinc-400 tabular-nums">
                                 距上站约 {stop.distanceFromPrevKm} km
+                                {stop.estTravelLabel
+                                  ? ` · ${stop.estTravelLabel}`
+                                  : ''}
                               </span>
                             )}
                             {summary.avgRatings.overall !== null && (

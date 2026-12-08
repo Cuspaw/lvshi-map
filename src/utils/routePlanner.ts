@@ -25,10 +25,18 @@ export interface RouteStop {
   order: number;
   assignedSlot: TimeSlot;
   distanceFromPrevKm: number | null;
+  estTravelLabel?: string;
   queueWarning?: string;
   verifyWarning?: string;
   partyHint?: string;
   partyMismatch?: boolean;
+}
+
+export function estimateTravelLeg(km: number): string {
+  if (km <= 1.2) {
+    return `步行约 ${Math.max(3, Math.round(km * 14))} 分钟`;
+  }
+  return `打车约 ${Math.max(5, Math.round(((km * 1.28) / 24) * 60))} 分钟`;
 }
 
 export interface RouteDayPlan {
@@ -279,11 +287,74 @@ export function buildDayPlan(
   daysOption: RouteDaysOption,
   reoptimizeOrder = true
 ): RouteDayPlan {
-  const orderedPlaces = reoptimizeOrder
-    ? nearestNeighborOrder(rawPlaces)
-    : rawPlaces;
+  let orderedWithSlots: { place: Place; slot: TimeSlot }[];
 
-  const usedHeavySlots = new Set<TimeSlot>();
+  if (reoptimizeOrder) {
+    const usedHeavySlots = new Set<TimeSlot>();
+    const preAssigned = rawPlaces.map((place) => {
+      const slot = pickBestSlot(place, usedHeavySlots, daysOption);
+      if (slot === 'lunch' || slot === 'dinner' || slot === 'breakfast') {
+        usedHeavySlots.add(slot);
+      }
+      return { place, slot };
+    });
+
+    // Strict chronological meal-slot grouping, nearest-neighbor within each slot
+    const buckets = new Map<TimeSlot, Place[]>();
+    for (const item of preAssigned) {
+      const arr = buckets.get(item.slot) ?? [];
+      arr.push(item.place);
+      buckets.set(item.slot, arr);
+    }
+
+    const slotSequence: TimeSlot[] = [
+      'breakfast',
+      'lunch',
+      'afternoon',
+      'dinner',
+      'latenight',
+    ];
+    orderedWithSlots = [];
+    for (const slot of slotSequence) {
+      const remaining = [...(buckets.get(slot) ?? [])];
+      if (remaining.length === 0) continue;
+      if (orderedWithSlots.length === 0 && remaining.length > 1) {
+        // Seed first slot with most central or nearest-neighbor start
+        const bestPairSeed = nearestNeighborOrder(remaining);
+        for (const p of bestPairSeed) {
+          orderedWithSlots.push({ place: p, slot });
+        }
+      } else {
+        while (remaining.length > 0) {
+          const prev = orderedWithSlots[orderedWithSlots.length - 1]?.place;
+          if (!prev) {
+            orderedWithSlots.push({ place: remaining.shift()!, slot });
+            continue;
+          }
+          let bestIdx = 0;
+          let bestDist = Infinity;
+          for (let i = 0; i < remaining.length; i++) {
+            const d = haversineKm(prev.lat, prev.lng, remaining[i].lat, remaining[i].lng);
+            if (d < bestDist) {
+              bestDist = d;
+              bestIdx = i;
+            }
+          }
+          orderedWithSlots.push({ place: remaining.splice(bestIdx, 1)[0], slot });
+        }
+      }
+    }
+  } else {
+    const usedHeavySlots = new Set<TimeSlot>();
+    orderedWithSlots = rawPlaces.map((place) => {
+      const slot = pickBestSlot(place, usedHeavySlots, daysOption);
+      if (slot === 'lunch' || slot === 'dinner' || slot === 'breakfast') {
+        usedHeavySlots.add(slot);
+      }
+      return { place, slot };
+    });
+  }
+
   const stops: RouteStop[] = [];
   let totalDistanceKm = 0;
   let estBudgetPerPerson = 0;
@@ -291,20 +362,18 @@ export function buildDayPlan(
   let verifyCount = 0;
   const partyNotesSet = new Set<string>();
 
-  for (let i = 0; i < orderedPlaces.length; i++) {
-    const place = orderedPlaces[i];
-    const assignedSlot = pickBestSlot(place, usedHeavySlots, daysOption);
-    if (assignedSlot === 'lunch' || assignedSlot === 'dinner' || assignedSlot === 'breakfast') {
-      usedHeavySlots.add(assignedSlot);
-    }
+  for (let i = 0; i < orderedWithSlots.length; i++) {
+    const { place, slot: assignedSlot } = orderedWithSlots[i];
 
     let distanceFromPrevKm: number | null = null;
+    let estTravelLabel: string | undefined;
     if (i > 0) {
-      const prev = orderedPlaces[i - 1];
+      const prev = orderedWithSlots[i - 1].place;
       distanceFromPrevKm = Number(
         haversineKm(prev.lat, prev.lng, place.lat, place.lng).toFixed(1)
       );
       totalDistanceKm += distanceFromPrevKm;
+      estTravelLabel = estimateTravelLeg(distanceFromPrevKm);
     }
 
     const warnings = detectStopWarnings(place, targetParty);
@@ -321,6 +390,7 @@ export function buildDayPlan(
       order: i + 1,
       assignedSlot,
       distanceFromPrevKm,
+      estTravelLabel,
       ...warnings,
     });
   }
@@ -350,7 +420,7 @@ export function generateCityRoutePlan(
 ): RouteDayPlan[] {
   const { city, days, party, sourceMode, filteredPlaceIds } = options;
 
-  let eligible = allPlaces.filter((p) => {
+  const eligible = allPlaces.filter((p) => {
     if (p.city !== city) return false;
     if (p.businessStatus === 'closed') return false;
     const summary = computePlaceSummary(p);
@@ -363,16 +433,53 @@ export function generateCityRoutePlan(
 
   if (eligible.length === 0) return [];
 
-  eligible = [...eligible].sort(
-    (a, b) =>
-      scorePlaceForPlanner(b, party, sourceMode) -
-      scorePlaceForPlanner(a, party, sourceMode)
-  );
-
   const numDays = days === 0.5 ? 1 : days;
   const stopsPerDay = days === 0.5 ? 3 : 4;
   const maxTotal = Math.min(eligible.length, numDays * stopsPerDay);
-  const selectedPool = eligible.slice(0, maxTotal);
+
+  let selectedPool: Place[];
+  if (eligible.length <= maxTotal) {
+    selectedPool = [...eligible].sort(
+      (a, b) =>
+        scorePlaceForPlanner(b, party, sourceMode) -
+        scorePlaceForPlanner(a, party, sourceMode)
+    );
+  } else {
+    // Anchor in the city's urban core cluster so outer-county spots (e.g. Qiandao Lake) don't blow up city routes
+    const scoredCache = new Map(
+      eligible.map((p) => [p.id, scorePlaceForPlanner(p, party, sourceMode)])
+    );
+    let anchor = eligible[0];
+    let bestAnchorDensity = -Infinity;
+    for (const cand of eligible) {
+      let density = 0;
+      for (const other of eligible) {
+        if (haversineKm(cand.lat, cand.lng, other.lat, other.lng) <= 18) {
+          density += scoredCache.get(other.id) ?? 0;
+        }
+      }
+      if (density > bestAnchorDensity) {
+        bestAnchorDensity = density;
+        anchor = cand;
+      }
+    }
+
+    const corePool = eligible.filter(
+      (p) => haversineKm(anchor.lat, anchor.lng, p.lat, p.lng) <= 22
+    );
+    const rankPool = corePool.length >= maxTotal ? corePool : eligible;
+    selectedPool = [...rankPool]
+      .sort((a, b) => {
+        const distA = haversineKm(anchor.lat, anchor.lng, a.lat, a.lng);
+        const distB = haversineKm(anchor.lat, anchor.lng, b.lat, b.lng);
+        const scoreA =
+          (scoredCache.get(a.id) ?? 0) - Math.max(0, distA - 8) * 0.45;
+        const scoreB =
+          (scoredCache.get(b.id) ?? 0) - Math.max(0, distB - 8) * 0.45;
+        return scoreB - scoreA;
+      })
+      .slice(0, maxTotal);
+  }
 
   const buckets = clusterPlacesByDay(selectedPool, numDays);
   return buckets.map((bucket, idx) =>
@@ -406,8 +513,9 @@ export function formatRouteShareText(
       const tips = [st.queueWarning, st.verifyWarning, st.partyMismatch ? st.partyHint : undefined]
         .filter(Boolean)
         .join('；');
+      const leg = st.estTravelLabel ? ` · ${st.estTravelLabel}` : '';
       lines.push(
-        `  ${st.order}. [${slot}] ${st.place.name}（${st.place.district} · ¥${st.place.avgPrice}/人${dishes}）`
+        `  ${st.order}. [${slot}] ${st.place.name}（${st.place.district} · ¥${st.place.avgPrice}/人${leg}${dishes}）`
       );
       if (tips) lines.push(`     ⚠️ 提示：${tips}`);
     }
