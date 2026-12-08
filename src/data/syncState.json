@@ -1,0 +1,79 @@
+{
+  "lastSyncAt": "2026-12-09",
+  "lastSyncAddedPlaces": 4,
+  "lastSyncAddedVideos": 4,
+  "bloggers": {
+    "blogger-caomeixiong": {
+      "slug": "caomeixiong",
+      "name": "杨草莓熊",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAALaXyhCPB8R2KFQQSw2QJYr5DJgiBsckcaPKTmAQvFL6fGEdqukshuBtJAjEBVmUV",
+      "lastVideoId": "7714914922878927473",
+      "lastPublishedAt": "2026-12-03",
+      "skippedVideoIds": [
+        "7716863566821750649",
+        "7716761327880187237",
+        "7715916267123108451"
+      ]
+    },
+    "blogger-dabiaoge995": {
+      "slug": "dabiaoge995",
+      "name": "大表哥995",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAsYVGyA2-5WVioAAUvXyKXml_pJ9GT3mi-AwQ589e5qgIVuHXpR0FVYhWX86_iJ9k",
+      "lastVideoId": "7716820737600588710",
+      "lastPublishedAt": "2026-12-08",
+      "skippedVideoIds": []
+    },
+    "blogger-dage-shanghai": {
+      "slug": "dage",
+      "name": "达哥在上海",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAe6ww-KW3nCqmIFuwcUz53hN0c73cKndHGTc13X7pGko",
+      "lastVideoId": "7716478219838625472",
+      "lastPublishedAt": "2026-12-07",
+      "skippedVideoIds": []
+    },
+    "blogger-dazhuanchuzi": {
+      "slug": "dazhuanchuzi",
+      "name": "大专厨子",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAtKSbByVW34oh3TpVOdZ4QWOU6nyZ2KiQfKxR03mk5ds",
+      "lastVideoId": "7714619788270117051",
+      "lastPublishedAt": "2026-12-02",
+      "skippedVideoIds": []
+    },
+    "blogger-niangao": {
+      "slug": "niangao",
+      "name": "年糕吃不饱",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAATD5hi1DKiAR-m_mijIj2OAKlGrlK9bKlRO14OZ5QvoA",
+      "lastVideoId": "7711556155479075475",
+      "lastPublishedAt": "2026-11-24",
+      "skippedVideoIds": [
+        "7716754832426314431",
+        "7713465530359145427",
+        "7712757135981005055"
+      ]
+    },
+    "blogger-pangshi": {
+      "slug": "pangshi",
+      "name": "庞师不是师",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAWv-wh5s0ED6JVP5Jn18W2i21I5gzgKnHDFF5930k3_Q",
+      "lastVideoId": "7713914486990750706",
+      "lastPublishedAt": "2026-12-02",
+      "skippedVideoIds": []
+    },
+    "blogger-wulala": {
+      "slug": "wulala",
+      "name": "特别乌啦啦",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAA06cB2RlRk7OHa9kgABE5o1nftc0LTCwGgqnZjp0DRXw",
+      "lastVideoId": "7716808748089625894",
+      "lastPublishedAt": "2026-12-08",
+      "skippedVideoIds": []
+    },
+    "blogger-xiaozhen": {
+      "slug": "xiaozhen",
+      "name": "小珍来咯",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAKmiI2Cz3DQ4HceU1M7zjYL6wxTHhoq3CtcBEVUmzMHK2-3LP0M-RVON_JVL1WNbq",
+      "lastVideoId": "7716469431219637567",
+      "lastPublishedAt": "2026-12-07",
+      "skippedVideoIds": []
+    }
+  }
+}

@@ -11,6 +11,69 @@
   },
   "places": [
     {
+      "id": "dbg-fz-huqia-dongbai",
+      "name": "胡恰·景德江西菜(福州东百中心店)",
+      "city": "福州",
+      "district": "鼓楼区",
+      "subArea": "东街口/东百中心",
+      "address": "福州市鼓楼区八一七北路88号东百中心A馆9楼",
+      "lat": 26.086,
+      "lng": 119.293,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "皮蛋炒粉",
+        "皮蛋肉饼汤",
+        "脆皮水果塔",
+        "酥皮牛肉",
+        "黄喉鱼"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "10:30-22:00",
+      "queueTip": "热门新开门店客流较高，同城亦可搭配打卡附近鑫福屿阿辉捞化",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7716820737600588710",
+          "bloggerId": "blogger-dabiaoge995",
+          "title": "福州也太难买到！小清新路线！ #995好吗 #大次一口 #大表哥995 #胡恰 #福州",
+          "douyinUrl": "https://www.douyin.com/video/7716820737600588710",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "东百中心胡恰新店体验佳，招牌皮蛋炒粉与甜品塔出品稳定"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "皮蛋炒粉辣中带温顺感，水果塔酥脆流心（草莓酱与红豆可续），黄喉鱼无骨"
+            },
+            "value": {
+              "score": 4,
+              "reason": "商场正餐定价合理，甜品配料可免费续加"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "东百中心胡恰皮蛋炒粉配肉饼汤很上头，流心脆皮水果塔草莓酱和红豆还能续。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 9238,
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-08",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "id": "dbg-lj-shuhe-xiaoguofan",
       "name": "束河古镇小锅饭·菌菇炒饭与泡鲁达",
       "city": "丽江",

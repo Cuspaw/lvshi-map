@@ -11,6 +11,67 @@
   },
   "places": [
     {
+      "id": "xiaozhen-st-nanbei-yuwan",
+      "name": "南北手打鱼丸肉饼店(汕头龙北市场旁)",
+      "city": "汕头",
+      "district": "金平区",
+      "subArea": "龙北市场",
+      "address": "广东省汕头市金平区玫瑰园龙北市场旁（近谢氏盛兴丸店，具体门牌出发前核实）",
+      "lat": 23.3708,
+      "lng": 116.7097,
+      "category": "snack",
+      "avgPrice": 45,
+      "mustOrder": [
+        "现打大墨鱼丸",
+        "大虾丸",
+        "手打猪肉饼",
+        "牛肉牛筋丸"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7716469431219637567",
+          "bloggerId": "blogger-xiaozhen",
+          "title": "从未吃过这样的丸子 满满馅料一口鲜～#好好吃饭 #人间烟火 #美食volg",
+          "douyinUrl": "https://www.douyin.com/video/7716469431219637567",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "潮汕现捶现打XL版爆馅鱼丸与肉饼，食材极鲜一口爆汁"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "鲜墨鱼现戳打成丸，可煎可煮，虾丸、墨鱼丸、猪肉饼皆汁水饱满弹牙"
+            },
+            "value": {
+              "score": 4,
+              "reason": "用料扎实个头大，潮汕本地口碑老市井档口"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "现切墨鱼手捶现打出的潮汕XL大丸子，可煎可煮满满馅料一口鲜汁。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 77000,
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "id": "xiaozhen-cd-wangdefu",
       "name": "王得福贵阳铁板烧(成都东郊记忆店)",
       "city": "成都",

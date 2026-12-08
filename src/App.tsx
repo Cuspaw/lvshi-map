@@ -14,7 +14,7 @@ import {
 } from './components/RoutePlannerDrawer';
 import { SidebarPanel } from './components/SidebarPanel';
 import { TopBloggerBar } from './components/TopBloggerBar';
-import { CITY_PRESETS } from './data/seedData';
+import { CITY_PRESETS, SYNC_META } from './data/seedData';
 import {
   deleteCloudNote,
   fetchCloudSnapshot,
@@ -64,6 +64,7 @@ const INITIAL_FILTERS: FilterState = {
   priceTier: 'all',
   sortBy: 'overall',
   showAvoidOnMap: true,
+  recentOnly: false,
 };
 
 export function App() {
@@ -231,11 +232,33 @@ export function App() {
     [dataset.places]
   );
 
+  const recentCutoffDate = useMemo(() => {
+    const base = new Date(`${SYNC_META.lastSyncAt}T00:00:00Z`);
+    if (Number.isNaN(base.getTime())) return '';
+    return new Date(base.getTime() - 7 * 86400 * 1000).toISOString().slice(0, 10);
+  }, []);
+
+  const recentPlacesCount = useMemo(() => {
+    if (!recentCutoffDate) return 0;
+    return dataset.places.filter(
+      (p) =>
+        p.createdAt >= recentCutoffDate ||
+        p.videos.some((v) => v.publishedAt >= recentCutoffDate)
+    ).length;
+  }, [dataset.places, recentCutoffDate]);
+
   const filteredPlaces = useMemo(() => {
     const q = filters.searchQuery.trim().toLowerCase();
 
     const list = dataset.places.filter((place) => {
       const summary = computePlaceSummary(place);
+
+      if (filters.recentOnly && recentCutoffDate) {
+        const isRecent =
+          place.createdAt >= recentCutoffDate ||
+          place.videos.some((v) => v.publishedAt >= recentCutoffDate);
+        if (!isRecent) return false;
+      }
 
       if (
         !filters.showAvoidOnMap &&
@@ -357,7 +380,7 @@ export function App() {
     });
 
     return list;
-  }, [dataset.places, filters, bloggerMap, userLocation]);
+  }, [dataset.places, filters, bloggerMap, userLocation, recentCutoffDate]);
 
   const filteredPlacesRef = useRef(filteredPlaces);
   filteredPlacesRef.current = filteredPlaces;
@@ -876,6 +899,8 @@ export function App() {
         onOpenRoutePlanner={handleOpenRoutePlanner}
         onSelectPlace={handleSelectPlace}
         onHoverPlace={setHoveredPlaceId}
+        syncMeta={SYNC_META}
+        recentPlacesCount={recentPlacesCount}
         showInstallEntry={!a2hs.isStandalone}
         onOpenInstallGuide={a2hs.openModal}
       />

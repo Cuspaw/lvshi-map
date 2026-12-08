@@ -8,6 +8,7 @@ import {
   Search,
   SlidersHorizontal,
   Smartphone,
+  Sparkles,
   X,
 } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
@@ -21,6 +22,7 @@ import {
   type PlaceCategory,
   type PriceTier,
   type SortOption,
+  type SyncMeta,
   type TimeSlot,
 } from '../types';
 import { computePlaceSummary } from '../utils/ratings';
@@ -49,6 +51,8 @@ interface SidebarPanelProps {
   onOpenRoutePlanner?: () => void;
   onSelectPlace: (placeId: string) => void;
   onHoverPlace: (placeId: string | null) => void;
+  syncMeta?: SyncMeta;
+  recentPlacesCount?: number;
   showInstallEntry?: boolean;
   onOpenInstallGuide?: () => void;
 }
@@ -93,6 +97,8 @@ export function SidebarPanel({
   onOpenRoutePlanner,
   onSelectPlace,
   onHoverPlace,
+  syncMeta,
+  recentPlacesCount = 0,
   showInstallEntry = false,
   onOpenInstallGuide,
 }: SidebarPanelProps) {
@@ -164,7 +170,8 @@ export function SidebarPanel({
     filters.categories.length > 0 ||
     filters.visitStatus !== 'all' ||
     filters.timeSlots.length > 0 ||
-    filters.priceTier !== 'all';
+    filters.priceTier !== 'all' ||
+    Boolean(filters.recentOnly);
 
   const toggleCategory = (cat: PlaceCategory) => {
     const exists = filters.categories.includes(cat);
@@ -185,7 +192,7 @@ export function SidebarPanel({
   };
 
   return (
-    <AnimatePresence mode="wait">
+    <AnimatePresence initial={false}>
       {!isOpen ? (
         <motion.div
           key="sidebar-collapsed"
@@ -433,6 +440,34 @@ export function SidebarPanel({
               >
                 <LocateFixed className={`h-3 w-3 ${isLocating ? 'animate-pulse text-sky-300' : 'text-sky-400'}`} />
                 <span>{isLocating ? '定位中' : '附近'}</span>
+              </button>
+            )}
+
+            {syncMeta && (
+              <button
+                type="button"
+                data-testid="sidebar-recent-updates-btn"
+                onClick={() => {
+                  const next = !filters.recentOnly;
+                  onChangeFilters({
+                    recentOnly: next,
+                    ...(next ? { sortBy: 'newest' } : {}),
+                  });
+                }}
+                title={`最近同步于 ${syncMeta.lastSyncAt}，点击筛选近7天上新视频`}
+                className={`shrink-0 inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition cursor-pointer ${
+                  filters.recentOnly
+                    ? 'border-emerald-400/50 bg-emerald-500/20 text-emerald-200'
+                    : 'border-white/10 bg-white/5 text-zinc-300 hover:bg-white/12'
+                }`}
+              >
+                <Sparkles className="h-3 w-3 text-emerald-400" />
+                <span>更新于 {syncMeta.lastSyncAt.slice(5)}</span>
+                {recentPlacesCount > 0 && (
+                  <span className="text-emerald-300 tabular-nums">
+                    · 近7天 {recentPlacesCount}
+                  </span>
+                )}
               </button>
             )}
 

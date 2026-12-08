@@ -5,8 +5,10 @@ import type {
   BloggerFeedFile,
   CityPreset,
   Place,
+  SyncMeta,
 } from '../types';
 import contributorsMap from './contributors.json';
+import syncState from './syncState.json';
 import dageFeed from './bloggers/dage.json';
 import pangshiFeed from './bloggers/pangshi.json';
 import wulalaFeed from './bloggers/wulala.json';
@@ -91,8 +93,14 @@ export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
       ? { ...feed, blogger: { ...feed.blogger, contributor } }
       : feed;
   }),
-  'multi-8bloggers-20261207-v2'
+  'multi-8bloggers-20261209-v1'
 );
+
+export const SYNC_META: SyncMeta = {
+  lastSyncAt: syncState.lastSyncAt,
+  lastSyncAddedPlaces: syncState.lastSyncAddedPlaces ?? 0,
+  lastSyncAddedVideos: syncState.lastSyncAddedVideos ?? 0,
+};
 
 export const SEED_BLOGGERS: Blogger[] = SEED_DATASET.bloggers;
 

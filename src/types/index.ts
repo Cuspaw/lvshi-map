@@ -136,6 +136,12 @@ export interface BloggerFeedFile {
   places: Place[];
 }
 
+export interface SyncMeta {
+  lastSyncAt: string;
+  lastSyncAddedPlaces: number;
+  lastSyncAddedVideos: number;
+}
+
 export interface FilterState {
   searchQuery: string;
   city: string;
@@ -147,6 +153,7 @@ export interface FilterState {
   priceTier: PriceTier;
   sortBy: SortOption;
   showAvoidOnMap: boolean;
+  recentOnly?: boolean;
 }
 
 export interface CityPreset {

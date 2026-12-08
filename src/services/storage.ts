@@ -14,7 +14,7 @@ import {
 } from '../types';
 import { createEmptyRatings } from '../utils/ratings';
 
-export const CURRENT_SEED_REVISION = 'multi-8bloggers-20261207-v2';
+export const CURRENT_SEED_REVISION = 'multi-8bloggers-20261209-v1';
 
 export const STORAGE_KEYS = {
   dataset: 'lvshi_map_multi_v10',
@@ -79,17 +79,119 @@ function cloneSeed(): AppDataset {
   };
 }
 
+function makePlaceMergeKey(city: string, name: string): string {
+  const normCity = city.trim().replace(/市$/, '').toLowerCase();
+  const normName = name
+    .trim()
+    .toLowerCase()
+    .replace(/（/g, '(')
+    .replace(/）/g, ')')
+    .replace(/[\s·・•\-_/(),【】\[\]&+]/g, '');
+  return `${normCity}::${normName}`;
+}
+
+function mergeUserStateIntoSeed(
+  seed: AppDataset,
+  cached: Partial<AppDataset>
+): AppDataset {
+  const cachedPlaces = Array.isArray(cached.places) ? cached.places : [];
+  const cachedById = new Map<string, Place>();
+  const cachedByKey = new Map<string, Place>();
+
+  for (const cp of cachedPlaces) {
+    if (!cp || !cp.id) continue;
+    const norm = normalizePlace(cp);
+    cachedById.set(norm.id, norm);
+    if (norm.city && norm.name) {
+      cachedByKey.set(makePlaceMergeKey(norm.city, norm.name), norm);
+    }
+  }
+
+  const matchedCachedIds = new Set<string>();
+
+  const mergedSeedPlaces = seed.places.map((sp) => {
+    const key = sp.city && sp.name ? makePlaceMergeKey(sp.city, sp.name) : '';
+    const prev =
+      cachedById.get(sp.id) ?? (key ? cachedByKey.get(key) : undefined);
+    if (!prev) return sp;
+
+    matchedCachedIds.add(prev.id);
+
+    // Preserve user notes deduped by id or (authorName + content)
+    const mergedNotes = [...sp.notes];
+    for (const note of prev.notes) {
+      const dup = mergedNotes.some(
+        (n) =>
+          n.id === note.id ||
+          (n.authorName === note.authorName && n.content === note.content)
+      );
+      if (!dup) mergedNotes.push(note);
+    }
+
+    // Preserve user manually-added videos on seed places
+    const mergedVideos = [...sp.videos];
+    for (const vid of prev.videos) {
+      const isUserAdded =
+        vid.extractionSource === 'manual' || /^vid-\d{10,}$/.test(vid.id);
+      if (!isUserAdded) continue;
+      const dup = mergedVideos.some(
+        (sv) =>
+          sv.id === vid.id ||
+          (vid.douyinUrl && sv.douyinUrl === vid.douyinUrl)
+      );
+      if (!dup) mergedVideos.push(vid);
+    }
+
+    return {
+      ...sp,
+      visitStatus: prev.visitStatus ?? sp.visitStatus,
+      votedByMe: prev.votedByMe ?? sp.votedByMe,
+      friendVotes: Math.max(sp.friendVotes, prev.friendVotes ?? 0),
+      myRating: prev.myRating ?? sp.myRating,
+      notes: mergedNotes,
+      videos: mergedVideos,
+      updatedAt: prev.updatedAt > sp.updatedAt ? prev.updatedAt : sp.updatedAt,
+    };
+  });
+
+  // Preserve user-created custom / CSV imported places not in seed
+  const customPlaces = cachedPlaces
+    .map((cp) => normalizePlace(cp))
+    .filter((cp) => {
+      if (matchedCachedIds.has(cp.id)) return false;
+      return (
+        /^place-\d{10,}$/.test(cp.id) ||
+        /^csv-/.test(cp.id) ||
+        cp.videos.some((v) => v.extractionSource === 'manual')
+      );
+    });
+
+  // Keep seed bloggers (fresh contributors/colors/urls) + custom user bloggers
+  const seedBloggerIds = new Set(seed.bloggers.map((b) => b.id));
+  const customBloggers = Array.isArray(cached.bloggers)
+    ? cached.bloggers.filter((b) => b && b.id && !seedBloggerIds.has(b.id))
+    : [];
+
+  return {
+    version: seed.version ?? 2,
+    seedRevision: CURRENT_SEED_REVISION,
+    bloggers: [...seed.bloggers, ...customBloggers],
+    places: [...customPlaces, ...mergedSeedPlaces],
+  };
+}
+
 export function loadDataset(): AppDataset {
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.dataset);
     if (!raw) return cloneSeed();
     const parsed = JSON.parse(raw) as Partial<AppDataset>;
-    if (
-      !Array.isArray(parsed.bloggers) ||
-      !Array.isArray(parsed.places) ||
-      parsed.seedRevision !== CURRENT_SEED_REVISION
-    ) {
+    if (!Array.isArray(parsed.bloggers) || !Array.isArray(parsed.places)) {
       return cloneSeed();
+    }
+    if (parsed.seedRevision !== CURRENT_SEED_REVISION) {
+      const merged = mergeUserStateIntoSeed(cloneSeed(), parsed);
+      saveDataset(merged);
+      return merged;
     }
     const seedBloggerMap = new Map(SEED_DATASET.bloggers.map((b) => [b.id, b]));
     return {

@@ -11,6 +11,67 @@
   },
   "places": [
     {
+      "id": "wulala-hz-shanxian-jitang",
+      "name": "单县鸡汤羊油饼(老汽车站玲姐片区)",
+      "city": "菏泽",
+      "district": "单县",
+      "subArea": "老汽车站",
+      "address": "山东省菏泽市单县老汽车站周边传统鸡汤羊油饼小店（具体门牌出发前核实）",
+      "lat": 34.781,
+      "lng": 116.079,
+      "category": "snack",
+      "avgPrice": 39,
+      "mustOrder": [
+        "正宗单县鸡汤(免费续汤)",
+        "香辣羊油饼",
+        "爆炒羊肚",
+        "鸡肉拌粉丝"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "queueTip": "4碗鸡汤加10张羊肉饼共155元且可免费续纯汤；当地粉丝常去老汽车站片区玲姐家打卡",
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7716808748089625894",
+          "bloggerId": "blogger-wulala",
+          "title": "深夜在单县吃「鸡汤羊油饼」～童叟无欺 #特别乌啦啦 #好好吃饭 #人间烟火",
+          "douyinUrl": "https://www.douyin.com/video/7716808748089625894",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "热榜TOP8实测，单县深夜鸡汤羊油饼烟火气十足且童叟无欺"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "鸡汤鲜美可免费续汤，羊油饼香辣酥脆，爆炒羊肚与鸡肉拌粉丝地道够味"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "4碗鸡汤+10张羊肉饼仅155元，还能免费续纯汤"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "4碗鸡汤10张羊油饼一共155元，纯汤还能免费续，单县深夜烟火气童叟无欺。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 215000,
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-08",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "id": "wulala-zj-ciwudamian",
       "name": "诸暨市区次坞打面老店(城关参考点位)",
       "city": "绍兴",

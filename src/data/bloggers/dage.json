@@ -11,6 +11,65 @@
   },
   "places": [
     {
+      "id": "dage-sr-niugutou-xinzhou",
+      "name": "上饶信州街头地道牛骨头",
+      "city": "上饶",
+      "district": "信州区",
+      "subArea": "中心城区",
+      "address": "江西省上饶市信州区中心城区街头小店（具体门牌出发前核实）",
+      "lat": 28.455,
+      "lng": 117.943,
+      "category": "meal",
+      "avgPrice": 65,
+      "mustOrder": [
+        "地道不辣牛骨头",
+        "江西小炒",
+        "晓田酸梅汤"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7716478219838625472",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在江西上饶信州区街头吃地道牛骨头，不辣！一点都不辣！牛骨头一啃根本停不下来#上饶美食#江西小炒 #牛骨头",
+          "douyinUrl": "https://www.douyin.com/video/7716478219838625472",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "25.2万赞爆款实测，信州区少见的不辣地道炖牛骨头，肉烂味醇"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "牛骨头炖煮入味且一点不辣，一啃根本停不下来，搭配江西小炒与酸梅汤解腻"
+            },
+            "value": {
+              "score": 4,
+              "reason": "街头烟火气老店，分量实在性价比不错"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "在上饶信州区街头挖到地道不辣牛骨头，肉香入味越啃越上瘾。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 252000,
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "id": "dage-sh-laojv-yuyuan",
       "name": "佬居羊肉面(静安愚园路店)",
       "city": "上海",
