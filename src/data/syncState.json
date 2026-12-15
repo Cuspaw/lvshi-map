@@ -1,8 +1,16 @@
 {
-  "lastSyncAt": "2026-12-09",
-  "lastSyncAddedPlaces": 4,
-  "lastSyncAddedVideos": 4,
+  "lastSyncAt": "2026-12-15",
+  "lastSyncAddedPlaces": 14,
+  "lastSyncAddedVideos": 14,
   "bloggers": {
+    "blogger-baozang-xiaodian": {
+      "slug": "baozang",
+      "name": "宝藏小店",
+      "profileUrl": "",
+      "lastVideoId": "0",
+      "lastPublishedAt": "2026-12-15",
+      "skippedVideoIds": []
+    },
     "blogger-caomeixiong": {
       "slug": "caomeixiong",
       "name": "杨草莓熊",

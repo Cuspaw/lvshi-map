@@ -1,0 +1,814 @@
+{
+  "blogger": {
+    "id": "blogger-baozang-xiaodian",
+    "name": "宝藏小店",
+    "handle": "精选合集",
+    "avatarEmoji": "🎁",
+    "avatarColor": "#F472B6",
+    "specialty": "零散探店精选 · 好友私藏宝藏小店",
+    "bio": "不限单一博主，持续收录零散刷到的宝藏探店、图文合集、地点分享与好友私藏推荐。",
+    "profileUrl": ""
+  },
+  "places": [
+    {
+      "id": "bz-bj-ourbakery-xiaohongmao",
+      "name": "OUR Bakery · 小红帽三明治(中粮祥云小镇店)",
+      "city": "北京",
+      "district": "顺义区",
+      "subArea": "中粮祥云小镇",
+      "address": "北京市顺义区安泰大街9号院中粮祥云小镇北区10号楼105号1层",
+      "lat": 40.08822,
+      "lng": 116.537305,
+      "category": "cafe",
+      "avgPrice": 58,
+      "mustOrder": [
+        "脏脏包",
+        "小红帽三明治",
+        "意式佛卡夏"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon"
+      ],
+      "openHours": "10:00-22:00",
+      "queueTip": "热门时段部分三明治与现烤面包容易售罄，建议提前到店；另有三里屯太古里等北京/上海分店可顺路看脏脏包",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-ourbakery-zhengzheng",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "好友「蒸蒸」力荐 · OUR Bakery 甜品 & 联名小红帽三明治",
+          "douyinUrl": "https://www.douyin.com/search/OUR%20Bakery%20%E5%B0%8F%E7%BA%A2%E5%B8%BD%E4%B8%89%E6%98%8E%E6%B2%BB",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "好友「蒸蒸」实测特别推荐：甜品出品惊艳，门店合作供应的小红帽三明治同样出色"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "OUR Bakery 甜品烘焙稳定，搭配合作款小红帽三明治风味扎实"
+            },
+            "value": {
+              "score": 4,
+              "reason": "精品烘焙与三明治组合，品质对得起定价"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "好友「蒸蒸」亲测：OUR Bakery 甜品店特别好吃，门店联名合作的小红帽三明治也很好吃。",
+          "reviewNature": "self_paid",
+          "extractionSource": "manual",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [
+        {
+          "id": "note-bz-ourbakery-zhengzheng",
+          "authorName": "蒸蒸",
+          "content": "our bakery甜品店特别好吃，它和那个小红帽的三明治是一起的，这个三明治也很好吃",
+          "tags": [
+            "味道惊艳",
+            "下次再冲"
+          ],
+          "createdAt": "2026-12-15"
+        }
+      ],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-tribeca-xianlin",
+      "name": "TRiBECA·翠贝卡&Mama Kelly(仙林店)",
+      "city": "南京",
+      "district": "栖霞区",
+      "subArea": "仙林大学城/杉湖东路",
+      "address": "江苏省南京市栖霞区仙林大学城杉湖东路九霄梦天地周边",
+      "lat": 32.1003,
+      "lng": 118.931,
+      "category": "meal",
+      "avgPrice": 104,
+      "mustOrder": [
+        "西式简餐早午餐",
+        "意大利面/烤鸡",
+        "饮品甜点"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-poi-7282245107561007116",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "抖音地点收藏 · TRiBECA·翠贝卡&Mama Kelly(仙林店)（南京栖霞西餐人气榜第2名）",
+          "douyinUrl": "https://v.douyin.com/tCPFiIJqDLs/",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "南京栖霞区西餐人气榜第2名，人均约¥104的口碑西式简餐门店"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": 4,
+              "reason": "仙林大学城商圈人均¥104，适合约会与好友聚餐"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "来自宝藏地点分享：TRiBECA·翠贝卡&Mama Kelly(仙林店)，栖霞区西餐人气榜第2名，人均约 ¥104。",
+          "reviewNature": "unknown",
+          "extractionSource": "manual",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-fromtable-bistro",
+      "name": "From table·创意韩餐·Bistro",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口商圈",
+      "address": "江苏省南京市新街口核心商圈（具体门牌出发前核实）",
+      "lat": 32.0412,
+      "lng": 118.7845,
+      "category": "bar",
+      "avgPrice": 91,
+      "mustOrder": [
+        "创意韩式料理",
+        "微醺特调饮品"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-poi-7554732227251144740",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "抖音地点收藏 · From table·创意韩餐·Bistro（清吧 · 人均¥91）",
+          "douyinUrl": "https://v.douyin.com/917VelWxan8/",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "新街口创意韩餐与微醺清吧结合门店，人均约¥91"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": 4,
+              "reason": "Bistro/清吧定位下人均¥91较友好"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "来自宝藏地点分享：From table·创意韩餐·Bistro，清吧微醺与韩式融合餐人均约 ¥91。",
+          "reviewNature": "unknown",
+          "extractionSource": "manual",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-qiubao-buono",
+      "name": "啾包·Buono(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷6号/15-7号附近",
+      "lat": 32.0361,
+      "lng": 118.7819,
+      "category": "cafe",
+      "avgPrice": 32,
+      "mustOrder": [
+        "招牌海盐卷"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "queueTip": "图文实录提醒盐卷非常出名需要排队，建议早点或错峰前往",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-1",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜啾包 Buono",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "新街口南台巷高人气烘焙档口，盐卷口碑突出（含排队提示）"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "原文重点点名招牌盐卷非常出名"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 3.5,
+              "reason": "热门需排队，适合街区顺路打包"
+            }
+          },
+          "highlightQuote": "南京新街口南台巷高人气盐卷专门店，盐卷非常出名要提前排队。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-rueetables",
+      "name": "Rueetables·如意面包(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷（朝天宫街道）",
+      "lat": 32.0365,
+      "lng": 118.7824,
+      "category": "cafe",
+      "avgPrice": 35,
+      "mustOrder": [
+        "每日手作烘焙面包"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-2",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜Rueetables",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "图文作者重点标注“宝藏面包店，很爱很爱”"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "南台巷口碑独立面包铺"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "新街口南台巷宝藏面包店，图文作者直接标注“很爱很爱”。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-strong-tutu",
+      "name": "Strong TuTu·强壮的土土(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷内",
+      "lat": 32.0358,
+      "lng": 118.7829,
+      "category": "cafe",
+      "avgPrice": 68,
+      "mustOrder": [
+        "西式简餐甜品",
+        "特调咖啡"
+      ],
+      "timeSlots": [
+        "lunch",
+        "afternoon"
+      ],
+      "queueTip": "宠物友好餐厅，店内有高人气西高地犬店长",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-3",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜Strong TuTu",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "南台巷街区地标感“洋气餐厅”，还有网红西高地小狗店长"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "街区氛围感强，西高地店长极具记忆点"
+            }
+          },
+          "highlightQuote": "新街口南台巷地标感小店，有可爱西高地小狗店长坐镇的宠物友好餐厅。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-olly-owl",
+      "name": "Olly Owl·歪头鹰(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷内",
+      "lat": 32.0369,
+      "lng": 118.7815,
+      "category": "cafe",
+      "avgPrice": 36,
+      "mustOrder": [
+        "创意奶昔",
+        "手作布丁甜品"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-4",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜Olly Owl",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "韩系街区必逛人气奶昔与手作布丁甜品店"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "主打奶昔与布丁甜品"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "南台巷 Citywalk 清爽奶昔与手作布丁小店。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-small-victory",
+      "name": "Small Victory(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷内（近丰富路）",
+      "lat": 32.0355,
+      "lng": 118.7834,
+      "category": "cafe",
+      "avgPrice": 30,
+      "mustOrder": [
+        "美式软曲奇"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-5",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜Small Victory",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "南台巷专注美式软曲奇的小众专门店"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "主打厚实软曲奇"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "南台巷美式厚软曲奇专门店，逛街顺路买一块刚好。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-bu-matcha",
+      "name": "B.U. 抹茶专门店(新街口南台巷)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷片区（出发前核实具体门牌）",
+      "lat": 32.0371,
+      "lng": 118.7827,
+      "category": "cafe",
+      "avgPrice": 42,
+      "mustOrder": [
+        "浓抹甜品",
+        "手刷抹茶拿铁"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-6",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜B.U.抹茶专门店",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "新街口街区合集收录的抹茶专门店"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "新街口韩系逛吃路线上的抹茶专门店，适合抹茶控顺路打卡。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-little-witch",
+      "name": "Little Witch 咖啡蛋糕(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷13-5号",
+      "lat": 32.0363,
+      "lng": 118.7832,
+      "category": "cafe",
+      "avgPrice": 45,
+      "mustOrder": [
+        "切块小蛋糕",
+        "美式/拿铁"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-7",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜Little Witch",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "南台巷13-5号小众咖啡与蛋糕门店"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "南台巷 13-5 号独立咖啡蛋糕铺，适合下午茶坐坐。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-rose-ark",
+      "name": "玫瑰方舟(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷内",
+      "lat": 32.0356,
+      "lng": 118.7814,
+      "category": "cafe",
+      "avgPrice": 48,
+      "mustOrder": [
+        "创意冰淇淋",
+        "精致甜品"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "queueTip": "店内水晶吊灯出片，图文笔记点名氛围美",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-8",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜玫瑰方舟",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "环境与颜值突出的街区甜品店，店内水晶吊灯很出片"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "水晶吊灯装潢很有格调"
+            }
+          },
+          "highlightQuote": "南台巷自带水晶吊灯美感氛围的甜品冰淇淋店。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-cherry-bomb",
+      "name": "Cherry Bomb 咖啡(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷13-1号/15-7号",
+      "lat": 32.0367,
+      "lng": 118.7836,
+      "category": "cafe",
+      "avgPrice": 35,
+      "mustOrder": [
+        "招牌特调咖啡"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-9",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜Cherry Bomb",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "南台巷老牌人气咖啡窗口/小店"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "南台巷街拍出片率很高的独立咖啡店 Cherry Bomb。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-sanliangsan",
+      "name": "三两三·中式居酒屋(南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/南台巷",
+      "address": "江苏省南京市秦淮区南台巷东2-5号（近红灯笼处）",
+      "lat": 32.0352,
+      "lng": 118.7822,
+      "category": "bar",
+      "avgPrice": 85,
+      "mustOrder": [
+        "下酒小串/烤物",
+        "中式特调酒"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-10",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜三两三中式居酒屋",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "南台巷东街角适合晚间微醺小酌的中式居酒屋"
+            },
+            "dishes": {
+              "score": null
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "南台巷东 2-5 号中式居酒屋，晚间收尾喝一杯很合适。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "bz-nj-buji-baked",
+      "name": "布吉烧菓铺(丰富路/南台巷店)",
+      "city": "南京",
+      "district": "秦淮区",
+      "subArea": "新街口/丰富路",
+      "address": "江苏省南京市秦淮区丰富路与南台巷交汇处附近",
+      "lat": 32.036,
+      "lng": 118.784,
+      "category": "cafe",
+      "avgPrice": 28,
+      "mustOrder": [
+        "玛德琳",
+        "费南雪/常温小蛋糕"
+      ],
+      "timeSlots": [
+        "afternoon"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-bz-7712138298420657754-11",
+          "bloggerId": "blogger-baozang-xiaodian",
+          "title": "小狗泡芙 · 南京新街口南台巷宝藏街区合集｜布吉烧果铺",
+          "douyinUrl": "https://www.douyin.com/note/7712138298420657754",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "主打玛德琳等常温烧菓子的日系小甜品铺"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "玛德琳、费南雪便携好带"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "丰富路/南台巷口的日系烧菓子小铺，适合随手带几块玛德琳。",
+          "reviewNature": "unknown",
+          "extractionSource": "caption_comments",
+          "likesCount": 1225,
+          "publishedAt": "2026-11-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-25",
+      "updatedAt": "2026-12-15"
+    }
+  ]
+}

@@ -17,6 +17,7 @@ import caomeixiongFeed from './bloggers/caomeixiong.json';
 import dazhuanchuziFeed from './bloggers/dazhuanchuzi.json';
 import niangaoFeed from './bloggers/niangao.json';
 import dabiaoge995Feed from './bloggers/dabiaoge995.json';
+import baozangFeed from './bloggers/baozang.json';
 import { mergeBloggerFeeds } from './mergeBloggers';
 
 export const CITY_PRESETS: CityPreset[] = [
@@ -84,6 +85,7 @@ const RAW_FEEDS: BloggerFeedFile[] = [
   dazhuanchuziFeed as BloggerFeedFile,
   niangaoFeed as BloggerFeedFile,
   dabiaoge995Feed as BloggerFeedFile,
+  baozangFeed as BloggerFeedFile,
 ];
 
 export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
@@ -93,7 +95,7 @@ export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
       ? { ...feed, blogger: { ...feed.blogger, contributor } }
       : feed;
   }),
-  'multi-8bloggers-20261209-v1'
+  'multi-9feeds-20261215-v1'
 );
 
 export const SYNC_META: SyncMeta = {

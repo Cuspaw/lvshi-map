@@ -39,7 +39,12 @@ for (const file of files) {
   }
   bloggerIds.add(b.id);
 
-  if (!b.profileUrl || !b.profileUrl.includes('douyin.com/user/')) {
+  const isCuratedCollection =
+    b.id === 'blogger-baozang-xiaodian' || !b.profileUrl;
+  if (
+    !isCuratedCollection &&
+    (!b.profileUrl || !b.profileUrl.includes('douyin.com/user/'))
+  ) {
     errors.push(`${file}: invalid or missing profileUrl for ${b.name}`);
   }
 

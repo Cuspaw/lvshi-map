@@ -14,7 +14,7 @@ import {
 } from '../types';
 import { createEmptyRatings } from '../utils/ratings';
 
-export const CURRENT_SEED_REVISION = 'multi-8bloggers-20261209-v1';
+export const CURRENT_SEED_REVISION = 'multi-9feeds-20261215-v1';
 
 export const STORAGE_KEYS = {
   dataset: 'lvshi_map_multi_v10',
