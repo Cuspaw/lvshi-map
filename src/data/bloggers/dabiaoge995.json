@@ -11,6 +11,297 @@
   },
   "places": [
     {
+      "id": "dbg-sh-jinyang-danbing",
+      "name": "金杨老摊头蛋饼(金口路店)",
+      "city": "上海",
+      "district": "浦东新区",
+      "subArea": "金杨/金桥",
+      "address": "上海市浦东新区金杨新村街道金口路260号1层03室",
+      "lat": 31.2585,
+      "lng": 121.5658,
+      "category": "snack",
+      "avgPrice": 18,
+      "mustOrder": [
+        "现摊蛋饼"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "queueTip": "老摊头开店后本地评论反馈口碑有所下滑，建议顺路尝鲜别抱过高预期",
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719751139935555803-1",
+          "bloggerId": "blogger-dabiaoge995",
+          "title": "上海金桥富人区平价小吃路线｜金杨老摊头蛋饼",
+          "douyinUrl": "https://www.douyin.com/video/7719751139935555803",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "金桥片区人气蛋饼摊，但本地高赞评论指出开店后出品较夫妻摊时期下滑"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "蛋饼现摊方便，老客反映口味不如早期"
+            },
+            "value": {
+              "score": 4,
+              "reason": "浦东金杨平价早餐/小吃"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "金桥平价小吃路线打卡点之一，现摊蛋饼顺路买一份合适。",
+          "warningNote": "高赞评论提醒：搬进店面后口碑较早期小区夫妻摊有所下降。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 12000,
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-16",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dbg-sh-xiangshan-chaofan",
+      "name": "香山炒饭(德平路集贸市场店)",
+      "city": "上海",
+      "district": "浦东新区",
+      "subArea": "金杨/香山集贸市场",
+      "address": "上海市浦东新区德平路1137号一楼01室",
+      "lat": 31.2461,
+      "lng": 121.5542,
+      "category": "snack",
+      "avgPrice": 25,
+      "mustOrder": [
+        "猛火现炒炒饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719751139935555803-2",
+          "bloggerId": "blogger-dabiaoge995",
+          "title": "上海金桥富人区平价小吃路线｜香山炒饭",
+          "douyinUrl": "https://www.douyin.com/video/7719751139935555803",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "金桥/德平路菜场旁实惠现炒平价炒饭"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "现炒锅气足、下饭管饱"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "人均25元左右浦东平价快手餐"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "藏在香山集贸市场旁的平价炒饭，浦东金桥打工族顺路干饭很划算。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 12000,
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-16",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dbg-cd-jinpopo-doutang",
+      "name": "金婆婆豆汤饭(新乐路店)",
+      "city": "成都",
+      "district": "高新区",
+      "subArea": "新乐路/新北",
+      "address": "四川省成都市高新区新乐路（近高朋大道/新北菜市场）",
+      "lat": 30.6231,
+      "lng": 104.0536,
+      "category": "meal",
+      "avgPrice": 32,
+      "mustOrder": [
+        "猪肚豆汤饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719513860364913930-1",
+          "bloggerId": "blogger-dabiaoge995",
+          "title": "成都路人推荐路线｜金婆婆豆汤饭",
+          "douyinUrl": "https://www.douyin.com/video/7719513860364913930",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "猪肚豆汤饭汤底清淡带药膳香气，价格实惠"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "豆汤醇厚顺口，猪肚炖煮软烂不腻"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "成都高新区平价暖胃家常馆子"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "清淡带药膳香气的猪肚豆汤饭，性价比高又暖胃。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 14000,
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dbg-cd-zhuji-laozao",
+      "name": "百年朱记醪糟(燃灯寺东街店)",
+      "city": "成都",
+      "district": "武侯区",
+      "subArea": "燃灯寺东街/高升桥",
+      "address": "四川省成都市武侯区燃灯寺东街（近高升桥/武侯祠）",
+      "lat": 30.6432,
+      "lng": 104.0385,
+      "category": "snack",
+      "avgPrice": 18,
+      "mustOrder": [
+        "花生芝麻醪糟",
+        "颗粒感麻糍"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719513860364913930-2",
+          "bloggerId": "blogger-dabiaoge995",
+          "title": "成都路人推荐路线｜百年朱记醪糟",
+          "douyinUrl": "https://www.douyin.com/video/7719513860364913930",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "花生芝麻醪糟丝滑香浓，可自助加糖"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "麻糍带颗粒感，醪糟甜润顺口"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "人均不到20元的老街甜品小吃"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "丝滑的花生芝麻醪糟配颗粒感麻糍，还能自己调节甜度。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 14000,
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dbg-lj-amala-paigu",
+      "name": "阿妈腊排骨(丽江古城南门老店)",
+      "city": "丽江",
+      "district": "古城区",
+      "subArea": "祥和路/忠义市场",
+      "address": "云南省丽江市古城区祥和路163号（近丽江古城南门）",
+      "lat": 26.8687,
+      "lng": 100.2372,
+      "category": "meal",
+      "avgPrice": 75,
+      "mustOrder": [
+        "纳西腊排骨火锅",
+        "忠义市场小锅米线",
+        "和阿妈梅子凉宵"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "可顺路逛一旁的忠义市场（夫妻档小锅米线/和阿妈凉宵）",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7718646362799082771",
+          "bloggerId": "blogger-dabiaoge995",
+          "title": "云南丽江！10元也能吃到美食｜阿妈腊排骨 & 忠义市场线",
+          "douyinUrl": "https://www.douyin.com/video/7718646362799082771",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "丽江古城南门人气老店，搭配忠义市场小吃路线很划算"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "腊排骨咸香浓郁，忠义市场小锅米线与梅子凉宵备受推荐"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "市场小吃10元起管饱，腊排骨锅性价比好"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "忠义市场小锅米线和梅子凉宵10元就能吃到，顺路吃阿妈腊排骨南门老店。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "likesCount": 38000,
+          "publishedAt": "2026-12-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-13",
+      "updatedAt": "2026-12-20"
+    },
+    {
       "id": "dbg-fz-huqia-dongbai",
       "name": "胡恰·景德江西菜(福州东百中心店)",
       "city": "福州",

@@ -11,6 +11,304 @@
   },
   "places": [
     {
+      "id": "wulala-sy-laocaijia-mian",
+      "name": "老蔡家麻辣面(沈阳大东区)",
+      "city": "沈阳",
+      "district": "大东区",
+      "subArea": "东建街/津桥路片区",
+      "address": "辽宁省沈阳市大东区东建街周边（仅工作日营业，出发前核实门牌）",
+      "lat": 41.802,
+      "lng": 123.468,
+      "category": "snack",
+      "avgPrice": 59,
+      "mustOrder": [
+        "招牌麻辣面",
+        "干香腊肠腊肉",
+        "红油素鸡"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "⚠️ 老板仅在工作日营业，周末前往容易跑空",
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7721002694269259042",
+          "bloggerId": "blogger-wulala",
+          "title": "沈阳大东区老蔡家麻辣面·腊肠腊肉红油素鸡",
+          "douyinUrl": "https://www.douyin.com/video/7721002694269259042",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "17.3万赞种草榜，朋友推荐多年的沈阳大东区麻辣面老店"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "麻辣面汤鲜香辣，腊肉干香、红油素鸡惊艳"
+            },
+            "value": {
+              "score": 4,
+              "reason": "两盘腊肠+腊肉+素鸡+面共消费118元"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "老板态度亲切热情，但仅工作日开门"
+            }
+          },
+          "highlightQuote": "消费118元吃爽麻辣面配腊肠腊肉红油素鸡，味道麻辣鲜香，注意仅工作日营业。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 173000,
+          "publishedAt": "2026-12-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-19",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "wulala-yc-huohuocai",
+      "name": "宜昌市井「嚯嚯菜」·萝卜饺子馆",
+      "city": "宜昌",
+      "district": "西陵区",
+      "subArea": "西陵老街/中心医院片区",
+      "address": "湖北省宜昌市西陵区老城区（具体门牌出发前核实）",
+      "lat": 30.711,
+      "lng": 111.28,
+      "category": "meal",
+      "avgPrice": 25,
+      "mustOrder": [
+        "15元自选嚯嚯菜",
+        "宜昌萝卜饺子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "嚯嚯菜15元/盘可自由搭配食材，米饭免费",
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7720149632713575680",
+          "bloggerId": "blogger-wulala",
+          "title": "宜昌特色随意搭配「嚯嚯菜」15元/盘+萝卜饺子",
+          "douyinUrl": "https://www.douyin.com/video/7720149632713575680",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "24.9万赞热点，15元/盘自由拼菜米饭免费，接地气又下饭"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "家常小炒锅气足，萝卜饺子外酥里嫩（本地评论口味各异）"
+            },
+            "value": {
+              "score": 5,
+              "reason": "15元一盘自选食材加免费米饭，极度实惠"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "食材随意混炒的宜昌嚯嚯菜15元一盘、米饭免费，配刚炸萝卜饺子超下饭。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 249000,
+          "publishedAt": "2026-12-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-17",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "wulala-yc-feiyu-avoid",
+      "name": "宜昌「肥鱼火锅」打卡店(高价养殖争议)",
+      "city": "宜昌",
+      "district": "西陵区",
+      "subArea": "沿江大道片区",
+      "address": "湖北省宜昌市西陵区（具体门牌出发前核实）",
+      "lat": 30.698,
+      "lng": 111.272,
+      "category": "meal",
+      "avgPrice": 180,
+      "mustOrder": [
+        "鱼汤泡饭"
+      ],
+      "timeSlots": [
+        "dinner"
+      ],
+      "avoidReason": "本地评论普遍质疑游客店将二三十元/斤的养殖江团卖出600+/顿的高价，且带酒水抽奖植入",
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719326150043962633",
+          "bloggerId": "blogger-wulala",
+          "title": "宜昌「肥鱼火锅」（评论质疑养殖高价溢价+带毛铺草本酒话题）",
+          "douyinUrl": "https://www.douyin.com/video/7719326150043962633",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3,
+              "reason": "视频含酒水推广与抽奖，高赞本地评论提醒养殖肥鱼溢价严重、性价比偏低"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "鱼汤泡饭味道尚可但非野生江团"
+            },
+            "value": {
+              "score": 2,
+              "reason": "整顿花费600+，本地网友提醒不如选普通江鲶店"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "宜昌肥鱼即鮰鱼/江团，鱼汤泡饭虽香但评论提醒当心游客价养殖鱼。",
+          "warningNote": "本地评论提示养殖江团卖高价且含酒水推广，谨慎前往。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 410000,
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "wulala-yc-niujinmian",
+      "name": "宜昌传统碱水牛筋面·花面小店",
+      "city": "宜昌",
+      "district": "西陵区",
+      "subArea": "西陵主城老巷",
+      "address": "湖北省宜昌市西陵区（具体门牌出发前核实）",
+      "lat": 30.718,
+      "lng": 111.292,
+      "category": "snack",
+      "avgPrice": 18,
+      "mustOrder": [
+        "牛筋面",
+        "肥肠花面",
+        "纯牛筋加煎蛋配蒜"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7718452557990923529",
+          "bloggerId": "blogger-wulala",
+          "title": "宜昌连吃八碗「牛筋面」与肥肠花面",
+          "douyinUrl": "https://www.douyin.com/video/7718452557990923529",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "36.7万赞实测，地道鄂西碱水韭叶面裹牛油香，重口味最爱"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "牛筋软糯厚重，花面加肥肠配蒜与煎蛋极过瘾"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "宜昌本地日常实惠面摊"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "地道鄂西碱水韭叶面裹牛油香，牛筋软糯厚重配煎蛋大蒜很绝。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 367000,
+          "publishedAt": "2026-12-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-13",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "wulala-hz-shanxian-yangtang-zhengzong",
+      "name": "单县正宗大锅羊汤馆(消费¥210)",
+      "city": "菏泽",
+      "district": "单县",
+      "subArea": "县城老区",
+      "address": "山东省菏泽市单县老城区（具体门牌出发前核实）",
+      "lat": 34.792,
+      "lng": 116.088,
+      "category": "meal",
+      "avgPrice": 52,
+      "mustOrder": [
+        "正宗单县羊汤(建议原味)",
+        "烧饼",
+        "辣椒炒鸡蛋"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "4人点4碗羊汤各加20元肉+5张饼+辣椒炒蛋共210元；本地人提示不免费无限加水续汤的浓汤店品质更稳",
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7717510328963075354",
+          "bloggerId": "blogger-wulala",
+          "title": "单县正宗「单县羊汤」浓郁原味（4人消费210元）",
+          "douyinUrl": "https://www.douyin.com/video/7717510328963075354",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "35.8万赞实测，乌啦啦盛赞“喝过最好喝的羊汤”"
+            },
+            "dishes": {
+              "score": 5,
+              "reason": "汤头极浓郁鲜香，建议先喝原味，肉量足配辣椒炒蛋好吃"
+            },
+            "value": {
+              "score": 4,
+              "reason": "4碗加20元肉+5饼+炒蛋共210元（人均约52元）"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "4碗加肉羊汤配烧饼和辣椒炒蛋共210元，原味浓香值得专门跑一趟。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 358000,
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-20"
+    },
+    {
       "id": "wulala-hz-shanxian-jitang",
       "name": "单县鸡汤羊油饼(老汽车站玲姐片区)",
       "city": "菏泽",

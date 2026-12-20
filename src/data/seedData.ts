@@ -18,6 +18,8 @@ import dazhuanchuziFeed from './bloggers/dazhuanchuzi.json';
 import niangaoFeed from './bloggers/niangao.json';
 import dabiaoge995Feed from './bloggers/dabiaoge995.json';
 import baozangFeed from './bloggers/baozang.json';
+import sanzhanshiFeed from './bloggers/sanzhanshi.json';
+import ajiFeed from './bloggers/aji.json';
 import { mergeBloggerFeeds } from './mergeBloggers';
 
 export const CITY_PRESETS: CityPreset[] = [
@@ -72,6 +74,18 @@ export const CITY_PRESETS: CityPreset[] = [
   { name: '宁波', lat: 29.874, lng: 121.550, zoom: 12 },
   { name: '芜湖', lat: 31.334, lng: 118.384, zoom: 12 },
   { name: '台北', lat: 25.033, lng: 121.530, zoom: 12 },
+  { name: '香港', lat: 22.283, lng: 114.128, zoom: 12 },
+  { name: '驻马店', lat: 32.980, lng: 114.022, zoom: 12 },
+  { name: '洛阳', lat: 34.682, lng: 112.454, zoom: 12 },
+  { name: '茂名', lat: 21.507, lng: 111.013, zoom: 11 },
+  { name: '化州', lat: 21.662, lng: 110.642, zoom: 12 },
+  { name: '台州', lat: 28.676, lng: 121.428, zoom: 11 },
+  { name: '合肥', lat: 31.821, lng: 117.227, zoom: 12 },
+  { name: '嘉兴', lat: 30.631, lng: 120.564, zoom: 11 },
+  { name: '攀枝花', lat: 26.597, lng: 101.769, zoom: 12 },
+  { name: '石家庄', lat: 37.768, lng: 114.525, zoom: 11 },
+  { name: '淮南', lat: 32.625, lng: 116.863, zoom: 11 },
+  { name: '安顺', lat: 26.251, lng: 105.948, zoom: 12 },
 ];
 
 const CONTRIBUTORS = contributorsMap as Record<string, BloggerContributor>;
@@ -86,6 +100,8 @@ const RAW_FEEDS: BloggerFeedFile[] = [
   niangaoFeed as BloggerFeedFile,
   dabiaoge995Feed as BloggerFeedFile,
   baozangFeed as BloggerFeedFile,
+  sanzhanshiFeed as BloggerFeedFile,
+  ajiFeed as BloggerFeedFile,
 ];
 
 export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
@@ -95,7 +111,7 @@ export const SEED_DATASET: AppDataset = mergeBloggerFeeds(
       ? { ...feed, blogger: { ...feed.blogger, contributor } }
       : feed;
   }),
-  'multi-9feeds-20261215-v1'
+  'multi-11feeds-20261220-v1'
 );
 
 export const SYNC_META: SyncMeta = {

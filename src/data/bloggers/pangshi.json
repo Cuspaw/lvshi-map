@@ -11,6 +11,66 @@
   },
   "places": [
     {
+      "id": "pangshi-sh-zhoupu-yangrou",
+      "name": "黄大哥羊肉(周浦里仁村总店参考)",
+      "city": "上海",
+      "district": "浦东新区",
+      "subArea": "周浦镇",
+      "address": "上海市浦东新区周浦镇里仁村755号（另有周东路454号小辫子等周浦羊肉三杰）",
+      "lat": 31.115,
+      "lng": 121.579,
+      "category": "meal",
+      "avgPrice": 120,
+      "mustOrder": [
+        "上海老底子白切羊肉",
+        "热气羊汤"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "周浦传统白切羊肉约120元/斤；本地人常逛「小辫子/黄大哥/长脚」三杰",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719370776930950747",
+          "bloggerId": "blogger-pangshi",
+          "title": "凌晨三点沪上寻味｜周浦老底子白切羊",
+          "douyinUrl": "https://www.douyin.com/video/7719370776930950747",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "14.8万赞实测老底子周浦白切羊（含毛铺草本酒话题，略降半星）"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "凌晨现切热气白切羊肉老味道地道"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "约120元/斤，评论认为比南京竹镇便宜但对日常而言不低"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "凌晨三点追到周浦吃老底子白切羊，本地老饕常在黄大哥、小辫子、长脚三家打卡。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 148000,
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-20"
+    },
+    {
       "id": "pangshi-qy-yangshan-ji",
       "name": "清远阳山鸡 & 椰奶鸡农庄线(清远探店)",
       "city": "清远",

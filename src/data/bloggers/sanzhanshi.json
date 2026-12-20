@@ -1,0 +1,2783 @@
+{
+  "blogger": {
+    "id": "blogger-sanzhanshi",
+    "name": "吃不饱仨战士",
+    "handle": "@chibubaozhanshi",
+    "avatarEmoji": "🦐",
+    "avatarColor": "#6366F1",
+    "specialty": "全国自助与大份硬核探店 · 实测菜品与性价比",
+    "bio": "905.5万粉丝美食探店三人组，主打全国自助餐、大份特色馆子与平价食堂硬核横评；已标注合作植入（途虎/瓜子/百事/乌苏/东风奕派等）并下调0.5校准，同步保留评论区避雷与真实菜价。",
+    "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAgx2T7Xh7cxMExiMtA-NKbqC6GtWA8cC6y5JzHYlCdwzg6eqlfLsDqGcp9vH321NS"
+  },
+  "places": [
+    {
+      "id": "sz-zmd-jiroupi",
+      "name": "驻马店鸡肉馍馆(老店参考)",
+      "city": "驻马店",
+      "district": "驿城区",
+      "subArea": "市区参考点位",
+      "lat": 32.9802,
+      "lng": 114.0223,
+      "category": "snack",
+      "avgPrice": 35,
+      "mustOrder": [
+        "鸡肉馍"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7720840193897682792",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "驻马店整张鸡肉馍实测（含途虎养车植入）",
+          "douyinUrl": "https://www.douyin.com/video/7720840193897682792",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3,
+              "reason": "分量扎实扛饱，但本地高赞评论普遍反映口味偏淡腻，且含途虎养车赞助下调0.5"
+            },
+            "dishes": {
+              "score": 3,
+              "reason": "鸡肉馍体量极大，味道需靠蘸小料提味"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "抗造管饱，单张可多人分食"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "老板称没人能吃完一整张鸡肉馍，适合好奇打卡分食。",
+          "warningNote": "视频含#途虎养车赞助；河南本地高赞评论提醒鸡肉馍本身没啥味、全靠小料且易腻。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-12-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-19",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-zmd-dapancai",
+      "name": "驻马店大盘菜餐馆(参考)",
+      "city": "驻马店",
+      "district": "驿城区",
+      "subArea": "天中山大道/市区参考",
+      "lat": 32.9865,
+      "lng": 114.0182,
+      "category": "meal",
+      "avgPrice": 60,
+      "mustOrder": [
+        "大盘鲤鱼",
+        "豫南大盘菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7719068347862879183",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "驻马店大盘菜4道菜挑战（三人未吃完）",
+          "douyinUrl": "https://www.douyin.com/video/7719068347862879183",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "豫南硬核大分量代表，3人4菜都吃不完，聚餐烟火气足"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "菜量大但大个头养殖鲤鱼入味度受评论区质疑"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "三人四盘分量远超预期"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "在河南驻马店点4个大盘菜，三个能吃的博主都差点没吃完。",
+          "warningNote": "本地评论提示现今多为养殖鲤鱼，且鱼过大不易烧透，可优先点小份。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-12-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-14",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-bz-niuroumo",
+      "name": "亳州牛肉馍·羊汤油茶(参考)",
+      "city": "亳州",
+      "district": "谯城区",
+      "subArea": "老城参考点位",
+      "lat": 33.8712,
+      "lng": 115.7791,
+      "category": "snack",
+      "avgPrice": 25,
+      "mustOrder": [
+        "牛肉馍",
+        "羊汤",
+        "油茶"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7715322447856489443",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "亳州挑战整张牛肉馍配羊汤油茶",
+          "douyinUrl": "https://www.douyin.com/video/7715322447856489443",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "热吃配羊汤油茶过瘾，但油重粉条多，外地食客易腻"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "焦香有锅气，本地人提醒20元左右小份即可"
+            },
+            "value": {
+              "score": 4,
+              "reason": "人均20多元就能吃很撑"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "一整张亳州牛肉馍配羊汤油茶，热乎解馋但建议分食。",
+          "warningNote": "亳州本地评论提示牛肉馍油大、部分店粉条偏多，切20元一份尝鲜最合适。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-bz-fengji-zhengjiao",
+      "name": "冯记蒸饺(亳州四元一笼蒸饺)",
+      "city": "亳州",
+      "district": "谯城区",
+      "subArea": "老城蒸饺参考",
+      "lat": 33.8685,
+      "lng": 115.7745,
+      "category": "snack",
+      "avgPrice": 38,
+      "mustOrder": [
+        "现包蒸饺",
+        "炒米线"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7713252799978460322",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花115元在亳州吃10笼蒸饺+6盘炒米线",
+          "douyinUrl": "https://www.douyin.com/video/7713252799978460322",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "三人狂炫10笼饺子6盘炒米线仅115元，实在管饱"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "蒸饺皮薄馅足，炒米线锅气足"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "115元吃满一桌，人均不到40元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "花115在亳州吃10笼饺子6盘炒米线，量大实惠。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-11-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sh-yetanwang",
+      "name": "野摊王·现切烧烤自助(上海参考)",
+      "city": "上海",
+      "district": "浦东新区",
+      "subArea": "门牌待核验",
+      "lat": 31.2135,
+      "lng": 121.5452,
+      "category": "meal",
+      "avgPrice": 129,
+      "mustOrder": [
+        "现切牛肉串",
+        "现烤大串"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7710603843197527203",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "上海129元现切烧烤自助餐实测",
+          "douyinUrl": "https://www.douyin.com/video/7710603843197527203",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "129元/位放在上海算能打，肉质过关且轻松回本"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "现切大串肉质在线"
+            },
+            "value": {
+              "score": 4,
+              "reason": "上海129元自助烧烤性价比不错（北方评论称当地更便宜）"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "上海129一位现切烧烤自助餐，肉质还不错，轻松回本。",
+          "warningNote": "具体门店地址待核验；评论区提示博主到访时门店备货紧张。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-11-21"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-21",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sh-laojv-guangxibei",
+      "name": "佬居羊肉面(黄浦广西北路总店)",
+      "city": "上海",
+      "district": "黄浦区",
+      "subArea": "人民广场/广西北路",
+      "address": "上海市黄浦区广西北路188号附近",
+      "lat": 31.2356,
+      "lng": 121.4784,
+      "category": "meal",
+      "avgPrice": 105,
+      "mustOrder": [
+        "白切羊肉",
+        "羊肉面",
+        "热气羊肉"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7709723787680849064",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "国际羊肉日实测达哥家佬居羊肉面（含九点零植入）",
+          "douyinUrl": "https://www.douyin.com/video/7709723787680849064",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "白切羊肉品质在线，因含#九点零品牌合作且为网红达人门店，按规则校准-0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "白切羊肉鲜嫩无膻，面条筋道"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "评论区提示普通食量人均百元左右丰俭由人"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "白切羊肉夯爆了，正常人吃饱人均一百左右，不必照搬博主点单。",
+          "warningNote": "视频含#九点零碱性水赞助；建议按正常胃口点菜。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-11-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-19",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sh-chuancai-198",
+      "name": "上海198元川菜自助(40+菜参考)",
+      "city": "上海",
+      "district": "黄浦区",
+      "subArea": "门牌待核验",
+      "lat": 31.2292,
+      "lng": 121.4695,
+      "category": "meal",
+      "avgPrice": 198,
+      "mustOrder": [
+        "现炒川菜自助",
+        "毛血旺/辣子鸡类"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7707181013894685347",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "上海198元/位川菜自助（40多道菜不限量）",
+          "douyinUrl": "https://www.douyin.com/video/7707181013894685347",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "菜品种类丰富现炒诚意足，但高赞评论质疑有摄像头加持与价格争议"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "40多道川菜不限量现点"
+            },
+            "value": {
+              "score": 3,
+              "reason": "198元/位定价偏高，同价位他城可吃海鲜火锅自助"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "40多道川菜不限量，大胃王去吃挺值，但普通食量单点更划算。",
+          "warningNote": "上海高赞评论指出「跟普通去吃的体验不一样，摄像头还是有效果」。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-11-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-12",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-qd-kuanxian-guotie",
+      "name": "宽鲜·海鲜锅贴·青岛菜(利群金鼎广场店)",
+      "city": "青岛",
+      "district": "崂山区",
+      "subArea": "石老人/海尔路",
+      "address": "山东省青岛市崂山区海尔路83号利群金鼎广场6层",
+      "lat": 36.0955,
+      "lng": 120.4634,
+      "category": "meal",
+      "avgPrice": 75,
+      "mustOrder": [
+        "大个头海鲜锅贴",
+        "墨鱼/鲜虾锅贴"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7704910081402137039",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "青岛巨型海鲜锅贴实测（1个顶3个，含瓜子二手车植入）",
+          "douyinUrl": "https://www.douyin.com/video/7704910081402137039",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "海鲜锅贴皮脆馅大口碑不错，因含#瓜子二手车赞助下调0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "锅贴个头夸张汁水丰盈，青岛本地评论确认味道挺好"
+            },
+            "value": {
+              "score": 4,
+              "reason": "本地网友确认价格不算贵，份量扎实"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "青岛海鲜锅贴1个顶3个，点60个直接吃爽，本地口碑在线。",
+          "warningNote": "视频含#瓜子二手车赞助植入。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-11-06"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-11-06",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-qd-fuduoduo",
+      "name": "福多多家常菜馆(无棣二路店)",
+      "city": "青岛",
+      "district": "市北区",
+      "subArea": "儿童公园/青岛港",
+      "address": "山东省青岛市市北区无棣二路10号",
+      "lat": 36.0772,
+      "lng": 120.3397,
+      "category": "meal",
+      "avgPrice": 145,
+      "mustOrder": [
+        "海肠捞饭",
+        "油爆百叶",
+        "炸排条两吃"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7700208937760787426",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "青岛老店海肠捞饭实测（菜价偏高预警）",
+          "douyinUrl": "https://www.douyin.com/video/7700208937760787426",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "青岛本地认可的老牌家常菜馆，海鲜爽口但单价偏贵"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "海肠捞饭脆嫩下饭，老店火候稳定"
+            },
+            "value": {
+              "score": 3,
+              "reason": "评论区晒价：海肠捞饭179、油爆百叶159、鸡心128，明显偏高"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "海肠捞饭鲜爽停不下来，但青岛老店菜价多数百元以上，点单留意预算。",
+          "warningNote": "多位青岛网友提醒：海肠捞饭并非传统青岛特色，且该店单菜128–179元偏小贵。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-10-24"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-24",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-fs-chenji-zhuzazhou",
+      "name": "陈记饭店(顺德陈村猪杂粥自助)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "陈村中心小学对面",
+      "lat": 22.9685,
+      "lng": 113.2358,
+      "category": "meal",
+      "avgPrice": 26,
+      "mustOrder": [
+        "鲜切猪杂粥底火锅",
+        "牛肉丸/猪肉丸",
+        "时蔬"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "openHours": "约07:00起售完即止",
+      "queueTip": "建议11:00前到店，周末需排队；满桌才上猪杂，限吃约90分钟",
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7697476881881747176",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花26元在佛山顺德吃鲜切猪杂粥自助",
+          "douyinUrl": "https://www.douyin.com/video/7697476881881747176",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "26元11种鲜切肉畅吃性价比炸裂，但大排档环境与续肉速度争议较大"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "凌晨现切猪杂鲜度在线，种类朴实"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "26元/位在广佛极其罕见"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "花26块在顺德吃鲜切猪杂粥自助，街坊大排档建议赶早去。",
+          "warningNote": "高赞评论提醒：现场环境较杂（抽烟多），满桌才上肉且约40分钟才续一次，限时1.5小时。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-10-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-17",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-fs-zoudiji-ronggui",
+      "name": "走地鸡农庄(顺德容桂桑拿鸡参考)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "容桂容里附近",
+      "lat": 22.7652,
+      "lng": 113.2758,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "芝麻鸡",
+        "桑拿走地鸡",
+        "鲫鱼/牛肉垫底蒸"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7696137518568161122",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "顺德容桂芝麻鸡与桑拿鸡实测（含百事植入）",
+          "douyinUrl": "https://www.douyin.com/video/7696137518568161122",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "现杀走地鸡与桑拿顺序讲究，因含#百事可乐合作按规则下调0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "一口酥脆芝麻鸡、一口鲜嫩桑拿鸡，本地人建议先蒸鲫鱼再蒸鸡"
+            },
+            "value": {
+              "score": 4,
+              "reason": "顺德农庄常规人均水准"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "顺德吃桑拿鸡记得先吃鲫鱼再吃牛肉最后吃鸡，垫底红薯吸鸡油更香。",
+          "warningNote": "视频含#百事可乐赞助植入；容桂走地鸡农庄具体门牌待核验。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-10-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-13",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sy-niuzhanggui-baozi",
+      "name": "牛掌柜大包子(沈阳清真参考)",
+      "city": "沈阳",
+      "district": "沈河区",
+      "subArea": "奉天街参考点位",
+      "lat": 41.7975,
+      "lng": 123.4525,
+      "category": "snack",
+      "avgPrice": 40,
+      "mustOrder": [
+        "4寸巨型牛肉大包子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7694563261132086656",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "沈阳4寸巨型北方大包子挑战",
+          "douyinUrl": "https://www.douyin.com/video/7694563261132086656",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "二斤多4寸大包子视觉冲击强，但评论区吐槽拍摄有额外送菜待遇"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "肉馅扎实但个头过大易噎"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "猎奇分享合适，日常吃性价比一般"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "4寸北方大包子实在太扎实，连仨战士都被包子打败。",
+          "warningNote": "高赞评论指出「有带摄像头就是不一样，还送两菜」。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-10-09"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-10-09",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-hk-xinxing-shijia",
+      "name": "新兴食家(坚尼地城早茶)",
+      "city": "香港",
+      "district": "中西区",
+      "subArea": "坚尼地城/西环",
+      "address": "香港岛西环坚尼地城士美菲路8号美晖大厦地下C号铺",
+      "lat": 22.2834,
+      "lng": 114.1278,
+      "category": "snack",
+      "avgPrice": 90,
+      "mustOrder": [
+        "流沙包",
+        "炸鲜奶",
+        "烧鹅/排骨凤爪"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "afternoon"
+      ],
+      "openHours": "03:00-16:00",
+      "queueTip": "香港本地极老字号，凌晨3点营业至下午4点收档，早市常排队",
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7690637309267437455",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "香港坚尼地城新兴食家港式早茶与烧鹅",
+          "douyinUrl": "https://www.douyin.com/video/7690637309267437455",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "香港本地网友认证的super local老店，点心师傅凌晨现做"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "传统港式点心风味扎实，与广式早茶各有特色"
+            },
+            "value": {
+              "score": 4,
+              "reason": "在香港西环属于接地气的价格区间"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "香港本地街坊力荐的老字号，凌晨三点开到下午四点就收工。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-09-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-29",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-hz-xiangyouji-ref",
+      "name": "化州香油鸡老店(创大附近参考)",
+      "city": "化州",
+      "district": "化州市",
+      "subArea": "城区参考点位",
+      "lat": 21.662,
+      "lng": 110.642,
+      "category": "meal",
+      "avgPrice": 70,
+      "mustOrder": [
+        "化州香油鸡",
+        "香油饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7687918527050903907",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "化州香油鸡探店（含OPPO Find X10植入）",
+          "douyinUrl": "https://www.douyin.com/video/7687918527050903907",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "本地正宗香油鸡风味突出，但该期为OPPO手机活动合作且有网友反馈一般"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "现煮白切淋熟香油胜过外地预制外卖"
+            },
+            "value": {
+              "score": 4,
+              "reason": "化州本地消费亲民"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "正宗化州香油鸡还得在当地堂食，外卖大多并非真香油。",
+          "warningNote": "视频含#oppo原相机活动植入；与另一期「奀奀饭店」区分记录。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-09-21"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-21",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-fs-zhaohua-dapanyu",
+      "name": "照华农庄(顺德容桂大盘鱼)",
+      "city": "佛山",
+      "district": "顺德区",
+      "subArea": "容桂大道南",
+      "address": "广东省佛山市顺德区容桂街道容桂大道南永华一坊37号",
+      "lat": 22.7482,
+      "lng": 113.3031,
+      "category": "meal",
+      "avgPrice": 110,
+      "mustOrder": [
+        "四人抬超级大盘鱼",
+        "桑拿/蒸海鲜配菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "大盘鱼体量夸张，适合4人以上聚餐预订",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7684476702756113103",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "挑战广东顺德容桂照华农庄超级大盘鱼",
+          "douyinUrl": "https://www.douyin.com/video/7684476702756113103",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "顺德容桂老牌大盘鱼农庄，聚餐视觉震撼、鱼肉鲜嫩"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "现杀大鱼蒸制鲜美，配料丰富"
+            },
+            "value": {
+              "score": 4,
+              "reason": "多人分摊人均约百元出头"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "顺德超级大盘鱼，适合人多聚餐去挑战。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-09-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-12",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gz-feisheng-fandian",
+      "name": "肥生饭店(南沙榄核镇店)",
+      "city": "广州",
+      "district": "南沙区",
+      "subArea": "榄核镇",
+      "address": "广东省广州市南沙区榄核镇民生路附近",
+      "lat": 22.8415,
+      "lng": 113.338,
+      "category": "meal",
+      "avgPrice": 85,
+      "mustOrder": [
+        "大盘蒸鸡/农庄大盘菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "高赞评论提醒尽量提前订位",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7681979374762044770",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "挑战广州南沙肥生饭店大盘菜（一人2个菜）",
+          "douyinUrl": "https://www.douyin.com/video/7681979374762044770",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "多位博主与本地网友共同认证，锅气足、分量实在"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "农家大盘菜火候到位，适合聚餐"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "广州郊区难得的实在分量与价格"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "肥生饭店吃过确实好吃，建议提前订位。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-09-05"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-09-05",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-cd-didi-buffet",
+      "name": "滴滴自助餐(青羊区帘官公所街店)",
+      "city": "成都",
+      "district": "青羊区",
+      "subArea": "太升路/文殊院附近",
+      "address": "四川省成都市青羊区帘官公所街7号",
+      "lat": 30.6722,
+      "lng": 104.0645,
+      "category": "meal",
+      "avgPrice": 15,
+      "mustOrder": [
+        "15元家常菜自助餐"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "饭点人多且不好停车，属本地街坊群众食堂",
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7676798338717325300",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "成都15元/位滴滴自助餐实测（隋坡/唐仁杰也来过）",
+          "douyinUrl": "https://www.douyin.com/video/7676798338717325300",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "15元不限量群众食堂极度良心，但不必外地专门打卡"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "家常菜水准朴实，胜在新鲜热乎"
+            },
+            "value": {
+              "score": 5,
+              "reason": "15元自助在省会城市几乎无对手"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "隋坡和唐仁杰都探过的良心群众食堂，15元这价格挑不出毛病。",
+          "warningNote": "成都本地评论提示：适合顺路吃工作餐，外地游客专门打卡大可不必；饭点难停车。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-08-22"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-22",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-tz-burger-109",
+      "name": "台州109元汉堡自助(参考)",
+      "city": "台州",
+      "district": "椒江区",
+      "subArea": "门牌待核验",
+      "lat": 28.6762,
+      "lng": 121.4285,
+      "category": "meal",
+      "avgPrice": 109,
+      "mustOrder": [
+        "现煎牛肉汉堡自助"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7676417226631891279",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "台州109元/位汉堡自助（含猛士M817植入）",
+          "douyinUrl": "https://www.douyin.com/video/7676417226631891279",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3,
+              "reason": "视频含汽车赞助且未露门店地址，普通食量难以回本"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "现煎汉堡肉饼表现尚可"
+            },
+            "value": {
+              "score": 3,
+              "reason": "109元汉堡自助偏小众，普通人吃2–3个即饱"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "台州109元一位汉堡自助，顺路参考。",
+          "warningNote": "视频含#猛士M817赞助；本地评论顺带安利臭豆腐汉堡与春风摇。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-08-21"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-08-21",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-hf-wagyu-249",
+      "name": "合肥249元和牛寿喜烧自助(参考)",
+      "city": "合肥",
+      "district": "政务区",
+      "subArea": "门牌待核验",
+      "lat": 31.8206,
+      "lng": 117.2272,
+      "category": "meal",
+      "avgPrice": 249,
+      "mustOrder": [
+        "和牛寿喜烧",
+        "鲜虾剥虾服务"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7666404283743463055",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "合肥249元和牛寿喜烧自助（含勇闯天涯植入）",
+          "douyinUrl": "https://www.douyin.com/video/7666404283743463055",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "肉量与剥虾服务有看点，但含啤酒赞助且评论调侃牛肉偏有嚼劲，校准-0.5"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "评论吐槽个别和牛部位有嚼劲"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "249元属于中高端自助，需能吃才回本"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "剥虾师傅累到换人，具体门店信息待核验。",
+          "warningNote": "视频含#勇闯天涯生啤赞助。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-07-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-25",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-nb-westin-168",
+      "name": "宁波威斯汀酒店港式自助(参考)",
+      "city": "宁波",
+      "district": "海曙区",
+      "subArea": "日新街/天一广场",
+      "address": "浙江省宁波市海曙区日新街75号宁波威斯汀酒店内",
+      "lat": 29.8732,
+      "lng": 121.5528,
+      "category": "meal",
+      "avgPrice": 168,
+      "mustOrder": [
+        "黄鱼",
+        "港式茶点自助"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7666404508712430196",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "宁波168元/位酒店港式自助全菜单横评",
+          "douyinUrl": "https://www.douyin.com/video/7666404508712430196",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "星级酒店环境加168元点单制港式自助，黄鱼等硬菜表现扎实"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "菜单几乎刷遍，黄鱼新鲜度在线"
+            },
+            "value": {
+              "score": 4,
+              "reason": "放在星级酒店自助里性价比不错"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "宁波168一位港式自助，把黄鱼库存都快清完了。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-07-25"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-25",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-nb-zhuangyuanlou",
+      "name": "状元楼(鄞州万达店)",
+      "city": "宁波",
+      "district": "鄞州区",
+      "subArea": "鄞州万达广场",
+      "address": "浙江省宁波市鄞州区四明中路939号万达广场东1门2楼",
+      "lat": 29.8212,
+      "lng": 121.5492,
+      "category": "meal",
+      "avgPrice": 30,
+      "mustOrder": [
+        "30元家常菜自助餐"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "本地评论提示高峰期抢菜激烈，且活动曾经历开关调整，去前请核实",
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7663788695246010063",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "宁波30元/位家常菜自助餐（放在浙江很炸裂）",
+          "douyinUrl": "https://www.douyin.com/video/7663788695246010063",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "30元自助放在浙江商务区旁极具竞争力，比自选称重快餐划算"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "家常热炒为主，评论称哪怕部分半成品也值回票价"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "宁波商务区30元吃到饱确实少见"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "南部商务区称重快餐都要30，这个30元自助炒菜很值。",
+          "warningNote": "本地评论提醒该店曾多次调整营业，前往前务必确认30元自助是否仍在售。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-07-18"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-18",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-hz-jiangyushiliupin",
+      "name": "疆御十六品·新疆烧烤清真(未来科技城店)",
+      "city": "杭州",
+      "district": "余杭区",
+      "subArea": "未来科技城",
+      "address": "浙江省杭州市余杭区仓前街道",
+      "lat": 30.2852,
+      "lng": 119.9985,
+      "category": "meal",
+      "avgPrice": 135,
+      "mustOrder": [
+        "红柳烤串",
+        "烤羊排",
+        "新疆特色主食"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7662695548155332751",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花2070元在杭州吃新疆菜（三斤烤串+一整扇羊排，含乌苏植入）",
+          "douyinUrl": "https://www.douyin.com/video/7662695548155332751",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "杭州本地评论确认味道不错且品类齐全，因含#乌苏啤酒赞助校准-0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "烤串与整扇羊排肉感足，品类覆盖新疆菜系"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "三人狂吃2070元偏高，正常聚餐点单丰俭由人"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "杭州家门口味道不错的新疆菜，烤串和一整扇羊排非常过瘾。",
+          "warningNote": "视频含#乌苏啤酒精酿合作植入。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-07-15"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-15",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sh-benbang-288",
+      "name": "上海288元本帮菜自助(参考)",
+      "city": "上海",
+      "district": "黄浦区",
+      "subArea": "门牌待核验",
+      "lat": 31.2338,
+      "lng": 121.4825,
+      "category": "meal",
+      "avgPrice": 288,
+      "mustOrder": [
+        "本帮菜全菜单任点"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7661213688602464418",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "上海288元/位本帮菜自助（点满一整本菜单）",
+          "douyinUrl": "https://www.douyin.com/video/7661213688602464418",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "大胃王可吃回本，但上海高赞评论直言普通食量单点更便宜且品质更好"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "常规本帮菜出品"
+            },
+            "value": {
+              "score": 3,
+              "reason": "288元/位定价较高，正常饭量难回本"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "正常胃口更建议去单点本帮菜，不到280也能吃很好。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-07-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-11",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-zj-xielongxuan",
+      "name": "谢隆轩湿辣牛肉(霞山工农东二路店)",
+      "city": "湛江",
+      "district": "霞山区",
+      "subArea": "16中/沙滩市场旁",
+      "address": "广东省湛江市霞山区工农东二路星光幼儿园旁",
+      "lat": 21.1922,
+      "lng": 110.3975,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "湿辣牛肉串",
+        "湛江炒粉"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7660050668154533602",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花541元在湛江炫110串湿辣牛肉+3份炒粉",
+          "douyinUrl": "https://www.douyin.com/video/7660050668154533602",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "湛江夜宵湿辣牛肉代表店，评论区口碑两极但博主本人大赞好吃"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "现烤牛肉配湿辣酱香辣嫩口，炒粉锅气足"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "大胃王3人541元，常规宵夜人均80–100元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "湿辣牛肉配湛江炒粉，简直是广东夜宵王者组合。",
+          "warningNote": "部分本地网友质疑湿辣酱颜色与传统款略不同，建议适量尝鲜。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-07-08"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-07-08",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-mm-yangding-shaoji",
+      "name": "杨定烧鸡店(电白官屋地大道店)",
+      "city": "茂名",
+      "district": "电白区",
+      "subArea": "官屋地大道与S281交叉口",
+      "address": "广东省茂名市电白区官屋地大道与281省道交叉口西北80米",
+      "lat": 21.5069,
+      "lng": 111.0125,
+      "category": "meal",
+      "avgPrice": 120,
+      "mustOrder": [
+        "炭火串烧鸡",
+        "茂名特色热狗肠",
+        "五花肉串"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7655964110199700835",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花700元在广东茂名吃3只炭火串烧鸡",
+          "douyinUrl": "https://www.douyin.com/video/7655964110199700835",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "当地高赞评论认证串烧鸡+特色热狗非常好吃，炭火味十足"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "鸡皮焦香爆汁，茂名特色烤肠意外出彩"
+            },
+            "value": {
+              "score": 3,
+              "reason": "3只鸡加配菜700元，评论区吐槽单只鸡价格偏贵"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "串烧鸡炭火味十足，本地烤肠更是离开茂名就吃不到的特色。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-06-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-27",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-wx-punch-house",
+      "name": "PUNCH HOUSE 美式烤肉自助(N1955园区店)",
+      "city": "无锡",
+      "district": "梁溪区",
+      "subArea": "南下塘/N1955园区",
+      "address": "江苏省无锡市梁溪区N1955园区4号楼217号",
+      "lat": 31.5695,
+      "lng": 120.3095,
+      "category": "meal",
+      "avgPrice": 138,
+      "mustOrder": [
+        "美式烟熏牛胸肉",
+        "烤鸡腿",
+        "牛五花"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "不限时自助且非常火爆，视频里博主等了两周才约上",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7653121876152042600",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "江苏无锡138元/位不限时美式烤肉自助",
+          "douyinUrl": "https://www.douyin.com/video/7653121876152042600",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "138元不限时现烤美式烤肉，牛肉嫩度与本地网友反馈均很出色"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "牛胸肉与牛五花、鸡腿火候在线"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "138元不限时在江浙沪肉类自助里诚意拉满"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "等了两周才吃上的无锡138元美式烤肉自助，牛肉巨嫩且不限时。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-06-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-19",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-hz-enen-fandian",
+      "name": "奀奀饭店(化州香油鸡老店)",
+      "city": "化州",
+      "district": "化州市",
+      "subArea": "解放路明博楼/民主步行街附近",
+      "address": "广东省茂名化州市解放路明博楼附近",
+      "lat": 21.6582,
+      "lng": 110.6352,
+      "category": "meal",
+      "avgPrice": 80,
+      "mustOrder": [
+        "化州香油鸡(下庄)",
+        "捞粉",
+        "铁板/爆炒猪生肠"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7652285633470645647",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花388元在化州奀奀饭店吃香油鸡3个下庄+5道菜",
+          "douyinUrl": "https://www.douyin.com/video/7652285633470645647",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "出差党与本地评论双重认证，熟香油香味极其突出"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "下庄鸡肉紧滑配香油，捞粉与猪生肠也很地道"
+            },
+            "value": {
+              "score": 4,
+              "reason": "满满一桌388元，日常人均70–90元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "化州出差连吃一星期的香油鸡老店，捞粉配香油香到上头。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-06-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-17",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-jx-tongxiang-78",
+      "name": "桐乡78元烧烤烤肉自助(参考)",
+      "city": "嘉兴",
+      "district": "桐乡市",
+      "subArea": "市区参考点位",
+      "lat": 30.6305,
+      "lng": 120.5642,
+      "category": "meal",
+      "avgPrice": 78,
+      "mustOrder": [
+        "烧烤串自助",
+        "烤肉"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7650801567428230991",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "嘉兴桐乡78元/位烧烤烤肉自助实测",
+          "douyinUrl": "https://www.douyin.com/video/7650801567428230991",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "78元价格放在浙江相当平价，适合大口吃肉"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "肉串品类齐全"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "对比他城同类150元价位极具性价比"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "嘉兴桐乡78一位烧烤烤肉自助，性价比在浙江很能打。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-06-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-13",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-pzh-panbei-bbq",
+      "name": "攀北农家烧烤自助(瓜子坪商圈)",
+      "city": "攀枝花",
+      "district": "东区",
+      "subArea": "瓜子坪/阳光馨园附近",
+      "lat": 26.5972,
+      "lng": 101.7685,
+      "category": "meal",
+      "avgPrice": 55,
+      "mustOrder": [
+        "农家现串烤肉",
+        "数十种菜品自助"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7647859373545446516",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "攀枝花55元/位农家烧烤自助（刘雨鑫同款）",
+          "douyinUrl": "https://www.douyin.com/video/7647859373545446516",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "55元几十种菜品随便烤，多位美食博主实测打卡"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "农家风味接地气、菜品丰盛"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "55元烤肉自助性价比直接拉满"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "攀枝花55一位农家烧烤自助，几十种菜品随便吃。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-06-05"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-06-05",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-pzh-129-10dishes",
+      "name": "攀枝花129元10荤菜平价馆(参考)",
+      "city": "攀枝花",
+      "district": "东区",
+      "subArea": "市区参考点位",
+      "lat": 26.5825,
+      "lng": 101.7186,
+      "category": "meal",
+      "avgPrice": 43,
+      "mustOrder": [
+        "川南家常荤菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7645280204209983714",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花129元在攀枝花点10个荤菜",
+          "douyinUrl": "https://www.douyin.com/video/7645280204209983714",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "129元拿下10个硬菜荤菜，好吃下饭物价感人"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "家常川味锅气足下饭"
+            },
+            "value": {
+              "score": 5,
+              "reason": "129元10道荤菜在当下极度罕见"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "这物价但凡味道不错就赢麻了，非常下饭。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-05-29"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-29",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-jx-laoliu-dunrou",
+      "name": "老刘炖肉·烧烤自助(桐乡参考)",
+      "city": "嘉兴",
+      "district": "桐乡市",
+      "subArea": "门牌待核验",
+      "lat": 30.6382,
+      "lng": 120.5512,
+      "category": "meal",
+      "avgPrice": 48,
+      "mustOrder": [
+        "二两肉大串"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7640453877670464207",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花48元在嘉兴桐乡吃大串烧烤自助",
+          "douyinUrl": "https://www.douyin.com/video/7640453877670464207",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3,
+              "reason": "视频呈现极其便宜大串，但浙江本地高赞评论直言团购评价差、博主属特殊待遇"
+            },
+            "dishes": {
+              "score": 3,
+              "reason": "实际散客出品与视频差异存疑"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "账面48元很低，但需防货不对板"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "一串二两肉宣传很夸张，前往前务必看近期散客真实团购差评。",
+          "warningNote": "高赞评论提醒：团购真实评价够呛，博主拍摄可能为特殊待遇。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-05-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-05-16",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sjz-bishui-matou",
+      "name": "碧水码头饭店(石家庄元氏参考)",
+      "city": "石家庄",
+      "district": "元氏县",
+      "subArea": "元氏县参考点位",
+      "lat": 37.7682,
+      "lng": 114.5255,
+      "category": "meal",
+      "avgPrice": 65,
+      "mustOrder": [
+        "大份河北炖菜/农家菜"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7634438677838428579",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花257元在石家庄元氏吃4个十几斤大菜（含Swisse植入）",
+          "douyinUrl": "https://www.douyin.com/video/7634438677838428579",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3,
+              "reason": "分量夸张猎奇但位于元氏县城偏远，且含#Swisse品牌赞助下调0.5"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "主打大盘分量农家菜"
+            },
+            "value": {
+              "score": 4,
+              "reason": "257元4大盘聚餐足够多人吃"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "石家庄元氏县超大分量农家菜，适合顺路猎奇。",
+          "warningNote": "视频含#Swisse奶蓟草片赞助植入；具体门牌待核验。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-04-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-30",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-ly-chuanweijia",
+      "name": "川味家盖浇饭(洛阳梦改小店)",
+      "city": "洛阳",
+      "district": "老城区",
+      "subArea": "劳务市场附近",
+      "lat": 34.6822,
+      "lng": 112.4535,
+      "category": "meal",
+      "avgPrice": 12,
+      "mustOrder": [
+        "7元-12元大份现炒盖浇饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "东方卫视《梦想改造家》改造小店，建议避开饭点高峰，把座位让给附近工人",
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7629581017623963554",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花49元在洛阳吃川味家超大分盖浇饭（梦改第12季）",
+          "douyinUrl": "https://www.douyin.com/video/7629581017623963554",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "十多年坚持平价量大不涨价的暖心小店，口碑极佳"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "现炒家常盖浇饭锅气扎实"
+            },
+            "value": {
+              "score": 5,
+              "reason": "7元-十几元分量大到成年人吃不完，极度良心"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "梦想改造家改造的安心食堂，游客打卡请错峰，别挤占附近工人午休位。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-04-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-17",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-ly-jichechang-dapanji",
+      "name": "机车厂马乐大盘鸡(启明东路店)",
+      "city": "洛阳",
+      "district": "瀍河区",
+      "subArea": "启明东路/机车工厂西门",
+      "address": "河南省洛阳市瀍河区塔湾街道启明东路73号",
+      "lat": 34.6872,
+      "lng": 112.4955,
+      "category": "meal",
+      "avgPrice": 80,
+      "mustOrder": [
+        "大盘鸡",
+        "洛阳牛肉汤",
+        "烤鲶鱼"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7627366601721357672",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花558元在洛阳吃4人份大盘鸡+3斤牛肉汤",
+          "douyinUrl": "https://www.douyin.com/video/7627366601721357672",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "洛阳机车厂老牌大盘鸡，酱香浓郁适合多人干饭"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "鸡肉入味土豆软糯，评论区顺带力荐洛阳烤鲶鱼"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "常规喝汤本地多选10元一碗，切勿像博主点30元大份"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "机车厂大盘鸡配牛肉汤比自助餐爽，不过喝汤点10元常规碗最地道。",
+          "warningNote": "洛阳网友吐槽视频里牛肉汤老板让喝30元的偏贵，本地日常多喝10元碗。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-04-11"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-11",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-hn-majia-beefsoup",
+      "name": "马家牛肉汤·路东村包子铺(谢家集参考)",
+      "city": "淮南",
+      "district": "谢家集区",
+      "subArea": "谢家集老区参考",
+      "lat": 32.6252,
+      "lng": 116.8632,
+      "category": "snack",
+      "avgPrice": 38,
+      "mustOrder": [
+        "淮南牛肉汤",
+        "手工包子",
+        "水饺"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "businessStatus": "verify",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7624515153489160355",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花113元在淮南吃44个包子48个饺子3碗牛肉汤（含瓜子植入）",
+          "douyinUrl": "https://www.douyin.com/video/7624515153489160355",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "淮南碳水早点物价极其感人，因含#瓜子二手车赞助下调0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "原汤鲜香、手工面点实在"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "113元买齐三人份海量面点与牛肉汤"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "113元在淮南炫44个包子48个饺子3碗牛肉汤，直接碳水满足。",
+          "warningNote": "视频含#瓜子二手车赞助植入；门牌待核验。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-04-03"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-04-03",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-as-xitun-xiaochang",
+      "name": "溪屯肠来肠往屯堡烤小肠(安顺总店)",
+      "city": "安顺",
+      "district": "西秀区",
+      "subArea": "安顺城区参考",
+      "lat": 26.2512,
+      "lng": 105.9482,
+      "category": "meal",
+      "avgPrice": 37,
+      "mustOrder": [
+        "屯堡烤小肠",
+        "现烤五花/海鲜",
+        "贵州蘸水"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7621962669083355087",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花36.8元在贵州安顺吃屯堡烤小肠自助",
+          "douyinUrl": "https://www.douyin.com/video/7621962669083355087",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "36.8元烤肉自助客流量爆炸、周转快食材新鲜，性价比堪称天花板"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "屯堡小肠焦香弹嫩，配贵州折耳根蘸水地道"
+            },
+            "value": {
+              "score": 5,
+              "reason": "36.8元畅吃5盘肉1盘海鲜，全国少见"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "客流量大周转快食材新鲜，36块8性价比炸裂的小店。",
+          "warningNote": "吃不了辣的注意避开贵州折耳根蘸水。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-03-27"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-27",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gy-laotu-huangniu",
+      "name": "杨记盘县老土黄牛自助(贵阳参考)",
+      "city": "贵阳",
+      "district": "观山湖区",
+      "subArea": "诚信北路101号附近",
+      "lat": 26.6472,
+      "lng": 106.6252,
+      "category": "meal",
+      "avgPrice": 40,
+      "mustOrder": [
+        "现切黄牛肉自助",
+        "干锅/清汤锅底"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7619292540567247604",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花39.9元在贵阳吃现切黄牛肉自助（含瓜子植入）",
+          "douyinUrl": "https://www.douyin.com/video/7619292540567247604",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "贵州本地标杆39.9元现切牛肉自助，因含#瓜子二手车赞助校准-0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "3人干掉6斤鲜切黄牛肉，肉感实在"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "贵州网友确认全城普遍35–40元价位"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "贵阳39块9现切黄牛肉自助，火到周边居民都抢着吃。",
+          "warningNote": "视频含#瓜子二手车赞助植入；门牌待核验。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-03-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-20",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gz-mingfei-shidexi",
+      "name": "明妃·食德喜(花地大道中总店)",
+      "city": "广州",
+      "district": "荔湾区",
+      "subArea": "芳村/花地大道中",
+      "address": "广东省广州市荔湾区花地大道中305号107铺",
+      "lat": 23.0952,
+      "lng": 113.2355,
+      "category": "meal",
+      "avgPrice": 130,
+      "mustOrder": [
+        "广东大串烧烤",
+        "夜宵海鲜大排档"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7619349644007372968",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花779元在广州明妃食德喜吃110串夜宵烧烤（含百炼英雄植入）",
+          "douyinUrl": "https://www.douyin.com/video/7619349644007372968",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "芳村十年老牌烧烤大排档口碑稳定，因含游戏推广#百炼英雄下调0.5"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "广式夜宵串大肉足，评论区有食客复购背书"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "常规夜宵人均百元出头"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "广东的烧烤串同样扎实，芳村十多年夜排档。",
+          "warningNote": "视频含#百炼英雄手游赞助植入。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-03-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-20",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-xz-mianbu-diguoji",
+      "name": "路家棉布地锅鸡·炸串(苏堤北路参考)",
+      "city": "徐州",
+      "district": "泉山区",
+      "subArea": "苏堤北路儿童医院北",
+      "lat": 34.2622,
+      "lng": 117.1755,
+      "category": "meal",
+      "avgPrice": 110,
+      "mustOrder": [
+        "棉布地锅鸡",
+        "徐州现炸肉串"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7617112465125409635",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花780元在徐州挑战100串炸串+棉布地锅鸡",
+          "douyinUrl": "https://www.douyin.com/video/7617112465125409635",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "徐州网红烟火组合，炸串配棉布地锅鸡非常过瘾"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "炸串香辣酥脆，地锅鸡酱香浓郁"
+            },
+            "value": {
+              "score": 3.5,
+              "reason": "大胃王狂点780元，普通聚餐人均约百元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "徐州炸串搭配棉布地锅鸡，重口味爱好者天堂。",
+          "warningNote": "具体门店门牌待核验（两家组合探店）。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-03-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-03-14",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-cc-yuanshengju",
+      "name": "元盛居·铜锅涮肉(生态大街店)",
+      "city": "长春",
+      "district": "南关区",
+      "subArea": "生态大街/净月",
+      "address": "吉林省长春市南关区生态大街717号",
+      "lat": 43.8382,
+      "lng": 125.4022,
+      "category": "meal",
+      "avgPrice": 120,
+      "mustOrder": [
+        "7两装大盘肥牛",
+        "麻酱蘸料",
+        "羊肉烧麦"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "长春顶流铜锅涮肉，饭点常需排队；评论区强烈建议烧麦蘸麻酱",
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7606645089858958499",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "花511元在长春元盛居炫7盘7两重铜锅涮肉",
+          "douyinUrl": "https://www.douyin.com/video/7606645089858958499",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "长春本地高赞评论封神的铜锅涮肉，麻酱与肉量俱佳"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "一盘7两厚实肥牛，麻酱灵魂加分"
+            },
+            "value": {
+              "score": 4,
+              "reason": "分量极扎实，三人狂吃7盘才511元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "元盛居绝对是长春必打卡铜锅涮肉，烧麦记得一定要蘸麻酱。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-02-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-14",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-cc-xianglixiang",
+      "name": "香里香自助盒饭(全安广场总店)",
+      "city": "长春",
+      "district": "朝阳区",
+      "subArea": "全安广场/解放大路",
+      "address": "吉林省长春市朝阳区解放大路338号",
+      "lat": 43.8732,
+      "lng": 125.3352,
+      "category": "meal",
+      "avgPrice": 13,
+      "mustOrder": [
+        "糖醋荷包蛋",
+        "几十种东北家常盒饭自助"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7606651822178351075",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "长春13元/位东北盒饭自助天花板",
+          "douyinUrl": "https://www.douyin.com/video/7606651822178351075",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "13元畅吃几十道东北炒菜，刚出锅的糖醋荷包蛋收获本地一致好评"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "糖醋荷包蛋外焦里嫩，家常菜锅气足"
+            },
+            "value": {
+              "score": 5,
+              "reason": "13元自助盒饭堪称全国标杆"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "刚出锅的糖醋荷包蛋封神，13元畅吃几十种东北炒菜。",
+          "warningNote": "部分长春网友提示品质较早年略降，但13元价格仍具性价比。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-02-14"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-14",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gz-feilao-17buffet",
+      "name": "肥佬牛鞭汤(三元里17元海鲜快餐自助)",
+      "city": "广州",
+      "district": "白云区",
+      "subArea": "三元里大道",
+      "address": "广东省广州市白云区三元里大道926号",
+      "lat": 23.1682,
+      "lng": 113.2462,
+      "category": "meal",
+      "avgPrice": 17,
+      "mustOrder": [
+        "罗氏虾/螃蟹快餐",
+        "烧鸡烧鸭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "openHours": "约06:00起营业",
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7606312494486815988",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "广州三元里17元海鲜烧腊自助快餐实测",
+          "douyinUrl": "https://www.douyin.com/video/7606312494486815988",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "17元含海鲜与烧鸡烧鸭在广州极其罕见，但网友提示拍摄易给大份"
+            },
+            "dishes": {
+              "score": 3.5,
+              "reason": "性价比导向档口快餐，品类惊人"
+            },
+            "value": {
+              "score": 5,
+              "reason": "广州17元吃虾蟹烧鸭，价格无敌"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "17元一位自助快餐不光有海鲜还有烧鸡烧鸭，性价比拉满。",
+          "warningNote": "高赞评论提醒：博主拍摄时给量明显更多，普通散客去按平常饭盒标准预期即可。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-02-13"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-13",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-nj-dudangyimian",
+      "name": "独当一面面馆(莫愁湖蓓蕾街店)",
+      "city": "南京",
+      "district": "建邺区",
+      "subArea": "莫愁湖/南湖",
+      "address": "江苏省南京市建邺区南湖街道蓓蕾街3号",
+      "lat": 32.0352,
+      "lng": 118.7472,
+      "category": "snack",
+      "avgPrice": 30,
+      "mustOrder": [
+        "特大块南京大肉面"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7602833585028498831",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "二刷南京独当一面超大块大肉面",
+          "douyinUrl": "https://www.douyin.com/video/7602833585028498831",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "三战士二刷的南京老面馆，大肉块头扎实软烂"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "大肉卤制入味，面汤鲜咸"
+            },
+            "value": {
+              "score": 4,
+              "reason": "人均二三十元肉量扎实"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "二刷南京大肉面，大肉还是那么巨大，吃得很爽。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-02-04"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-02-04",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gz-beef-120-avoid",
+      "name": "广州120+元牛肉火锅自助(翻车避雷参考)",
+      "city": "广州",
+      "district": "天河区",
+      "subArea": "珠江新城/高德置地疑点待核",
+      "lat": 23.1185,
+      "lng": 113.3265,
+      "category": "meal",
+      "avgPrice": 128,
+      "mustOrder": [],
+      "avoidDishes": [
+        "老韧牛肉部位"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "avoidReason": "博主罕见公开发车吐槽：牛肉嚼不动，体验失望",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7598832589269709282",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "广州120多元牛肉火锅自助翻车避雷",
+          "douyinUrl": "https://www.douyin.com/video/7598832589269709282",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 2,
+              "reason": "博主罕见直言失望，并在评论区回复「也不是难吃就是嚼不动」"
+            },
+            "dishes": {
+              "score": 2,
+              "reason": "肉质老韧难嚼，品质与宣传差距大"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "120+元价位吃到嚼不动的牛肉很不值"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "本想大干一场结果有点失望，评论区直言：牛肉实在嚼不动。",
+          "warningNote": "避雷参考：未公开正式店名，选择天河商圈百元级牛肉自助请先看近期评价。",
+          "avoidDishes": [
+            "老韧牛肉部位"
+          ],
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-01-24"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-24",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gy-laoliu-kaoji",
+      "name": "老刘烤鸡(贵阳宝山南路参考)",
+      "city": "贵阳",
+      "district": "南明区",
+      "subArea": "宝山南路参考",
+      "lat": 26.5722,
+      "lng": 106.7262,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "贵州烤鸡"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7598514007147004136",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "贵阳老刘烤鸡炫3只鸡（含东风奕派008植入）",
+          "douyinUrl": "https://www.douyin.com/video/7598514007147004136",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 2.5,
+              "reason": "视频含汽车植入（-0.5），且有打卡网友实测吐槽鸡一般、牛肉太老又贵"
+            },
+            "dishes": {
+              "score": 3,
+              "reason": "烤鸡皮酥，但评论吐槽牛肉老韧"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "网友反馈性价比偏低"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "烤鸡皮酥肉嫩，但有实测网友提醒牛肉偏老且价格不便宜。",
+          "warningNote": "视频含#东风奕派008赞助且为重发视频；谨慎踩坑。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-01-23"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-23",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-gz-shengpinxian",
+      "name": "盛品鲜东莞烧鹅濑粉(杨箕店)",
+      "city": "广州",
+      "district": "越秀区",
+      "subArea": "杨箕地铁站B口",
+      "address": "广东省广州市越秀区中山一路泰兴直街50号金迪大厦首层02铺",
+      "lat": 23.1242,
+      "lng": 113.3092,
+      "category": "snack",
+      "avgPrice": 45,
+      "mustOrder": [
+        "脆皮烧鹅腿",
+        "烧鹅濑粉",
+        "烧鹅汁拌饭"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "any",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7596241742413205684",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "广州杨箕盛品鲜狂炫10个东莞烧鹅腿",
+          "douyinUrl": "https://www.douyin.com/video/7596241742413205684",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "杨箕一带高人气东莞烧鹅濑粉老店，烧鹅脆皮爆汁"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "烧鹅皮脆多汁，淋烧鹅汁配米饭极下饭"
+            },
+            "value": {
+              "score": 4,
+              "reason": "广州越秀日常快餐价位"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "广州回程必吃的杨箕盛品鲜烧鹅濑粉，烧鹅汁直接能干一碗饭。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-01-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-17",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-sh-dayu-avoid",
+      "name": "大渔铁板烧(上海自助避雷参考)",
+      "city": "上海",
+      "district": "黄浦区",
+      "subArea": "市区门店参考",
+      "lat": 31.2305,
+      "lng": 121.4742,
+      "category": "meal",
+      "avgPrice": 228,
+      "mustOrder": [],
+      "avoidDishes": [
+        "限量生蚝(30个封顶)"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "avoidReason": "生蚝限量30个且店员态度敷衍（「没有为什么，货不多」），全网群嘲翻车",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7593359473427680558",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "上海大渔铁板烧翻车避雷（被下架重发视频）",
+          "douyinUrl": "https://www.douyin.com/video/7593359473427680558",
+          "stance": "avoid",
+          "ratings": {
+            "overall": {
+              "score": 1.5,
+              "reason": "高价自助却限量生蚝且态度生硬，获数万网友集体吐槽"
+            },
+            "dishes": {
+              "score": 2.5,
+              "reason": "菜品常规但关键硬菜被强行限量"
+            },
+            "value": {
+              "score": 1.5,
+              "reason": "自助餐货不够还限量，体验极差"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "生蚝最多30个？没有为什么，因为我们货不多——备货不多开什么自助。",
+          "warningNote": "强烈避雷：门店对大胃王或多人点单存在隐性限量与服务问题。",
+          "avoidDishes": [
+            "限量生蚝(30个封顶)"
+          ],
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2026-01-09"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-01-09",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "sz-dl-qianchao-buffet",
+      "name": "乾潮·盛宴海鲜日料自助(东港店)",
+      "city": "大连",
+      "district": "中山区",
+      "subArea": "东港商务区",
+      "address": "辽宁省大连市中山区港东街7号1跃2层1号",
+      "lat": 38.9342,
+      "lng": 121.6802,
+      "category": "meal",
+      "avgPrice": 429,
+      "mustOrder": [
+        "飞蟹",
+        "大闸蟹",
+        "各类鲜虾刺身"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-sanzhanshi-7589503088492787636",
+          "bloggerId": "blogger-sanzhanshi",
+          "title": "大连429元/位乾潮海鲜自助天花板实测",
+          "douyinUrl": "https://www.douyin.com/video/7589503088492787636",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "大连本地高赞评论公认的海鲜自助天花板，蟹虾品类过硬"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "飞蟹、大闸蟹与鲜虾新鲜度扎实"
+            },
+            "value": {
+              "score": 4,
+              "reason": "429元定位高端，但海鲜水准对得起定价"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "大连网友公认的海鲜自助天花板，飞蟹大闸蟹各种虾随便吃。",
+          "reviewNature": "self_paid",
+          "extractionSource": "caption_comments",
+          "publishedAt": "2025-12-30"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2025-12-30",
+      "updatedAt": "2026-12-20"
+    }
+  ]
+}

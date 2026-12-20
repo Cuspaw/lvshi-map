@@ -1,8 +1,39 @@
 {
-  "lastSyncAt": "2026-12-15",
-  "lastSyncAddedPlaces": 14,
-  "lastSyncAddedVideos": 14,
+  "lastSyncAt": "2026-12-20",
+  "lastSyncAddedPlaces": 99,
+  "lastSyncAddedVideos": 99,
   "bloggers": {
+    "blogger-aji": {
+      "slug": "aji",
+      "name": "阿鸡",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAlAEmCc6mKcfdqXCJrBOMuRIjIv0eGKsxK4ekojNJODk",
+      "lastVideoId": "7720565997815516459",
+      "lastPublishedAt": "2026-12-18",
+      "skippedVideoIds": [
+        "7706505032656555315",
+        "7699018717459467530",
+        "7697583700883655971",
+        "7696094538695331087",
+        "7691590846625467688",
+        "7669108007271238955",
+        "7664507124793347380",
+        "7661959870664461577",
+        "7660131873598885174",
+        "7652632473876172042",
+        "7650020437467925769",
+        "7645591611233144127",
+        "7626338135391161626",
+        "7619570061598281011",
+        "7617406407981190410",
+        "7616307594457582902",
+        "7613716935888358708",
+        "7600339567991868735",
+        "7597757536757976374",
+        "7592196852032736553",
+        "7594768165041638675",
+        "7586228744444972307"
+      ]
+    },
     "blogger-baozang-xiaodian": {
       "slug": "baozang",
       "name": "宝藏小店",
@@ -27,24 +58,27 @@
       "slug": "dabiaoge995",
       "name": "大表哥995",
       "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAsYVGyA2-5WVioAAUvXyKXml_pJ9GT3mi-AwQ589e5qgIVuHXpR0FVYhWX86_iJ9k",
-      "lastVideoId": "7716820737600588710",
-      "lastPublishedAt": "2026-12-08",
+      "lastVideoId": "7719751139935555803",
+      "lastPublishedAt": "2026-12-16",
       "skippedVideoIds": []
     },
     "blogger-dage-shanghai": {
       "slug": "dage",
       "name": "达哥在上海",
       "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAe6ww-KW3nCqmIFuwcUz53hN0c73cKndHGTc13X7pGko",
-      "lastVideoId": "7716478219838625472",
-      "lastPublishedAt": "2026-12-07",
-      "skippedVideoIds": []
+      "lastVideoId": "7720931572438788520",
+      "lastPublishedAt": "2026-12-19",
+      "skippedVideoIds": [
+        "7721303875219358371",
+        "7717691465468877888"
+      ]
     },
     "blogger-dazhuanchuzi": {
       "slug": "dazhuanchuzi",
       "name": "大专厨子",
       "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAtKSbByVW34oh3TpVOdZ4QWOU6nyZ2KiQfKxR03mk5ds",
-      "lastVideoId": "7714619788270117051",
-      "lastPublishedAt": "2026-12-02",
+      "lastVideoId": "7721315418615282555",
+      "lastPublishedAt": "2026-12-20",
       "skippedVideoIds": []
     },
     "blogger-niangao": {
@@ -56,23 +90,37 @@
       "skippedVideoIds": [
         "7716754832426314431",
         "7713465530359145427",
-        "7712757135981005055"
+        "7712757135981005055",
+        "7718041224120908927"
       ]
     },
     "blogger-pangshi": {
       "slug": "pangshi",
       "name": "庞师不是师",
       "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAWv-wh5s0ED6JVP5Jn18W2i21I5gzgKnHDFF5930k3_Q",
-      "lastVideoId": "7713914486990750706",
-      "lastPublishedAt": "2026-12-02",
-      "skippedVideoIds": []
+      "lastVideoId": "7719370776930950747",
+      "lastPublishedAt": "2026-12-15",
+      "skippedVideoIds": [
+        "7720492722636826441",
+        "7718244072527347570"
+      ]
+    },
+    "blogger-sanzhanshi": {
+      "slug": "sanzhanshi",
+      "name": "吃不饱仨战士",
+      "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAgx2T7Xh7cxMExiMtA-NKbqC6GtWA8cC6y5JzHYlCdwzg6eqlfLsDqGcp9vH321NS",
+      "lastVideoId": "7720840193897682792",
+      "lastPublishedAt": "2026-12-19",
+      "skippedVideoIds": [
+        "7593342330652888358"
+      ]
     },
     "blogger-wulala": {
       "slug": "wulala",
       "name": "特别乌啦啦",
       "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAA06cB2RlRk7OHa9kgABE5o1nftc0LTCwGgqnZjp0DRXw",
-      "lastVideoId": "7716808748089625894",
-      "lastPublishedAt": "2026-12-08",
+      "lastVideoId": "7721002694269259042",
+      "lastPublishedAt": "2026-12-19",
       "skippedVideoIds": []
     },
     "blogger-xiaozhen": {
@@ -81,7 +129,9 @@
       "profileUrl": "https://www.douyin.com/user/MS4wLjABAAAAKmiI2Cz3DQ4HceU1M7zjYL6wxTHhoq3CtcBEVUmzMHK2-3LP0M-RVON_JVL1WNbq",
       "lastVideoId": "7716469431219637567",
       "lastPublishedAt": "2026-12-07",
-      "skippedVideoIds": []
+      "skippedVideoIds": [
+        "7719438968504274219"
+      ]
     }
   }
 }

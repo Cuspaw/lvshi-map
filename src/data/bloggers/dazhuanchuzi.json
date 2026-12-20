@@ -11,6 +11,186 @@
   },
   "places": [
     {
+      "id": "dzz-hz-haiyinhui",
+      "name": "海茵汇温泉汤泉(城北黑金店参考)",
+      "city": "杭州",
+      "district": "拱墅区",
+      "subArea": "花园岗街",
+      "address": "浙江省杭州市拱墅区花园岗街177号",
+      "lat": 30.329,
+      "lng": 120.136,
+      "category": "meal",
+      "avgPrice": 320,
+      "mustOrder": [
+        "不限量榴莲车厘子水果区",
+        "大闸蟹/生蚝自助餐",
+        "PS5桌球汤泉"
+      ],
+      "timeSlots": [
+        "afternoon",
+        "dinner",
+        "latenight"
+      ],
+      "queueTip": "约300+/位含16小时汤泉与四顿自助，适合周末聚会躺平",
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7721315418615282555",
+          "bloggerId": "blogger-dazhuanchuzi",
+          "title": "杭州300+/位16小时自助洗浴城｜海茵汇",
+          "douyinUrl": "https://www.douyin.com/video/7721315418615282555",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "吃喝玩一站式16小时汤泉自助，榴莲车厘子海鲜畅吃"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "24h水果区供应榴莲车厘子，晚间自助含大闸蟹生蚝日料"
+            },
+            "value": {
+              "score": 4,
+              "reason": "300+/位含16小时汤泉+PS5桌球+四餐，综合体验划算"
+            },
+            "experience": {
+              "score": 4.5,
+              "reason": "有20-30台PS5、桌球、拼豆美甲和小树屋休息区"
+            }
+          },
+          "highlightQuote": "300多元16小时一站式汤泉自助，榴莲车厘子大闸蟹配PS5躺玩一整天。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 28,
+          "publishedAt": "2026-12-20"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-20",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dzz-hz-bijixiang-guotie",
+      "name": "毕吉祥海鲜锅贴(杭州城北/临平参考)",
+      "city": "杭州",
+      "district": "临平区",
+      "subArea": "城北片区",
+      "address": "浙江省杭州市城北/临平区门店（具体门牌出发前核实）",
+      "lat": 30.382,
+      "lng": 120.235,
+      "category": "snack",
+      "avgPrice": 55,
+      "mustOrder": [
+        "海胆锅贴",
+        "皮皮虾锅贴",
+        "整只笔管鱿鱼锅贴",
+        "墨鱼饺子"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7719819334876590777",
+          "bloggerId": "blogger-dazhuanchuzi",
+          "title": "杭州城北青岛纯肉海鲜锅贴｜毕吉祥",
+          "douyinUrl": "https://www.douyin.com/video/7719819334876590777",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "脆壳雪花底大馅海鲜锅贴，海胆与整只笔管鱿鱼鲜甜爆汁"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "海胆锅贴像海胆寿司，皮皮虾与笔管鱿鱼给料扎实"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "脆壳雪花底里裹着整只笔管鱿鱼和鲜甜海胆，感觉青岛白去了。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 1525,
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-16",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dzz-hz-nanyuehuashi",
+      "name": "南越花市·东南亚料理(湖滨银泰in77店)",
+      "city": "杭州",
+      "district": "上城区",
+      "subArea": "湖滨银泰in77/龙翔桥",
+      "address": "浙江省杭州市上城区湖滨银泰in77 A3区4层",
+      "lat": 30.255,
+      "lng": 120.164,
+      "category": "meal",
+      "avgPrice": 95,
+      "mustOrder": [
+        "泰式冬阴功妈妈面",
+        "越南烤鸡",
+        "越式椰香咖喱牛腩",
+        "斑斓瀑布吐司"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "businessStatus": "open",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7718339673786368506",
+          "bloggerId": "blogger-dazhuanchuzi",
+          "title": "杭州西湖边东南亚料理｜南越花市",
+          "douyinUrl": "https://www.douyin.com/video/7718339673786368506",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "西湖边人气越泰小馆（搜索提示含抖音团购标签，严格校准4.0）"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "冬阴功妈妈面浓郁、越南烤鸡皮脆、斑斓吐司与泰奶雪冰出彩"
+            },
+            "value": {
+              "score": null
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "冬阴功妈妈面香味浓郁，越南烤鸡礼盒装皮焦脆，收尾再来一份斑斓瀑布吐司。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "comment_ai",
+          "likesCount": 1126,
+          "publishedAt": "2026-12-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-12",
+      "updatedAt": "2026-12-20"
+    },
+    {
       "id": "dzcz-hz-liguanzhang",
       "name": "李馆长·杭州大排档(三墩金庄路店)",
       "city": "杭州",

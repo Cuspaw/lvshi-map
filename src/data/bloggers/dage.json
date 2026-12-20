@@ -11,6 +11,366 @@
   },
   "places": [
     {
+      "id": "dage-bh-shaoyafan-laocheng",
+      "name": "北海老城区私藏烧鸭饭(珠海路片区)",
+      "city": "北海",
+      "district": "海城区",
+      "subArea": "老城区/珠海路",
+      "address": "广西北海市海城区老城区珠海路老街周边小巷（出发前核实具体门牌）",
+      "lat": 21.473,
+      "lng": 109.109,
+      "category": "meal",
+      "avgPrice": 38,
+      "mustOrder": [
+        "烧鸭腿饭(¥18)",
+        "加烧鸭腿(¥11)",
+        "白切鸡腿",
+        "叉烧与两层肉"
+      ],
+      "timeSlots": [
+        "lunch",
+        "dinner"
+      ],
+      "queueTip": "烧鸭饭18元、加鸭腿仅11元，整桌点2份烧鸭腿饭+白切鸡+叉烧+两层肉共151元",
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7720931572438788520",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "北海老城区小巷烧鸭饭18元加腿11元，性价比无敌",
+          "douyinUrl": "https://www.douyin.com/video/7720931572438788520",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "13.9万赞实测，烧鸭腿白切鸡叉烧食材新鲜、价格极实惠"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "烧鸭皮香肉嫩，白切鸡腿与两层肉也新鲜入味"
+            },
+            "value": {
+              "score": 5,
+              "reason": "烧鸭饭18元加腿11元，满满一大桌才151元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "烧鸭饭18块、加鸭腿11块，满桌烧味硬菜一共151元，性价比无敌。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 139000,
+          "publishedAt": "2026-12-19"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-19",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dage-hy-huangshagu-yufen",
+      "name": "衡阳蒸湘区安置小区黄沙古鱼粉",
+      "city": "衡阳",
+      "district": "蒸湘区",
+      "subArea": "船山路安置小区",
+      "address": "湖南省衡阳市蒸湘区安置小区片区（出发前核实具体门牌）",
+      "lat": 26.901,
+      "lng": 112.591,
+      "category": "snack",
+      "avgPrice": 27,
+      "mustOrder": [
+        "黄沙古鱼粉",
+        "桂鱼鱼粉",
+        "鱼籽鱼仔",
+        "草鱼肚皮+荷包蛋油条"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7720562669589538880",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "在衡阳蒸湘区安置小区吃地道黄沙古鱼粉",
+          "douyinUrl": "https://www.douyin.com/video/7720562669589538880",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "14.4万赞热点，现煎活鱼熬汤加啤酒青椒，鲜香无腥"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "黄沙古与桂鱼肉质嫩滑无腥味，鱼汤浓郁"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "4碗鱼粉加4个蛋和2根油条仅107元（人均约27元）"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "现煎黄沙古鱼熬出的浓郁鱼汤加青椒啤酒，4碗粉加蛋油条一共107元。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 144000,
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dage-wh-liji-reganmian",
+      "name": "李记热干面(大夹街老社区过早)",
+      "city": "武汉",
+      "district": "硚口区",
+      "subArea": "大夹街/汉正街",
+      "address": "湖北省武汉市硚口区大夹街6号附近",
+      "lat": 30.563,
+      "lng": 114.272,
+      "category": "snack",
+      "avgPrice": 12,
+      "mustOrder": [
+        "老式热干面",
+        "社区早点全碳水组合"
+      ],
+      "timeSlots": [
+        "breakfast"
+      ],
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7720187710518170274",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "武汉老社区私藏过早「李记热干面」",
+          "douyinUrl": "https://www.douyin.com/video/7720187710518170274",
+          "stance": "worth_try",
+          "ratings": {
+            "overall": {
+              "score": 4,
+              "reason": "17.7万赞本地人从小吃到大的老社区过早（标题含年货季话题，略降半星）"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "老汉口社区热干面风味扎实"
+            },
+            "value": {
+              "score": 4.5,
+              "reason": "典型亲民过早定价"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "藏在武汉老社区里的地道过早自留地，一大早全碳水烟火气拉满。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 177000,
+          "publishedAt": "2026-12-17"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-17",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dage-nc-banfen-2kuai5",
+      "name": "南昌老城区居民巷2.5元拌粉·手工透油肉包",
+      "city": "南昌",
+      "district": "西湖区",
+      "subArea": "老城区居民巷",
+      "address": "江西省南昌市西湖区老城区居民巷（具体门牌出发前核实）",
+      "lat": 28.675,
+      "lng": 115.88,
+      "category": "snack",
+      "avgPrice": 12,
+      "mustOrder": [
+        "2.5元拌粉/拌面",
+        "1元手工透油肉包",
+        "4.5元皮蛋肉饼汤"
+      ],
+      "timeSlots": [
+        "breakfast",
+        "lunch"
+      ],
+      "queueTip": "手工肉包1元/个、拌粉2.5元/碗、皮蛋肉饼汤4.5元",
+      "businessStatus": "verify",
+      "partySize": "solo",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7718336043460020352",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "南昌老城区2.5元拌粉配1元手工透油肉包",
+          "douyinUrl": "https://www.douyin.com/video/7718336043460020352",
+          "stance": "must_go",
+          "ratings": {
+            "overall": {
+              "score": 4.5,
+              "reason": "41.5万赞实测，本地邻居盖章纯手工鲜肉小笼包，物价惊人"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "透油手工肉包蘸红油辣子，配2.5元现拌粉和皮蛋肉饼汤"
+            },
+            "value": {
+              "score": 5,
+              "reason": "拌粉拌面2.5元/碗、肉包1元/个、两粉两面两汤仅26元"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "2.5元一碗拌粉配1元一个纯手工透油肉包，本地街坊都十个十个打包。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 415000,
+          "publishedAt": "2026-12-12"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-12",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dage-hy-xiaochao-yanfeng",
+      "name": "衡阳雁峰区衡阳小炒馆(价格偏高争议)",
+      "city": "衡阳",
+      "district": "雁峰区",
+      "subArea": "湘江南路片区",
+      "address": "湖南省衡阳市雁峰区（具体门牌出发前核实）",
+      "lat": 26.892,
+      "lng": 112.611,
+      "category": "meal",
+      "avgPrice": 114,
+      "mustOrder": [
+        "牛油炒牛肉",
+        "生炒排骨",
+        "大刀腰片",
+        "土腊肉"
+      ],
+      "timeSlots": [
+        "dinner"
+      ],
+      "businessStatus": "verify",
+      "partySize": "group",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7717592902923521251",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "衡阳雁峰区衡阳小炒（味道下饭但本地评论指定价偏贵）",
+          "douyinUrl": "https://www.douyin.com/video/7717592902923521251",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "口味下饭但本地高赞评论普遍反映6菜456元远高于衡阳正常水平(约280-310)"
+            },
+            "dishes": {
+              "score": 4.5,
+              "reason": "生炒排骨、牛油炒牛肉、大刀腰片火候地道下饭"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "6个菜总价456元（另收餐位/纸巾费），本地人吐槽偏贵"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "菜品是米饭杀手级别，但6个菜456元，本地评论提示明显比平时店贵一截。",
+          "warningNote": "本地高赞评论（580赞/326赞）提示6菜456元定价偏高且餐位纸巾收费，建议对比菜单后再点。",
+          "reviewNature": "self_paid",
+          "extractionSource": "comment_ai",
+          "likesCount": 296000,
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "dage-wh-changdijie-niuzaguo",
+      "name": "武汉长堤街老巷牛杂锅(拍黄瓜18元争议)",
+      "city": "武汉",
+      "district": "硚口区",
+      "subArea": "长堤街老巷",
+      "address": "湖北省武汉市硚口区长堤街中段（具体门牌出发前核实）",
+      "lat": 30.568,
+      "lng": 114.265,
+      "category": "meal",
+      "avgPrice": 90,
+      "mustOrder": [
+        "牛杂锅",
+        "烤肉筋炸串"
+      ],
+      "avoidDishes": [
+        "拍黄瓜(18元/份)"
+      ],
+      "timeSlots": [
+        "dinner",
+        "latenight"
+      ],
+      "businessStatus": "verify",
+      "partySize": "couple",
+      "visitStatus": "wishlist",
+      "friendVotes": 1,
+      "videos": [
+        {
+          "id": "vid-7717207516719582882",
+          "bloggerId": "blogger-dage-shanghai",
+          "title": "武汉长堤街老巷牛杂锅与烤肉筋（评论吐槽18元拍黄瓜）",
+          "douyinUrl": "https://www.douyin.com/video/7717207516719582882",
+          "stance": "backup",
+          "ratings": {
+            "overall": {
+              "score": 3.5,
+              "reason": "氛围感十足，但含品牌酒话题且高赞评论普遍被18元拍黄瓜劝退"
+            },
+            "dishes": {
+              "score": 4,
+              "reason": "牛杂锅与烤肉筋炸串味道扎实"
+            },
+            "value": {
+              "score": 2.5,
+              "reason": "拍黄瓜18元/盘遭8500赞网友吐槽溢价"
+            },
+            "experience": {
+              "score": null
+            }
+          },
+          "highlightQuote": "老巷牛杂锅与炸串夜宵氛围拉满，但别点18元一盘的拍黄瓜。",
+          "warningNote": "8525赞评论劝退18元拍黄瓜，进店务必先看凉菜标价。",
+          "reviewNature": "suspected_ad",
+          "extractionSource": "caption_comments",
+          "likesCount": 308000,
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "notes": [],
+      "createdAt": "2026-12-09",
+      "updatedAt": "2026-12-20"
+    },
+    {
       "id": "dage-sr-niugutou-xinzhou",
       "name": "上饶信州街头地道牛骨头",
       "city": "上饶",
